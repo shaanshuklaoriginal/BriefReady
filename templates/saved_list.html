@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Saved briefs - BriefReady{% endblock %}
+{% block content %}
+<section class="narrow">
+  <h1>Saved briefs</h1>
+  <p class="lede">Saved in this browser only. No account needed.</p>
+  {% if briefs %}
+  <ul class="saved">
+    {% for b in briefs %}
+    <li>
+      <a href="{% url 'reviewer:detail' b.pk %}"><strong>{{ b.title }}</strong><span>Updated {{ b.updated_at|date:"j M Y, H:i" }}</span></a>
+      <form method="post" action="{% url 'reviewer:delete' b.pk %}" onsubmit="return confirm('Delete this saved brief?');">{% csrf_token %}<button class="btn ghost" type="submit">Delete</button></form>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty">Nothing saved yet. <a href="{% url 'reviewer:index' %}">Review a request</a>, then press Save.</p>
+  {% endif %}
+</section>
+{% endblock %}

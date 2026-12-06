@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Review - BriefReady{% endblock %}
+{% block content %}
+<div class="review" id="review" data-brief-id="{{ brief_id }}" data-save-url="{% url 'reviewer:save' %}">
+  {% csrf_token %}
+  <div class="summary" aria-label="Summary">
+    <span class="badge st-confirmed">{{ counts.confirmed }} Confirmed</span>
+    <span class="badge st-unclear">{{ counts.unclear }} Unclear</span>
+    <span class="badge st-missing">{{ counts.missing }} Missing</span>
+    <span class="spacer"></span>
+    <span class="save-state" id="save-state" role="status"></span>
+    <button type="button" class="btn primary" id="save-btn">Save</button>
+  </div>
+
+  <div class="cols">
+    <section class="original-col" aria-labelledby="orig-h">
+      <h2 id="orig-h">Original request</h2>
+      <div class="original" id="original">{{ highlighted }}</div>
+      <p class="hint">Highlights match the review. Select one to jump to its item.</p>
+    </section>
+
+    <section class="work-col">
+      <div class="tabs" role="tablist" aria-label="Review sections">
+        <button role="tab" id="tab-review" aria-controls="panel-review" aria-selected="true">Review</button>
+        <button role="tab" id="tab-brief" aria-controls="panel-brief" aria-selected="false" tabindex="-1">Brief</button>
+        <button role="tab" id="tab-checklist" aria-controls="panel-checklist" aria-selected="false" tabindex="-1">Checklist</button>
+        <button role="tab" id="tab-questions" aria-controls="panel-questions" aria-selected="false" tabindex="-1">Questions <span class="count">{{ questions|length }}</span></button>
+      </div>
+
+      <div role="tabpanel" id="panel-review" aria-labelledby="tab-review" class="panel">
+        <div class="filters" role="group" aria-label="Filter by label">
+          <button type="button" class="chip on" data-filter="all">All</button>
+          <button type="button" class="chip" data-filter="confirmed">Confirmed</button>
+          <button type="button" class="chip" data-filter="unclear">Unclear</button>
+          <button type="button" class="chip" data-filter="missing">Missing</button>
+        </div>
+        {% for g in groups %}
+        <section class="group" data-group>
+          <header><h3>{{ g.name }}</h3><span class="badge st-{{ g.status }}">{{ g.status_label }}</span></header>
+          {% for it in g.items %}
+          <article class="item st-{{ it.status }}" id="item-{{ it.id }}" data-status="{{ it.status }}" data-item="{{ it.id }}">
+            <div class="item-head">
+              <span class="badge st-{{ it.status }}">{{ it.status_label }}</span>
+              <strong>{{ it.title }}</strong>
+            </div>
+            {% if it.quote %}<blockquote>{{ it.quote }}</blockquote>{% endif %}
+            <p class="why">{{ it.why }}</p>
+          </article>
+          {% endfor %}
+        </section>
+        {% endfor %}
+      </div>
+
+      <div role="tabpanel" id="panel-brief" aria-labelledby="tab-brief" class="panel" hidden>
+        <p class="hint">Built from Confirmed details only. Edit anything, then copy.</p>
+        <textarea id="brief-text" class="editor" rows="22" spellcheck="true" aria-label="Editable brief">{{ brief_text }}</textarea>
+        <div class="toolbar">
+          <button type="button" class="btn primary" data-copy="brief-text">Copy</button>
+          <button type="button" class="btn" data-download="brief-text" data-name="project-brief.md">Download</button>
+          <button type="button" class="btn ghost" data-reset="brief">Reset to generated</button>
+        </div>
+      </div>
+
+      <div role="tabpanel" id="panel-checklist" aria-labelledby="tab-checklist" class="panel" hidden>
+        <p class="hint">Only confirmed items are listed. Pending decisions are marked To be confirmed.</p>
+        <textarea id="checklist-text" class="editor" rows="18" spellcheck="true" aria-label="Editable checklist">{{ checklist_text }}</textarea>
+        <div class="toolbar">
+          <button type="button" class="btn primary" data-copy="checklist-text">Copy</button>
+          <button type="button" class="btn" data-download="checklist-text" data-name="deliverables-checklist.md">Download</button>
+          <button type="button" class="btn ghost" data-reset="checklist">Reset to generated</button>
+        </div>
+      </div>
+
+      <div role="tabpanel" id="panel-questions" aria-labelledby="tab-questions" class="panel" hidden>
+        <p class="hint">Ordered by importance. Edit, then copy and send to the client.</p>
+        <textarea id="questions-text" class="editor" rows="18" spellcheck="true" aria-label="Editable questions for the client">{{ questions_value }}</textarea>
+        <div class="toolbar">
+          <button type="button" class="btn primary" data-copy="questions-text">Copy message</button>
+          <button type="button" class="btn" data-download="questions-text" data-name="client-questions.txt">Download</button>
+          <button type="button" class="btn ghost" data-reset="questions">Reset to generated</button>
+        </div>
+      </div>
+    </section>
+  </div>
+  <p class="toast" id="toast" role="status" aria-live="polite" hidden></p>
+</div>
+{{ original|json_script:"original-data" }}
+{{ generated|json_script:"generated-data" }}
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/review.js' %}"></script>{% endblock %}

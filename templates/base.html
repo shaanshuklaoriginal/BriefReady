@@ -1,0 +1,24 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}BriefReady{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="{% url 'reviewer:index' %}"><span class="brand-mark" aria-hidden="true">B</span>BriefReady</a>
+    <nav aria-label="Main">
+      <a href="{% url 'reviewer:index' %}">New review</a>
+      <a href="{% url 'reviewer:saved' %}">Saved briefs</a>
+    </nav>
+  </header>
+  <main id="main">{% block content %}{% endblock %}</main>
+  <footer class="foot">
+    <p>BriefReady suggests, you decide. Nothing here is final until you edit it and send it to your client.</p>
+  </footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

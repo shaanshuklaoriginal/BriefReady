@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">Project request review</p>
+  <h1>Know what the client said, and what they didn't.</h1>
+  <p class="lede">Paste one project request. BriefReady separates <strong>Confirmed</strong> details from <strong>Unclear</strong> wording and <strong>Missing</strong> decisions, quotes the client's own words, and drafts a brief and the questions to send back. It never fills a gap with a guess.</p>
+</section>
+
+<form class="paste" method="post" action="{% url 'reviewer:review' %}" id="paste-form">
+  {% csrf_token %}
+  {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+  <label for="request_text">Client's project request</label>
+  <textarea id="request_text" name="request_text" rows="10" maxlength="{{ max_chars }}" placeholder="Paste the chat message or email here, for example: Build a modern website quickly" required>{{ text }}</textarea>
+  <div class="paste-foot">
+    <span class="counter" id="counter" aria-live="polite">0 / {{ max_chars }}</span>
+    <button type="submit" class="btn primary">Review request</button>
+  </div>
+  <p class="hint">Reviewed on this server only, no AI service involved. Please don't paste passwords or private data.</p>
+</form>
+
+<section class="samples" aria-labelledby="samples-h">
+  <h2 id="samples-h">Try an example</h2>
+  <div class="chips" id="samples">
+    {% for s in samples %}<button type="button" class="chip" data-index="{{ forloop.counter0 }}">{{ s.title }}</button>{% endfor %}
+  </div>
+</section>
+
+<section class="legend-row" aria-label="What the labels mean">
+  <div><span class="badge st-confirmed">Confirmed</span><p>Stated clearly. Shown with the exact phrase.</p></div>
+  <div><span class="badge st-unclear">Unclear</span><p>Vague wording, like "modern" or "ASAP". Shown with the phrase.</p></div>
+  <div><span class="badge st-missing">Missing</span><p>An important decision the request doesn't settle.</p></div>
+</section>
+{{ samples|json_script:"samples-data" }}
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/home.js' %}"></script>{% endblock %}
