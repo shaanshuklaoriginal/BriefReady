@@ -172,3 +172,14 @@ class ViewTests(TestCase):
         strict = Client(enforce_csrf_checks=True)
         r = strict.post(reverse("reviewer:save"), "{}", content_type="application/json")
         self.assertEqual(r.status_code, 403)
+
+    def test_bad_id_and_nul_characters_do_not_crash(self):
+        r = self._save(self.c, id="abc")
+        self.assertEqual(r.status_code, 200)
+        r = self._save(self.c, text="Build a website\x00 quickly", brief="a\x00b")
+        self.assertEqual(r.status_code, 200)
+        saved = Brief.objects.latest("pk")
+        self.assertNotIn("\x00", saved.original_text + saved.brief_text)
+        r = self.c.post(reverse("reviewer:review"), {"request_text": "Build a website\x00 quickly"})
+        self.assertEqual(r.status_code, 200)
+

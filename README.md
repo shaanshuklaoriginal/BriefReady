@@ -30,6 +30,19 @@ python manage.py test
 - The three outputs are editable text boxes with copy and download. Edits autosave in the browser; **Save** stores them in SQLite, tied to the browser session (no login).
 - `reviewer/samples.py` holds 10 sample requests with expected labels. `reviewer/tests.py` runs them as a regression check.
 
+## Deploy (Render + Neon Postgres)
+
+No Cloudinary or file storage is needed: the app has no uploads.
+
+1. **Neon:** create a project, copy the connection string (`postgresql://...?sslmode=require`). This is `DATABASE_URL`.
+2. **Render:** New > Web Service > connect this GitHub repo.
+   - Build command: `pip install -r requirements.txt && python manage.py collectstatic --noinput && python manage.py migrate`
+   - Start command: `gunicorn briefready.wsgi:application --bind 0.0.0.0:$PORT`
+   - Environment variables: `DJANGO_DEBUG=0`, `DJANGO_SECRET_KEY=<any long random string>`, `DATABASE_URL=<Neon string>`
+3. Open the Render URL. The free plan sleeps when idle, so the first request can take about a minute.
+
+`render.yaml` is included if you prefer a Render Blueprint. If the build complains about the Python version, add `PYTHON_VERSION=3.12.8` in Render's environment.
+
 ## Safety notes
 
 - All pasted text is HTML-escaped. CSRF is enforced on every POST. Input length is limited (5000 characters).

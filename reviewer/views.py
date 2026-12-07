@@ -20,7 +20,7 @@ def _session_key(request):
 
 
 def _validate(text):
-    text = (text or "").strip()
+    text = (text or "").replace("\x00", "").strip()
     if len(text) < settings.MIN_REQUEST_CHARS:
         return None, "Please paste a project request (at least a sentence)."
     if len(text) > settings.MAX_REQUEST_CHARS:
@@ -82,7 +82,7 @@ def save(request):
         return JsonResponse({"error": error}, status=400)
     fields = {}
     for key in ("brief", "checklist", "questions"):
-        value = str(data.get(key, ""))
+        value = str(data.get(key, "")).replace("\x00", "")
         if len(value) > MAX_EDIT_CHARS:
             return JsonResponse({"error": "One of the edited sections is too long to save."}, status=400)
         fields[key] = value
@@ -90,8 +90,12 @@ def save(request):
     first_line = text.splitlines()[0] if text.splitlines() else text
     title = (first_line[:77] + "...") if len(first_line) > 80 else first_line
     brief = None
-    if data.get("id"):
-        brief = Brief.objects.filter(pk=data.get("id"), session_key=session_key).first()
+    try:
+        brief_id = int(data.get("id") or 0)
+    except (TypeError, ValueError):
+        brief_id = 0
+    if brief_id:
+        brief = Brief.objects.filter(pk=brief_id, session_key=session_key).first()
     if brief is None:
         brief = Brief(session_key=session_key)
     brief.title = title
