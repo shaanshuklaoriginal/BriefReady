@@ -97,6 +97,12 @@ def save(request):
     if brief_id:
         brief = Brief.objects.filter(pk=brief_id, session_key=session_key).first()
     if brief is None:
+        # Anonymous visitors can create briefs, so cap how many one session may hold.
+        if Brief.objects.filter(session_key=session_key).count() >= settings.MAX_SAVED_BRIEFS_PER_SESSION:
+            return JsonResponse(
+                {"error": "You have reached the limit of saved briefs. Delete an old one to save a new one."},
+                status=400,
+            )
         brief = Brief(session_key=session_key)
     brief.title = title
     brief.original_text = text

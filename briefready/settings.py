@@ -11,38 +11,53 @@ https://docs.djangoproject.com/en/6.1/ref/settings/
 """
 
 import os
+import sys
 from pathlib import Path
+
+from . import config
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
+# ---------------------------------------------------------------------------
+# Environment. See README ("Environment variables") for every setting below.
+# PRODUCTION is true on Vercel (production and preview), Render, or when
+# DJANGO_ENV=production. Anything else is treated as local development.
+# ---------------------------------------------------------------------------
+PRODUCTION = config.is_production(os.environ)
 
-# Quick-start development settings - unsuitable for production
-# See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
+# SECURITY: required in production, with a clearly marked dev-only fallback locally.
+SECRET_KEY = config.get_secret_key(os.environ, PRODUCTION)
 
-# SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "dev-only-insecure-key-change-in-production")
+# SECURITY: never True in production, whatever DJANGO_DEBUG says.
+DEBUG = False if PRODUCTION else config.env_flag(os.environ, "DJANGO_DEBUG", default=True)
+if PRODUCTION and config.env_flag(os.environ, "DJANGO_DEBUG"):
+    print("BriefReady: DJANGO_DEBUG is ignored in production; DEBUG stays off.", file=sys.stderr)
 
-# SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = os.environ.get("DJANGO_DEBUG", "1") == "1"
+# Hostnames only (no scheme, no path). Includes Vercel's VERCEL_* hostnames automatically.
+ALLOWED_HOSTS = config.build_allowed_hosts(os.environ, PRODUCTION)
+# Scheme + hostname. Explicit DJANGO_CSRF_TRUSTED_ORIGINS plus the platform's exact hostnames.
+CSRF_TRUSTED_ORIGINS = config.build_csrf_origins(os.environ)
 
-ALLOWED_HOSTS = [h.strip() for h in os.environ.get(
-    "DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1,testserver").split(",") if h.strip()]
-# Render sets this automatically for every web service.
-RENDER_HOST = os.environ.get("RENDER_EXTERNAL_HOSTNAME")
-if RENDER_HOST:
-    ALLOWED_HOSTS.append(RENDER_HOST)
-CSRF_TRUSTED_ORIGINS = [o.strip() for o in os.environ.get("DJANGO_CSRF_TRUSTED_ORIGINS", "").split(",") if o.strip()]
-if RENDER_HOST:
-    CSRF_TRUSTED_ORIGINS.append("https://" + RENDER_HOST)
-
-# HTTPS hardening, active only in production (DJANGO_DEBUG=0).
-# Set DJANGO_USE_HTTPS=0 to test a production build locally over plain http.
-USE_HTTPS = (not DEBUG) and os.environ.get("DJANGO_USE_HTTPS", "1") == "1"
-SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+# HTTPS hardening, active in production. DJANGO_USE_HTTPS=0 turns it off only to test
+# a production build over plain http on your own machine.
+USE_HTTPS = PRODUCTION and config.env_flag(os.environ, "DJANGO_USE_HTTPS", default=True)
+if PRODUCTION and config.env_flag(os.environ, "DJANGO_TRUST_PROXY_SSL", default=True):
+    # Vercel and Render terminate TLS and always set X-Forwarded-Proto. Only trusted on those hosts.
+    SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 SECURE_SSL_REDIRECT = USE_HTTPS
 SESSION_COOKIE_SECURE = USE_HTTPS
 CSRF_COOKIE_SECURE = USE_HTTPS
+try:
+    SECURE_HSTS_SECONDS = int(os.environ.get("DJANGO_HSTS_SECONDS", "86400")) if USE_HTTPS else 0
+except ValueError:
+    SECURE_HSTS_SECONDS = 86400 if USE_HTTPS else 0
+# includeSubDomains and preload are deliberately off: the app lives on a shared
+# *.vercel.app name or a domain you may share with other services.
+SECURE_HSTS_INCLUDE_SUBDOMAINS = False
+SECURE_HSTS_PRELOAD = False
+if USE_HTTPS:
+    SILENCED_SYSTEM_CHECKS = ["security.W005", "security.W021"]
 
 
 # Application definition
@@ -91,21 +106,8 @@ WSGI_APPLICATION = "briefready.wsgi.application"
 # Database
 # https://docs.djangoproject.com/en/6.1/ref/settings/#databases
 
-# Local default is SQLite. In production set DATABASE_URL (for example the Neon Postgres URL).
-DATABASES = {
-    "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "db.sqlite3",
-    }
-}
-if os.environ.get("DATABASE_URL"):
-    import dj_database_url
-
-    DATABASES["default"] = dj_database_url.parse(
-        os.environ["DATABASE_URL"], conn_max_age=60, conn_health_checks=True
-    )
-    # Neon's pooled (pgbouncer) endpoint does not support server-side cursors.
-    DATABASES["default"]["DISABLE_SERVER_SIDE_CURSORS"] = True
+# Local development: SQLite. Production: the DATABASE_URL (Neon PostgreSQL), required.
+DATABASES = {"default": config.get_database(os.environ, PRODUCTION, BASE_DIR)}
 
 
 # Password validation
@@ -142,16 +144,25 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
-STATIC_URL = "static/"
+STATIC_URL = "/static/"
 STATICFILES_DIRS = [BASE_DIR / "static"]
+# With STATIC_ROOT set, Vercel runs collectstatic during the build and serves the files from its CDN.
 STATIC_ROOT = BASE_DIR / "staticfiles"
 STORAGES = {
     "default": {"BACKEND": "django.core.files.storage.FileSystemStorage"},
-    "staticfiles": {"BACKEND": "whitenoise.storage.CompressedStaticFilesStorage"},
+    # Plain storage on purpose: {% static %} only builds a URL and never reads a manifest or file at
+    # request time, so it cannot fail inside a serverless function. It is one of the backends Vercel
+    # supports. WhiteNoise (in MIDDLEWARE) serves STATIC_ROOT only when running outside Vercel's CDN.
+    "staticfiles": {"BACKEND": "django.contrib.staticfiles.storage.StaticFilesStorage"},
 }
+
+# Matches reviewer/migrations/0001_initial.py. Django 5.2 defaults to AutoField, which would
+# otherwise ask for a second migration and change the production schema depending on the Django version.
+DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 # BriefReady limits
 MAX_REQUEST_CHARS = 5000
 MIN_REQUEST_CHARS = 10
+MAX_SAVED_BRIEFS_PER_SESSION = 100
 SESSION_COOKIE_AGE = 60 * 60 * 24 * 90
 

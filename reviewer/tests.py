@@ -1,6 +1,6 @@
 import json
 
-from django.test import Client, TestCase
+from django.test import Client, TestCase, override_settings
 from django.urls import reverse
 
 from .engine import analyze
@@ -104,6 +104,8 @@ class EngineTests(TestCase):
         self.assertEqual(wrong, [], f"{len(wrong)}/{total} labels differ")
 
 
+# The suite must pass whether or not production HTTPS redirects are switched on in the environment.
+@override_settings(SECURE_SSL_REDIRECT=False)
 class ViewTests(TestCase):
     def setUp(self):
         self.c = Client()
@@ -183,3 +185,48 @@ class ViewTests(TestCase):
         r = self.c.post(reverse("reviewer:review"), {"request_text": "Build a website\x00 quickly"})
         self.assertEqual(r.status_code, 200)
 
+
+
+@override_settings(SECURE_SSL_REDIRECT=False)
+class SessionStorageTests(TestCase):
+    """Sessions live in the database (Neon in production), so each visitor's briefs stay separate."""
+
+    def _save(self, client, text="Build a modern website quickly"):
+        payload = {"text": text, "brief": "b", "checklist": "c", "questions": "q"}
+        return client.post(reverse("reviewer:save"), json.dumps(payload), content_type="application/json")
+
+    def test_session_row_is_stored_in_database_and_survives_a_new_client(self):
+        from django.contrib.sessions.models import Session
+
+        first = Client()
+        pk = self._save(first).json()["id"]
+        self.assertEqual(Session.objects.count(), 1)
+        # A different Client object that presents the same cookie is the same visitor (new serverless instance).
+        again = Client()
+        again.cookies = first.cookies
+        self.assertContains(again.get(reverse("reviewer:detail", args=[pk])), "Build a modern website quickly")
+        self.assertContains(again.get(reverse("reviewer:saved")), "Build a modern website quickly")
+
+    def test_two_visitors_never_see_each_others_briefs(self):
+        a, b = Client(), Client()
+        self._save(a, "Visitor A wants a bakery website")
+        self._save(b, "Visitor B wants a gym app")
+        self.assertContains(a.get(reverse("reviewer:saved")), "bakery")
+        self.assertNotContains(a.get(reverse("reviewer:saved")), "gym app")
+        self.assertContains(b.get(reverse("reviewer:saved")), "gym app")
+        self.assertNotContains(b.get(reverse("reviewer:saved")), "bakery")
+
+    def test_saved_briefs_per_session_are_capped(self):
+        c = Client()
+        with override_settings(MAX_SAVED_BRIEFS_PER_SESSION=2):
+            self.assertEqual(self._save(c, "First website request").status_code, 200)
+            self.assertEqual(self._save(c, "Second website request").status_code, 200)
+            blocked = self._save(c, "Third website request")
+            self.assertEqual(blocked.status_code, 400)
+            self.assertIn("limit", blocked.json()["error"])
+            # Updating an existing brief is still allowed at the cap.
+            existing = Brief.objects.first().pk
+            payload = {"id": existing, "text": "First website request", "brief": "edited", "checklist": "", "questions": ""}
+            ok = c.post(reverse("reviewer:save"), json.dumps(payload), content_type="application/json")
+            self.assertEqual(ok.status_code, 200)
+        self.assertEqual(Brief.objects.count(), 2)
