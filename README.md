@@ -32,6 +32,31 @@ python manage.py test
 - The three outputs are editable text boxes with copy and download. Edits autosave in the browser; **Save** stores them in the database, tied to the browser session (no login). One session can keep up to 100 saved briefs.
 - `reviewer/samples.py` and `reviewer/samples_fresh.py` hold sample requests with expected labels. `reviewer/tests.py` runs them as a regression check.
 
+## Features added on top of the review
+
+None of these change what the engine marks as Confirmed, Unclear or Missing; they are built from its result (`reviewer/insights.py`).
+
+- **Readiness score (0-100).** High-tier checks count 3, Medium 2, Low 1. A confirmed check earns full points, a vague one a quarter, a missing one none. "Ready to quote" also needs every High-tier check to be at least mentioned.
+- **Risk flags.** Eleven rule-based warnings (unlimited changes, unpaid trial work, pay depends on future income, no advance, very short deadline, 24/7 support, effort called small, copy of an existing product, many approvers, requirements not final, advanced technology named). Each one quotes the client's own words and says what to do.
+- **Client message styles.** The questions can be shown as Standard (exactly the engine's text), Email (with subject) or Chat message, optionally High priority only, then sent through WhatsApp or the email app.
+- **Check the reply.** Paste the client's answer; it is added below a divider and the review shows which checks it settled and how the score moved.
+- **Dark and light themes.** A switch in the header, remembered in the browser; the first visit follows the device setting.
+- **Hindi, Marathi and English.** A language menu in the header, remembered in a cookie (`br_lang`) and applied to every page, the brief, checklist and questions it generates, the risk flags, error pages, dates and the messages shown by JavaScript.
+- **Print report.** A print stylesheet turns the review into a clean report (the edited text of the brief, checklist and questions is included).
+- **Voice input and .txt import** on the home page where the browser supports them.
+
+### Languages
+
+All visible text is looked up by its English wording: `{% t "..." %}` in templates, `tr()` in Python, and `reviewer/jsstrings.py` for text used by JavaScript. The Hindi and Marathi tables are `reviewer/translations/hi.py` and `mr.py`. The tests fail if any string is missing, if a placeholder such as `{n}` differs, if a table has an entry nothing uses, or if a rendered Hindi or Marathi page still shows English words (apart from the client's own quoted text and brand names).
+
+To add a string: write it in English where it is used, add it to both tables, run `python manage.py test`. To add a language: add it to `LANGUAGES` in `reviewer/i18n.py` and create its table.
+
+The analysis itself still reads **English** wording. A request written in Hindi or Marathi is accepted, shown unchanged, and flagged with a notice.
+
+### Fonts
+
+Fonts are self-hosted in `static/fonts/` (no external requests): Bricolage Grotesque, Literata, Noto Sans Devanagari and Noto Serif Devanagari, all under the SIL Open Font License 1.1 (`static/fonts/LICENSE-OFL-1.1.txt`).
+
 ## Environment variables
 
 Production is detected automatically on Vercel (`VERCEL_ENV` is `production` or `preview`) and on Render. You can also force it with `DJANGO_ENV=production`; `DJANGO_ENV=development` forces local behaviour.
@@ -129,7 +154,7 @@ When you change `reviewer/models.py`: run `python manage.py makemigrations`, com
 
 ## Tests
 
-`python manage.py test` runs 67 tests covering the engine, views, saved briefs (save, update, retrieve, delete), per-session isolation and cap, hosts (Vercel production and preview hosts accepted, unknown hosts rejected with 400), CSRF origins and real CSRF-enforced POSTs, missing `DJANGO_SECRET_KEY`, `DEBUG` forced off in production, required `DATABASE_URL`, SQLite locally and Neon-style PostgreSQL settings. The same suite also passes against PostgreSQL (`DATABASE_URL=postgresql://... python manage.py test`; the role needs permission to create a test database).
+`python manage.py test` runs 133 tests covering the engine, readiness score, risk flags, message styles, reply check, translations (every string present in Hindi and Marathi, rendered pages free of stray English), language and theme switching, views, saved briefs (save, update, retrieve, delete), per-session isolation and cap, hosts (Vercel production and preview hosts accepted, unknown hosts rejected with 400), CSRF origins and real CSRF-enforced POSTs, missing `DJANGO_SECRET_KEY`, `DEBUG` forced off in production, required `DATABASE_URL`, SQLite locally and Neon-style PostgreSQL settings. The same suite also passes against PostgreSQL (`DATABASE_URL=postgresql://... python manage.py test`; the role needs permission to create a test database).
 
 ## Safety notes
 
@@ -141,6 +166,6 @@ When you change `reviewer/models.py`: run `python manage.py makemigrations`, com
 
 Libraries: Django, WhiteNoise, dj-database-url, psycopg. AI assistance: code and documents in this repository were written with help from Claude (Anthropic) and reviewed and run by the team member.
 
-## Known limits (v1)
+## Known limits
 
-English only. Rule-based extraction can miss unusual phrasing, so the original text is always shown next to the review and the output is editable.
+The interface is available in English, Hindi and Marathi, but the engine understands English wording only; a request written in Hindi or Marathi is shown with a notice and most points will read as Missing. Voice input depends on the browser. Rule-based extraction can miss unusual phrasing, so the original text is always shown next to the review and the output is editable.

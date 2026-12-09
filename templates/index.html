@@ -1,35 +1,84 @@
 {% extends "base.html" %}
-{% load static %}
+{% load static br %}
 {% block content %}
-<section class="hero">
-  <p class="eyebrow">Project request review</p>
-  <h1>Know what the client said, and what they didn't.</h1>
-  <p class="lede">Paste one project request. BriefReady separates <strong>Confirmed</strong> details from <strong>Unclear</strong> wording and <strong>Missing</strong> decisions, quotes the client's own words, and drafts a brief and the questions to send back. It never fills a gap with a guess.</p>
+<div class="home">
+  <section class="home-main">
+    <h1 class="display">{% t "Know what the client said, and what they didn't." %}</h1>
+    <p class="lede">{% t "Paste a project request. BriefReady marks what is confirmed, what is unclear and what is missing, quotes the client's own words, and drafts the questions to send back. It never fills a gap with a guess." %}</p>
+
+    <form class="sheet paste" method="post" action="{% url 'reviewer:review' %}" id="paste-form">
+      {% csrf_token %}
+      {% if error %}<p class="notice error" role="alert">{{ error }}</p>{% endif %}
+      <label for="request_text" class="field-label">{% t "Client's project request" %}</label>
+      <textarea id="request_text" name="request_text" class="ruled" rows="9" maxlength="{{ max_chars }}" placeholder="{% t 'Paste the chat message or email here, for example: Build a modern website quickly' %}" required>{{ text }}</textarea>
+      <div class="tool-row" role="group" aria-label="{% t 'Add text' %}">
+        <button type="button" class="btn quiet sm" id="paste-btn" hidden>{% t "Paste" %}</button>
+        <label class="btn quiet sm file-btn">{% t "Open .txt file" %}<input type="file" id="file-input" accept=".txt,text/plain" hidden></label>
+        <button type="button" class="btn quiet sm" id="voice-btn" hidden>{% t "Speak" %}</button>
+        <button type="button" class="btn quiet sm" id="clear-btn">{% t "Clear" %}</button>
+        <span class="spacer"></span>
+        <span class="counter" id="counter" aria-live="polite">0 / {{ max_chars }}</span>
+      </div>
+      <div class="paste-foot">
+        <p class="hint">{% t "Reviewed on this server only, no AI service involved. Please don't paste passwords or private data." %}</p>
+        <button type="submit" class="btn primary lg">{% t "Review request" %}</button>
+      </div>
+    </form>
+
+    <section class="samples" aria-labelledby="samples-h">
+      <h2 id="samples-h" class="h-sm">{% t "Try an example" %}</h2>
+      <div class="chips" id="samples">
+        {% for s in samples %}<button type="button" class="chip" data-index="{{ forloop.counter0 }}">{{ s.title }}</button>{% endfor %}
+      </div>
+    </section>
+  </section>
+
+  <aside class="specimen-wrap">
+    <figure class="specimen" aria-labelledby="spec-cap">
+      <figcaption id="spec-cap" class="specimen-cap">{% t "What you see after you paste" %}</figcaption>
+      <p class="specimen-text" lang="en">Build a <mark class="hl hl-ok sweep" style="--d:.5s">website</mark> that looks <mark class="hl hl-warn sweep" style="--d:1.1s">modern</mark> and is ready <mark class="hl hl-warn sweep" style="--d:1.7s">quickly</mark>.</p>
+      <ul class="notes">
+        <li><span class="badge st-confirmed">{% t "Confirmed" %}</span><span class="note-text"><b lang="en">website</b>: {% t "named as something to deliver" %}</span></li>
+        <li><span class="badge st-unclear">{% t "Unclear" %}</span><span class="note-text"><b lang="en">modern</b>: {% t "needs examples, colours or a reference" %}</span></li>
+        <li><span class="badge st-unclear">{% t "Unclear" %}</span><span class="note-text"><b lang="en">quickly</b>: {% t "needs a calendar date" %}</span></li>
+        <li><span class="badge st-missing">{% t "Missing" %}</span><span class="note-text">{% t "Budget, pages, features and who approves are not stated" %}</span></li>
+      </ul>
+      <div class="specimen-score">
+        <div class="gauge sm" role="img" aria-label="{% t 'Readiness score {score} out of 100' score=17 %}">
+          <svg viewBox="0 0 64 64" class="ring v-not_ready" aria-hidden="true"><circle class="ring-bg" cx="32" cy="32" r="26"/><circle class="ring-fg" cx="32" cy="32" r="26" stroke-dasharray="163.36" stroke-dashoffset="135.6" transform="rotate(-90 32 32)"/></svg>
+          <span class="gauge-num">17</span>
+        </div>
+        <p><strong>{% t "Not ready yet" %}</strong><br><span class="muted">{% t "Too much is undecided. Send the questions first and do not quote yet." %}</span></p>
+      </div>
+    </figure>
+  </aside>
+</div>
+
+<section class="band">
+  <h2 class="h-md">{% t "From a messy message to a clear plan" %}</h2>
+  <ol class="steps">
+    <li><span class="step-n" aria-hidden="true">1</span><div><h3>{% t "Paste" %}</h3><p>{% t "Drop in the chat message, email or voice note text the client sent." %}</p></div></li>
+    <li><span class="step-n" aria-hidden="true">2</span><div><h3>{% t "Review" %}</h3><p>{% t "See every point marked Confirmed, Unclear or Missing, with the client's own words." %}</p></div></li>
+    <li><span class="step-n" aria-hidden="true">3</span><div><h3>{% t "Send" %}</h3><p>{% t "Copy the questions as an email or chat message, then paste the reply to see what changed." %}</p></div></li>
+  </ol>
 </section>
 
-<form class="paste" method="post" action="{% url 'reviewer:review' %}" id="paste-form">
-  {% csrf_token %}
-  {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
-  <label for="request_text">Client's project request</label>
-  <textarea id="request_text" name="request_text" rows="10" maxlength="{{ max_chars }}" placeholder="Paste the chat message or email here, for example: Build a modern website quickly" required>{{ text }}</textarea>
-  <div class="paste-foot">
-    <span class="counter" id="counter" aria-live="polite">0 / {{ max_chars }}</span>
-    <button type="submit" class="btn primary">Review request</button>
-  </div>
-  <p class="hint">Reviewed on this server only, no AI service involved. Please don't paste passwords or private data.</p>
-</form>
-
-<section class="samples" aria-labelledby="samples-h">
-  <h2 id="samples-h">Try an example</h2>
-  <div class="chips" id="samples">
-    {% for s in samples %}<button type="button" class="chip" data-index="{{ forloop.counter0 }}">{{ s.title }}</button>{% endfor %}
+<section class="band" aria-labelledby="get-h">
+  <h2 class="h-md" id="get-h">{% t "What you get" %}</h2>
+  <div class="features">
+    <div class="feature"><h3>{% t "Readiness score" %}</h3><p>{% t "A score out of 100 that shows how ready the request is to quote, and why." %}</p></div>
+    <div class="feature"><h3>{% t "Risk flags" %}</h3><p>{% t "Phrases such as unlimited changes or unpaid trial work, quoted from the request." %}</p></div>
+    <div class="feature"><h3>{% t "Brief and checklist" %}</h3><p>{% t "Built from confirmed details only. Everything else says To be confirmed." %}</p></div>
+    <div class="feature"><h3>{% t "Client message" %}</h3><p>{% t "Questions ordered by importance, ready as an email, a chat message or a WhatsApp text." %}</p></div>
+    <div class="feature"><h3>{% t "Check the reply" %}</h3><p>{% t "Paste the client's answer and see which open points it settled." %}</p></div>
+    <div class="feature"><h3>{% t "Save and print" %}</h3><p>{% t "Keep briefs in this browser, switch language or theme, and print a clean report." %}</p></div>
   </div>
 </section>
 
-<section class="legend-row" aria-label="What the labels mean">
-  <div><span class="badge st-confirmed">Confirmed</span><p>Stated clearly. Shown with the exact phrase.</p></div>
-  <div><span class="badge st-unclear">Unclear</span><p>Vague wording, like "modern" or "ASAP". Shown with the phrase.</p></div>
-  <div><span class="badge st-missing">Missing</span><p>An important decision the request doesn't settle.</p></div>
+<section class="legend-row" aria-label="{% t 'What the labels mean' %}">
+  <div><span class="badge st-confirmed">{% t "Confirmed" %}</span><p>{% t "Stated clearly. Shown with the exact phrase." %}</p></div>
+  <div><span class="badge st-unclear">{% t "Unclear" %}</span><p>{% t "Vague wording, like \"modern\" or \"ASAP\". Shown with the phrase." %}</p></div>
+  <div><span class="badge st-missing">{% t "Missing" %}</span><p>{% t "An important decision the request doesn't settle." %}</p></div>
 </section>
 {{ samples|json_script:"samples-data" }}
 {% endblock %}

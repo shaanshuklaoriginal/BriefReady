@@ -1,20 +1,38 @@
 {% extends "base.html" %}
-{% block title %}Saved briefs - BriefReady{% endblock %}
+{% load br %}
+{% block title %}{% t "Saved briefs" %} - BriefReady{% endblock %}
 {% block content %}
 <section class="narrow">
-  <h1>Saved briefs</h1>
-  <p class="lede">Saved in this browser only. No account needed.</p>
-  {% if briefs %}
-  <ul class="saved">
-    {% for b in briefs %}
-    <li>
-      <a href="{% url 'reviewer:detail' b.pk %}"><strong>{{ b.title }}</strong><span>Updated {{ b.updated_at|date:"j M Y, H:i" }}</span></a>
-      <form method="post" action="{% url 'reviewer:delete' b.pk %}" onsubmit="return confirm('Delete this saved brief?');">{% csrf_token %}<button class="btn ghost" type="submit">Delete</button></form>
+  <h1 class="display sm">{% t "Saved briefs" %}</h1>
+  <p class="lede">{% t "Saved in this browser only. No account needed." %}</p>
+  {% if rows %}
+  <div class="search">
+    <label class="sr-only" for="saved-search">{% t "Search saved briefs" %}</label>
+    <input type="search" id="saved-search" placeholder="{% t 'Search saved briefs' %}" autocomplete="off">
+  </div>
+  <ul class="saved" id="saved-list">
+    {% for r in rows %}
+    <li class="sheet" data-search="{{ r.brief.title|lower }}">
+      <a class="saved-link" href="{% url 'reviewer:detail' r.brief.pk %}">
+        <span class="saved-score v-{{ r.verdict }}" title="{{ r.verdict_label }}"><span class="sr-only">{% t "Readiness score" %}: </span>{{ r.score }}</span>
+        <span class="saved-body">
+          <strong>{{ r.brief.title }}</strong>
+          <span class="meta">{% t "Updated {when}" when=r.when %}</span>
+          <span class="mini">
+            <span class="badge st-confirmed">{{ r.counts.confirmed }}</span>
+            <span class="badge st-unclear">{{ r.counts.unclear }}</span>
+            <span class="badge st-missing">{{ r.counts.missing }}</span>
+          </span>
+        </span>
+      </a>
+      <form method="post" action="{% url 'reviewer:delete' r.brief.pk %}" data-confirm="{% t 'Delete this saved brief?' %}">{% csrf_token %}<button class="btn ghost sm" type="submit">{% t "Delete" %}</button></form>
     </li>
     {% endfor %}
   </ul>
+  <p class="empty" id="saved-none" hidden>{% t "No saved brief matches your search." %}</p>
   {% else %}
-  <p class="empty">Nothing saved yet. <a href="{% url 'reviewer:index' %}">Review a request</a>, then press Save.</p>
+  <p class="empty">{% t "Nothing saved yet." %} <a href="{% url 'reviewer:index' %}">{% t "Review a request" %}</a>, {% t "then press Save." %}</p>
   {% endif %}
 </section>
 {% endblock %}
+{% block scripts %}{% load static %}<script src="{% static 'js/saved.js' %}"></script>{% endblock %}

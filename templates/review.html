@@ -1,42 +1,99 @@
 {% extends "base.html" %}
-{% load static %}
-{% block title %}Review - BriefReady{% endblock %}
+{% load static br %}
+{% block title %}{% t "Review" %} - BriefReady{% endblock %}
 {% block content %}
-<div class="review" id="review" data-brief-id="{{ brief_id }}" data-save-url="{% url 'reviewer:save' %}">
+<div class="review" id="review" data-brief-id="{{ brief_id }}" data-save-url="{% url 'reviewer:save' %}" data-lang="{{ lang }}">
   {% csrf_token %}
-  <div class="summary" aria-label="Summary">
-    <span class="badge st-confirmed">{{ counts.confirmed }} Confirmed</span>
-    <span class="badge st-unclear">{{ counts.unclear }} Unclear</span>
-    <span class="badge st-missing">{{ counts.missing }} Missing</span>
-    <span class="spacer"></span>
-    <span class="save-state" id="save-state" role="status"></span>
-    <button type="button" class="btn primary" id="save-btn">Save</button>
-  </div>
+
+  <header class="result sheet" aria-labelledby="verdict-h">
+    <div class="gauge" role="img" aria-label="{% t 'Readiness score {score} out of 100' score=readiness.score %}">
+      <svg viewBox="0 0 64 64" class="ring v-{{ readiness.verdict }}" aria-hidden="true"><circle class="ring-bg" cx="32" cy="32" r="26"/><circle class="ring-fg" cx="32" cy="32" r="26" stroke-dasharray="163.36" stroke-dashoffset="{{ readiness.offset }}" transform="rotate(-90 32 32)"/></svg>
+      <span class="gauge-num">{{ readiness.score }}</span>
+    </div>
+    <div class="verdict">
+      <h1 id="verdict-h" class="verdict-title">{{ readiness.label }}</h1>
+      <p class="verdict-advice">{{ readiness.advice }}</p>
+    </div>
+    <div class="result-actions">
+      <span class="save-state" id="save-state" role="status"></span>
+      <button type="button" class="btn quiet" id="print-btn">{% t "Print report" %}</button>
+      <button type="button" class="btn primary" id="save-btn">{% t "Save" %}</button>
+    </div>
+    <div class="summary" aria-label="{% t 'Summary' %}">
+      <span class="badge st-confirmed">{% t "{n} Confirmed" n=counts.confirmed %}</span>
+      <span class="badge st-unclear">{% t "{n} Unclear" n=counts.unclear %}</span>
+      <span class="badge st-missing">{% t "{n} Missing" n=counts.missing %}</span>
+    </div>
+    <div class="strip-wrap">
+      <ul class="strip" aria-label="{% t 'Readiness by check' %}">
+        {% for r in readiness.rows %}<li class="seg st-{{ r.status }}" style="flex-grow:{{ r.weight }}"><a href="#group-{{ r.key }}" data-group-link="{{ r.key }}" title="{{ r.name }}: {{ r.status_label }}" aria-label="{{ r.name }}: {{ r.status_label }}"></a></li>{% endfor %}
+      </ul>
+      <p class="hint">{% t "Each block is one check, wider blocks count more. Tap a block to jump to it." %}</p>
+    </div>
+  </header>
+
+  {% if progress %}
+    {% if progress.error %}
+    <p class="notice error" role="alert">{{ progress.error }}</p>
+    {% else %}
+    <section class="sheet progress" aria-labelledby="prog-h">
+      <h2 id="prog-h" class="h-sm">{% t "The client's reply changed this" %}</h2>
+      <p class="progress-score">{% t "Readiness went from {a} to {b}." a=progress.before_score b=progress.after_score %}</p>
+      {% if progress.changes %}
+      <ul class="changes">
+        {% for c in progress.changes %}<li><strong>{{ c.name }}</strong> <span class="badge st-{{ c.from }}">{{ c.from_label }}</span> <span class="to" aria-label="{% t 'now' %}">&rsaquo;</span> <span class="badge st-{{ c.to }}">{{ c.to_label }}</span></li>{% endfor %}
+      </ul>
+      {% else %}
+      <p>{% t "The reply did not settle any open check." %}</p>
+      {% endif %}
+      <p class="hint">{% if progress.open_after == 0 %}{% t "No checks are open now." %}{% elif progress.open_after == 1 %}{% t "1 check still needs an answer." %}{% else %}{% t "{n} checks still need an answer." n=progress.open_after %}{% endif %} {% t "Save to keep this updated review as a new saved brief." %}</p>
+    </section>
+    {% endif %}
+  {% endif %}
+
+  {% if devanagari_note %}
+  <p class="notice info" role="note">{% t "This request is mostly in Hindi or Marathi. The review currently understands English wording, so many points may show as Missing. The text you paste is never changed." %}</p>
+  {% endif %}
 
   <div class="cols">
-    <section class="original-col" aria-labelledby="orig-h">
-      <h2 id="orig-h">Original request</h2>
-      <div class="original" id="original">{{ highlighted }}</div>
-      <p class="hint">Highlights match the review. Select one to jump to its item.</p>
-    </section>
+    <div class="side-col">
+      <details class="sheet original-col" id="original-fold" open>
+        <summary><h2 id="orig-h">{% t "Original request" %}</h2></summary>
+        <div class="original" id="original" aria-labelledby="orig-h">{{ highlighted }}</div>
+        <p class="hint">{% t "Highlights match the review. Select one to jump to its item." %}</p>
+      </details>
 
-    <section class="work-col">
-      <div class="tabs" role="tablist" aria-label="Review sections">
-        <button role="tab" id="tab-review" aria-controls="panel-review" aria-selected="true">Review</button>
-        <button role="tab" id="tab-brief" aria-controls="panel-brief" aria-selected="false" tabindex="-1">Brief</button>
-        <button role="tab" id="tab-checklist" aria-controls="panel-checklist" aria-selected="false" tabindex="-1">Checklist</button>
-        <button role="tab" id="tab-questions" aria-controls="panel-questions" aria-selected="false" tabindex="-1">Questions <span class="count">{{ questions|length }}</span></button>
+      <section class="sheet reply-sheet" aria-labelledby="reply-h">
+        <form class="reply" method="post" action="{% url 'reviewer:recheck' %}" id="reply-form">
+          {% csrf_token %}
+          <input type="hidden" name="request_text" value="{{ original.text }}">
+          <h2 id="reply-h">{% t "Did the client reply?" %}</h2>
+          <textarea id="reply_text" name="reply_text" rows="4" maxlength="{{ reply_max }}" aria-labelledby="reply-h" placeholder="{% t 'Paste the client\'s answer here' %}" required></textarea>
+          <button type="submit" class="btn" id="reply-btn">{% t "Check the reply" %}</button>
+          <p class="hint">{% t "The reply is added to the request below a divider, and the review shows what it settled." %}</p>
+        </form>
+      </section>
+    </div>
+
+    <section class="work-col sheet">
+      <div class="tabs" role="tablist" aria-label="{% t 'Review sections' %}">
+        <button role="tab" id="tab-review" aria-controls="panel-review" aria-selected="true">{% t "Review" %}</button>
+        <button role="tab" id="tab-risks" aria-controls="panel-risks" aria-selected="false" tabindex="-1">{% t "Risks" %} <span class="count {% if flags %}warn{% endif %}">{{ flags|length }}</span></button>
+        <button role="tab" id="tab-brief" aria-controls="panel-brief" aria-selected="false" tabindex="-1">{% t "Brief" %}</button>
+        <button role="tab" id="tab-checklist" aria-controls="panel-checklist" aria-selected="false" tabindex="-1">{% t "Checklist" %}</button>
+        <button role="tab" id="tab-questions" aria-controls="panel-questions" aria-selected="false" tabindex="-1">{% t "Questions" %} <span class="count">{{ questions|length }}</span></button>
       </div>
 
       <div role="tabpanel" id="panel-review" aria-labelledby="tab-review" class="panel">
-        <div class="filters" role="group" aria-label="Filter by label">
-          <button type="button" class="chip on" data-filter="all">All</button>
-          <button type="button" class="chip" data-filter="confirmed">Confirmed</button>
-          <button type="button" class="chip" data-filter="unclear">Unclear</button>
-          <button type="button" class="chip" data-filter="missing">Missing</button>
+        <h2 class="print-h">{% t "Review" %}</h2>
+        <div class="filters" role="group" aria-label="{% t 'Filter by label' %}">
+          <button type="button" class="chip on" data-filter="all">{% t "All" %}</button>
+          <button type="button" class="chip" data-filter="confirmed">{% t "Confirmed" %}</button>
+          <button type="button" class="chip" data-filter="unclear">{% t "Unclear" %}</button>
+          <button type="button" class="chip" data-filter="missing">{% t "Missing" %}</button>
         </div>
         {% for g in groups %}
-        <section class="group" data-group>
+        <section class="group" data-group id="group-{{ g.key }}">
           <header><h3>{{ g.name }}</h3><span class="badge st-{{ g.status }}">{{ g.status_label }}</span></header>
           {% for it in g.items %}
           <article class="item st-{{ it.status }}" id="item-{{ it.id }}" data-status="{{ it.status }}" data-item="{{ it.id }}">
@@ -52,40 +109,74 @@
         {% endfor %}
       </div>
 
+      <div role="tabpanel" id="panel-risks" aria-labelledby="tab-risks" class="panel" hidden>
+        <h2 class="print-h">{% t "Risks" %}</h2>
+        <p class="hint">{% t "Phrases in the request that often lead to extra work, delays or unpaid time. They are warnings to think about, not facts." %}</p>
+        {% if flags %}
+        <ul class="flags">
+          {% for f in flags %}
+          <li class="flag sev-{{ f.severity|lower }}">
+            <div class="flag-head"><span class="sev">{{ f.severity_label }}</span><strong>{{ f.title }}</strong><span class="cat">{{ f.category_label }}</span></div>
+            <blockquote>{{ f.phrase }}</blockquote>
+            <p class="why">{{ f.why }}</p>
+            <p class="todo"><strong>{% t "What to do" %}:</strong> {{ f.action }}</p>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <p class="empty">{% t "No risk phrases were found in this request." %}</p>
+        {% endif %}
+      </div>
+
       <div role="tabpanel" id="panel-brief" aria-labelledby="tab-brief" class="panel" hidden>
-        <p class="hint">Built from Confirmed details only. Edit anything, then copy.</p>
-        <textarea id="brief-text" class="editor" rows="22" spellcheck="true" aria-label="Editable brief">{{ brief_text }}</textarea>
+        <h2 class="print-h">{% t "Brief" %}</h2>
+        <p class="hint">{% t "Built from Confirmed details only. Edit anything, then copy." %}</p>
+        <textarea id="brief-text" class="editor" rows="22" spellcheck="true" aria-label="{% t 'Editable brief' %}">{{ brief_text }}</textarea>
         <div class="toolbar">
-          <button type="button" class="btn primary" data-copy="brief-text">Copy</button>
-          <button type="button" class="btn" data-download="brief-text" data-name="project-brief.md">Download</button>
-          <button type="button" class="btn ghost" data-reset="brief">Reset to generated</button>
+          <button type="button" class="btn primary" data-copy="brief-text">{% t "Copy" %}</button>
+          <button type="button" class="btn" data-download="brief-text" data-name="project-brief.md">{% t "Download" %}</button>
+          <button type="button" class="btn ghost" data-reset="brief">{% t "Reset to generated" %}</button>
         </div>
       </div>
 
       <div role="tabpanel" id="panel-checklist" aria-labelledby="tab-checklist" class="panel" hidden>
-        <p class="hint">Only confirmed items are listed. Pending decisions are marked To be confirmed.</p>
-        <textarea id="checklist-text" class="editor" rows="18" spellcheck="true" aria-label="Editable checklist">{{ checklist_text }}</textarea>
+        <h2 class="print-h">{% t "Checklist" %}</h2>
+        <p class="hint">{% t "Only confirmed items are listed. Pending decisions are marked To be confirmed." %}</p>
+        <textarea id="checklist-text" class="editor" rows="18" spellcheck="true" aria-label="{% t 'Editable checklist' %}">{{ checklist_text }}</textarea>
         <div class="toolbar">
-          <button type="button" class="btn primary" data-copy="checklist-text">Copy</button>
-          <button type="button" class="btn" data-download="checklist-text" data-name="deliverables-checklist.md">Download</button>
-          <button type="button" class="btn ghost" data-reset="checklist">Reset to generated</button>
+          <button type="button" class="btn primary" data-copy="checklist-text">{% t "Copy" %}</button>
+          <button type="button" class="btn" data-download="checklist-text" data-name="deliverables-checklist.md">{% t "Download" %}</button>
+          <button type="button" class="btn ghost" data-reset="checklist">{% t "Reset to generated" %}</button>
         </div>
       </div>
 
       <div role="tabpanel" id="panel-questions" aria-labelledby="tab-questions" class="panel" hidden>
-        <p class="hint">Ordered by importance. Edit, then copy and send to the client.</p>
-        <textarea id="questions-text" class="editor" rows="18" spellcheck="true" aria-label="Editable questions for the client">{{ questions_value }}</textarea>
+        <h2 class="print-h">{% t "Questions" %}</h2>
+        <p class="hint">{% t "Ordered by importance. Choose a style, edit, then copy and send to the client." %}</p>
+        <div class="styles" role="group" aria-label="{% t 'Message style' %}">
+          <button type="button" class="chip on" data-style="standard">{% t "Standard" %}</button>
+          <button type="button" class="chip" data-style="email">{% t "Email" %}</button>
+          <button type="button" class="chip" data-style="chat">{% t "Chat message" %}</button>
+          <label class="check"><input type="checkbox" id="only-high" {% if high_count == 0 or high_count == questions|length %}disabled{% endif %}> {% t "High priority only" %}</label>
+        </div>
+        <div class="subject-row" id="subject-row" hidden>
+          <label for="mail-subject" class="field-label">{% t "Email subject" %}</label>
+          <input type="text" id="mail-subject" maxlength="200">
+        </div>
+        <textarea id="questions-text" class="editor" rows="18" spellcheck="true" aria-label="{% t 'Editable questions for the client' %}">{{ questions_value }}</textarea>
         <div class="toolbar">
-          <button type="button" class="btn primary" data-copy="questions-text">Copy message</button>
-          <button type="button" class="btn" data-download="questions-text" data-name="client-questions.txt">Download</button>
-          <button type="button" class="btn ghost" data-reset="questions">Reset to generated</button>
+          <button type="button" class="btn primary" data-copy="questions-text">{% t "Copy message" %}</button>
+          <button type="button" class="btn" id="wa-btn">{% t "Send on WhatsApp" %}</button>
+          <button type="button" class="btn" id="mail-btn">{% t "Open in email app" %}</button>
+          <button type="button" class="btn" data-download="questions-text" data-name="client-questions.txt">{% t "Download" %}</button>
+          <button type="button" class="btn ghost" data-reset="questions">{% t "Reset to generated" %}</button>
         </div>
       </div>
     </section>
   </div>
-  <p class="toast" id="toast" role="status" aria-live="polite" hidden></p>
 </div>
 {{ original|json_script:"original-data" }}
 {{ generated|json_script:"generated-data" }}
+{{ variants|json_script:"variants-data" }}
 {% endblock %}
 {% block scripts %}<script src="{% static 'js/review.js' %}"></script>{% endblock %}

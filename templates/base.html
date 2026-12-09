@@ -1,24 +1,69 @@
-{% load static %}<!DOCTYPE html>
-<html lang="en">
+{% load static br %}<!DOCTYPE html>
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#eef1f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0f1e" media="(prefers-color-scheme: dark)">
   <title>{% block title %}BriefReady{% endblock %}</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232447e8'/%3E%3Cpath d='M9 10h14' stroke='%237be0a4' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M9 16h10' stroke='%23ffd65a' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M9 22h6' stroke='%23ff8fa6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("br_theme");
+        if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = "light"; }
+    })();
+  </script>
+  <link rel="preload" href="{% static 'fonts/bricolage-grotesque-latin-wght-normal.woff2' %}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{% static 'css/app.css' %}">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">{% t "Skip to content" %}</a>
   <header class="top">
-    <a class="brand" href="{% url 'reviewer:index' %}"><span class="brand-mark" aria-hidden="true">B</span>BriefReady</a>
-    <nav aria-label="Main">
-      <a href="{% url 'reviewer:index' %}">New review</a>
-      <a href="{% url 'reviewer:saved' %}">Saved briefs</a>
-    </nav>
+    <div class="top-in">
+      <a class="brand" href="{% url 'reviewer:index' %}">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M9 10h14" stroke="#7be0a4" stroke-width="3" stroke-linecap="round"/><path d="M9 16h10" stroke="#ffd65a" stroke-width="3" stroke-linecap="round"/><path d="M9 22h6" stroke="#ff8fa6" stroke-width="3" stroke-linecap="round"/></svg>
+        <span>BriefReady</span>
+      </a>
+      <nav class="main-nav" aria-label="{% t 'Main' %}">
+        <a href="{% url 'reviewer:index' %}" {% if request.resolver_match.url_name == 'index' %}aria-current="page"{% endif %}>{% t "New review" %}</a>
+        <a href="{% url 'reviewer:saved' %}" {% if request.resolver_match.url_name == 'saved' %}aria-current="page"{% endif %}>{% t "Saved briefs" %}</a>
+      </nav>
+      <div class="tools">
+        <details class="menu" id="lang-menu">
+          <summary class="icon-btn lang-btn" aria-label="{% t 'Language' %}: {{ current_language }}">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 4 5.7 4 9s-1.4 6.3-4 9c-2.6-2.7-4-5.7-4-9s1.4-6.3 4-9z"/></svg>
+            <span class="lang-short">{{ current_short }}</span>
+          </summary>
+          <form class="menu-panel" method="post" action="{% url 'reviewer:set_language' %}" id="lang-form">
+            {% csrf_token %}
+            <input type="hidden" name="next" value="{{ request.get_full_path }}">
+            {% if original and not brief_id %}<input type="hidden" name="request_text" value="{{ original.text }}">{% endif %}
+            <p class="menu-title" id="lang-title">{% t "Language" %}</p>
+            <div role="group" aria-labelledby="lang-title">
+              {% for l in languages %}
+              <button type="submit" name="lang" value="{{ l.code }}" class="menu-item" lang="{{ l.code }}" {% if l.active %}aria-current="true"{% endif %}>{{ l.name }}</button>
+              {% endfor %}
+            </div>
+          </form>
+        </details>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="{% t 'Switch to dark mode' %}">
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </div>
+    </div>
   </header>
   <main id="main">{% block content %}{% endblock %}</main>
   <footer class="foot">
-    <p>BriefReady suggests, you decide. Nothing here is final until you edit it and send it to your client.</p>
+    <p>{% t "BriefReady suggests, you decide. Nothing here is final until you edit it and send it to your client." %}</p>
   </footer>
+  <p class="toast" id="toast" role="status" aria-live="polite" hidden></p>
+  {{ js_i18n|json_script:"i18n-data" }}
+  <script src="{% static 'js/site.js' %}"></script>
   {% block scripts %}{% endblock %}
 </body>
 </html>

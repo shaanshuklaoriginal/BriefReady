@@ -77,6 +77,7 @@ MIDDLEWARE = [
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
+    "reviewer.middleware.LanguageMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware",
@@ -95,6 +96,7 @@ TEMPLATES = [
                 "django.template.context_processors.request",
                 "django.contrib.auth.context_processors.auth",
                 "django.contrib.messages.context_processors.messages",
+                "reviewer.context.i18n",
             ],
         },
     },
@@ -134,7 +136,8 @@ AUTH_PASSWORD_VALIDATORS = [
 
 LANGUAGE_CODE = "en-us"
 
-TIME_ZONE = "UTC"
+# Dates are stored in UTC and shown in Indian time.
+TIME_ZONE = "Asia/Kolkata"
 
 USE_I18N = True
 
@@ -164,5 +167,8 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 MAX_REQUEST_CHARS = 5000
 MIN_REQUEST_CHARS = 10
 MAX_SAVED_BRIEFS_PER_SESSION = 100
+# A request plus the client's replies to it (used when re-checking and saving).
+MAX_THREAD_CHARS = 8000
+CSRF_FAILURE_VIEW = "reviewer.views.csrf_failure"
 SESSION_COOKIE_AGE = 60 * 60 * 24 * 90
 

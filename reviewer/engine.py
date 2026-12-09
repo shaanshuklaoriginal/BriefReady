@@ -13,6 +13,8 @@ from bisect import bisect_right
 from django.utils.html import escape
 from django.utils.safestring import mark_safe
 
+from .i18n import identity, translator
+
 # --------------------------------------------------------------------------
 # Categories (the 10 decision checks) in priority order.
 # tier: High / Medium / Low, used to sort the client questions.
@@ -576,7 +578,7 @@ def build_groups(items):
     return groups
 
 
-def highlight_html(text, items):
+def highlight_html(text, items, tr=identity):
     spans = sorted(
         [i for i in items if i["start"] is not None],
         key=lambda i: (i["start"], -(i["end"] - i["start"])),
@@ -588,7 +590,7 @@ def highlight_html(text, items):
         out.append(escape(text[pos: it["start"]]))
         out.append(
             '<mark class="hl hl-%s" data-item="%s" tabindex="0" title="%s: %s">%s</mark>'
-            % (it["status"], it["id"], it["status_label"], escape(GROUP[it["group"]]["name"]),
+            % (it["status"], it["id"], it["status_label"], escape(tr(GROUP[it["group"]]["name"])),
                escape(text[it["start"]: it["end"]]))
         )
         pos = it["end"]
@@ -612,48 +614,53 @@ def _confirmed_values(group):
 TBC = "To be confirmed"
 
 
-def make_brief(groups):
+def make_brief(groups, tr=identity):
     by = {g["key"]: g for g in groups}
+    tbc = tr(TBC)
 
     def lines(key, label):
         g = by[key]
+        label = tr(label)
         vals = _confirmed_values(g)
         out = []
         if vals:
             out.append(f"- {label}: " + "; ".join(vals))
         if g["unresolved"]:
             terms = _terms(g)
-            note = f" (client wrote {terms})" if terms else ""
-            out.append(f"- {label}: {TBC}{note}" if not vals else f"- {label} (more detail): {TBC}{note}")
+            note = " " + tr("(client wrote {terms})").format(terms=terms) if terms else ""
+            if not vals:
+                out.append(f"- {label}: {tbc}{note}")
+            else:
+                out.append(f"- {label} {tr('(more detail)')}: {tbc}{note}")
         return out
 
     out = [
-        "PROJECT BRIEF - DRAFT, verify with client",
-        "Built only from details stated in the original request. Anything not stated is marked To be confirmed.",
+        tr("PROJECT BRIEF - DRAFT, verify with client"),
+        tr("Built only from details stated in the original request. Anything not stated is marked To be confirmed."),
         "",
-        "DELIVERABLE",
+        tr("DELIVERABLE"),
         *lines("deliverable", "Type"),
         "",
-        "SCOPE",
+        tr("SCOPE"),
         *lines("pages", "Pages / screens"),
         *lines("features", "Key features"),
         "",
-        "RESPONSIBILITIES",
+        tr("RESPONSIBILITIES"),
         *lines("content", "Content provided by"),
         *lines("decision", "Final approval by"),
         "",
-        "DESIGN",
+        tr("DESIGN"),
         *lines("design", "Design / branding"),
         "",
-        "TIMELINE AND COMMERCIALS",
+        tr("TIMELINE AND COMMERCIALS"),
         *lines("deadline", "Deadline"),
         *lines("budget", "Budget"),
         *lines("revisions", "Revisions / support"),
         "",
-        "TECHNICAL",
+        tr("TECHNICAL"),
         *lines("platform", "Platform / hosting"),
         "",
-        "ACCEPTANCE",
+        tr("ACCEPTANCE"),
         *lines("done", "Definition of done"),
     ]
     return "\n".join(out)
@@ -666,27 +673,28 @@ CHECK_LABEL = {
 }
 
 
-def make_checklist(groups):
-    out = ["DELIVERABLES CHECKLIST - from confirmed details only", ""]
+def make_checklist(groups, tr=identity):
+    tbc = tr(TBC)
+    out = [tr("DELIVERABLES CHECKLIST - from confirmed details only"), ""]
     any_conf = False
     for g in groups:
         for v in _confirmed_values(g):
             any_conf = True
-            out.append(f"- [ ] {CHECK_LABEL[g['key']]}: {v}")
+            out.append(f"- [ ] {tr(CHECK_LABEL[g['key']])}: {v}")
     if not any_conf:
-        out.append("- [ ] Nothing is confirmed yet")
-    out += ["", f"PENDING - {TBC.upper()}"]
+        out.append("- [ ] " + tr("Nothing is confirmed yet"))
+    out += ["", tr("PENDING - TO BE CONFIRMED")]
     pending = [g for g in groups if g["unresolved"]]
     if pending:
         for g in pending:
-            out.append(f"- [ ] {g['name']}: {TBC}")
+            out.append(f"- [ ] {g['name']}: {tbc}")
     else:
-        out.append("- [x] Nothing pending")
+        out.append("- [x] " + tr("Nothing pending"))
     return "\n".join(out)
 
 
-def make_questions(groups):
-    deliverable = "project"
+def make_questions(groups, tr=identity):
+    deliverable = tr("project")
     for i in next(g for g in groups if g["key"] == "deliverable")["items"]:
         if i["status"] == "confirmed":
             deliverable = i["value"].lower()
@@ -698,36 +706,46 @@ def make_questions(groups):
         spec = GROUP[g["key"]]
         terms = _terms(g)
         if terms and spec["q_unclear"]:
-            text = spec["q_unclear"].format(terms=terms)
+            text = tr(spec["q_unclear"]).format(terms=terms)
         else:
-            text = spec["q_missing"].format(deliverable=deliverable)
-        qs.append({"priority": spec["tier"], "text": text, "category": g["name"]})
+            text = tr(spec["q_missing"]).format(deliverable=deliverable)
+        qs.append({"priority": spec["tier"], "priority_label": tr(spec["tier"]), "text": text, "category": g["name"]})
     return qs
 
 
-def questions_text(qs):
+def questions_text(qs, tr=identity):
     if not qs:
-        return "No open questions - every key point is confirmed in the request."
-    out = ["Hi! Before I start, could you confirm these points so I don't have to guess?", ""]
+        return tr("No open questions - every key point is confirmed in the request.")
+    out = [tr("Hi! Before I start, could you confirm these points so I don't have to guess?"), ""]
     for n, q in enumerate(qs, 1):
-        out.append(f"{n}. [{q['priority']}] {q['text']}")
+        out.append(f"{n}. [{q.get('priority_label', q['priority'])}] {q['text']}")
     return "\n".join(out)
 
 
-def analyze(text):
+def analyze(text, lang="en"):
+    """Analyse a request. ``lang`` only changes the wording of the output, never the rules."""
+    tr = translator(lang)
     text = normalize(text)
     items = order_items(find_items(text))
+    for it in items:
+        it["status_label"] = tr(it["status_label"])
+        it["why"] = tr(it["why"])
+        if it["kind"] == "missing":
+            it["title"] = tr(it["title"])
     groups = build_groups(items)
-    qs = make_questions(groups)
+    for g in groups:
+        g["name"] = tr(g["name"])
+        g["status_label"] = tr(g["status_label"])
+    qs = make_questions(groups, tr)
     counts = {s: sum(1 for i in items if i["status"] == s) for s in STATUS_ORDER}
     return {
         "text": text,
         "items": items,
         "groups": groups,
         "counts": counts,
-        "highlighted": highlight_html(text, items),
-        "brief": make_brief(groups),
-        "checklist": make_checklist(groups),
+        "highlighted": highlight_html(text, items, tr),
+        "brief": make_brief(groups, tr),
+        "checklist": make_checklist(groups, tr),
         "questions": qs,
-        "questions_text": questions_text(qs),
+        "questions_text": questions_text(qs, tr),
     }

@@ -1,0 +1,30 @@
+"""Strings used by JavaScript (toasts, confirmations, status text). Sent to the page as JSON in the
+visitor's language. Keep this list in step with static/js/*.js; a test checks every key is translated."""
+
+JS_STRINGS = [
+    "Copied",
+    "Copy failed. Select the text and copy manually.",
+    "Replace your edits with the generated text?",
+    "Reset",
+    "Restored your earlier edits",
+    "Saving...",
+    "Saved",
+    "Saved to this browser's list",
+    "Could not save.",
+    "Could not save. Check your connection.",
+    "Unsaved changes",
+    "Switching the message style will replace your edits. Continue?",
+    "Changing the language rebuilds the brief, checklist and questions in that language, and your edits to them are lost. Continue?",
+    "Checking the reply rebuilds the brief, checklist and questions, and your edits to them are lost. Continue?",
+    "Pasted from clipboard",
+    "The clipboard is empty or blocked. Press and hold in the box, then paste.",
+    "Please choose a .txt file smaller than 200 KB.",
+    "Could not read that file.",
+    "File loaded",
+    "Listening... speak now",
+    "Nothing was heard. Try again.",
+    "The microphone is blocked. Allow it in the browser settings.",
+    "Switch to dark mode",
+    "Switch to light mode",
+    "Delete this saved brief?",
+]

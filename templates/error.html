@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% load br %}
+{% block title %}{% if kind == "not_found" %}{% t "Page not found" %}{% elif kind == "csrf" %}{% t "Security check failed" %}{% else %}{% t "Something went wrong" %}{% endif %} - BriefReady{% endblock %}
+{% block content %}
+<section class="narrow sheet center-box">
+  <p class="err-code" aria-hidden="true">{{ code }}</p>
+  {% if kind == "not_found" %}
+  <h1 class="display sm">{% t "Page not found" %}</h1>
+  <p class="lede">{% t "This page does not exist, or this saved brief belongs to another browser." %}</p>
+  {% elif kind == "csrf" %}
+  <h1 class="display sm">{% t "Security check failed" %}</h1>
+  <p class="lede">{% t "Your session may have expired, or cookies are blocked. Go back, reload the page and try again." %}</p>
+  {% else %}
+  <h1 class="display sm">{% t "Something went wrong" %}</h1>
+  <p class="lede">{% t "The server could not finish this request. Please try again in a moment." %}</p>
+  {% endif %}
+  <p><a class="btn primary" href="{% url 'reviewer:index' %}">{% t "Go to the home page" %}</a></p>
+</section>
+{% endblock %}
