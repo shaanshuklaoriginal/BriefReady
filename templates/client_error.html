@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% load br %}
+{% block title %}{% t "This link cannot be opened" %} - BriefReady{% endblock %}
+{% block content %}
+<section class="narrow client" id="client-gone">
+  <h1 class="display sm">{% t "This link cannot be opened" %}</h1>
+  {% if kind == "expired" %}<p class="lede">{% t "This link has expired. Ask the person who sent it to make a new one." %}</p>
+  {% elif kind == "revoked" %}<p class="lede">{% t "This link was cancelled by the person who sent it. Ask them for a new one." %}</p>
+  {% else %}<p class="lede">{% t "This link is not valid. Check that you copied the whole link, or ask the person who sent it to send it again." %}</p>{% endif %}
+</section>
+{% endblock %}

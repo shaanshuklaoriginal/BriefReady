@@ -8,11 +8,13 @@ Public entry point: ``analyze(text) -> dict``.
 """
 
 import re
+import unicodedata
 from bisect import bisect_right
 
 from django.utils.html import escape
 from django.utils.safestring import mark_safe
 
+from . import multilingual as ml
 from .i18n import identity, translator
 
 # --------------------------------------------------------------------------
@@ -399,12 +401,13 @@ VAGUE = [
 # Helpers
 # --------------------------------------------------------------------------
 
-SEGMENT_RE = re.compile(r"(?:[^.!?\n]|[.!?](?!\s|$))+(?:[.!?]+(?=\s|$))?")
+SEGMENT_RE = re.compile(r"(?:[^.!?।\n]|[.!?।](?!\s|$))+(?:[.!?।]+(?=\s|$))?")
 STATUS_ORDER = {"confirmed": 0, "unclear": 1, "missing": 2}
 STATUS_LABEL = {"confirmed": "Confirmed", "unclear": "Unclear", "missing": "Missing"}
 
 
 def normalize(text):
+    text = unicodedata.normalize("NFC", text)
     text = text.replace("\r\n", "\n").replace("\r", "\n")
     text = re.sub(r"[ \t ]+", " ", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
@@ -452,8 +455,16 @@ def norm_key(s):
 # --------------------------------------------------------------------------
 
 
-def find_items(text):
+def find_items(text, use_ml=False):
+    """Find every labelled point. ``use_ml`` adds the Hindi, Marathi and Hinglish patterns; the text
+    that is matched is a same-length copy (Devanagari digits as 0-9), so positions and quotes always
+    come from the client's own characters."""
     segs = Segments(text)
+    mtext = ml.fold(text) if use_ml else text
+
+    def grab(m):
+        return text[m.start(): m.end()]
+
     found = []  # dicts: group, status, title, value, quote, why, start, end, kind
     seen = set()
 
@@ -478,28 +489,28 @@ def find_items(text):
         return True
 
     # Content the client supplies (logo, images...) is not a deliverable
-    supplied = [m.span() for pat in CONTENT_CONFIRM for m in pat.finditer(text)]
+    supplied = [m.span() for pat in CONTENT_CONFIRM + (ml.CONTENT_CONFIRM_ML if use_ml else []) for m in pat.finditer(mtext)]
 
     # Deliverable type
-    for m in DELIVERABLES.finditer(text):
+    for m in (x for pat in [DELIVERABLES] + (ml.DELIVERABLES_ML if use_ml else []) for x in pat.finditer(mtext)):
         if covered(supplied, m.start(), m.end()):
             continue
-        v = clean(m.group(0))
+        v = clean(grab(m))
         add("deliverable", "confirmed", v, v, m.start(), m.end(), "Named as something to deliver.", "deliverable")
 
     claimed = []  # confirmed spans, used to avoid double-reporting a keyword inside a clause
 
     # Key features: requirement clauses first, then keywords not already inside a clause
-    for pat in FEATURE_CLAUSE:
-        for m in pat.finditer(text):
-            value = clean(m.group(0), 140)
+    for pat in FEATURE_CLAUSE + (ml.FEATURE_CLAUSE_ML if use_ml else []):
+        for m in pat.finditer(mtext):
+            value = clean(grab(m), 140)
             if add("features", "confirmed", value, value, m.start(), m.end(),
                    "Stated as a requirement.", "feature"):
                 claimed.append((m.start(), m.end()))
-    for m in FEATURE_KW.finditer(text):
+    for m in (x for pat in [FEATURE_KW] + (ml.FEATURE_KW_ML if use_ml else []) for x in pat.finditer(mtext)):
         if covered(claimed, m.start(), m.end()):
             continue
-        v = clean(m.group(0)).lower()
+        v = clean(grab(m)).lower()
         add("features", "confirmed", v, v, m.start(), m.end(), "Named feature.", "feature")
 
     # Other categories: explicit statements
@@ -509,7 +520,9 @@ def find_items(text):
         "revisions": "constraint", "decision": "responsibility",
     }
     for cat, patterns in CONFIRM.items():
-        matches = sorted((m for pat in patterns for m in pat.finditer(text)), key=lambda m: -(m.end() - m.start()))
+        if use_ml:
+            patterns = patterns + ml.CONFIRM_ML.get(cat, [])
+        matches = sorted((m for pat in patterns for m in pat.finditer(mtext)), key=lambda m: -(m.end() - m.start()))
         kept = []
         for m in matches:
             if covered(kept, m.start(), m.end()):
@@ -517,13 +530,14 @@ def find_items(text):
             if cat == "budget" and any(m.start() < b and a < m.end() for a, b in kept):
                 continue
             kept.append((m.start(), m.end()))
-            v = clean(m.group(0))
+            v = clean(grab(m))
             add(cat, "confirmed", v, v, m.start(), m.end(), "Stated explicitly.", kind_for[cat])
 
     # Vague terms
-    for pat, cat, why in VAGUE:
-        for m in pat.finditer(text):
-            v = clean(m.group(0))
+    for pat, cat, why in VAGUE + (ml.VAGUE_ML if use_ml else []):
+        why = why or VAGUE_DEFAULT_WHY[cat]
+        for m in pat.finditer(mtext):
+            v = clean(grab(m))
             add(cat, "unclear", v, v, m.start(), m.end(), why, "vague")
 
     # Topic mentioned but not settled (only if the category has nothing else)
@@ -533,9 +547,13 @@ def find_items(text):
     for cat, (pat, why) in MENTION.items():
         if have.get(cat):
             continue
-        m = pat.search(text)
+        pats = [pat]
+        if use_ml:
+            pats += ml.MENTION_ML.get(cat, []) + (ml.FEATURES_MENTION_ML if cat == "features" else [])
+        hits = [h for h in (p.search(mtext) for p in pats) if h]
+        m = min(hits, key=lambda h: h.start()) if hits else None
         if m:
-            v = clean(m.group(0))
+            v = clean(grab(m))
             add(cat, "unclear", v, v, m.start(), m.end(), why, "mention")
             have.setdefault(cat, set()).add("unclear")
 
@@ -709,7 +727,7 @@ def make_questions(groups, tr=identity):
             text = tr(spec["q_unclear"]).format(terms=terms)
         else:
             text = tr(spec["q_missing"]).format(deliverable=deliverable)
-        qs.append({"priority": spec["tier"], "priority_label": tr(spec["tier"]), "text": text, "category": g["name"]})
+        qs.append({"key": g["key"], "priority": spec["tier"], "priority_label": tr(spec["tier"]), "text": text, "category": g["name"]})
     return qs
 
 
@@ -723,10 +741,15 @@ def questions_text(qs, tr=identity):
 
 
 def analyze(text, lang="en"):
-    """Analyse a request. ``lang`` only changes the wording of the output, never the rules."""
+    """Analyse a request. ``lang`` only changes the wording of the output, never the rules.
+
+    The language of the request itself (English, Hindi, Marathi or Hinglish) is detected here and
+    decides whether the extra Hindi, Marathi and Hinglish patterns are used.
+    """
     tr = translator(lang)
     text = normalize(text)
-    items = order_items(find_items(text))
+    input_lang = ml.detect_thread(text)
+    items = order_items(find_items(text, ml.active(input_lang)))
     for it in items:
         it["status_label"] = tr(it["status_label"])
         it["why"] = tr(it["why"])
@@ -740,6 +763,7 @@ def analyze(text, lang="en"):
     counts = {s: sum(1 for i in items if i["status"] == s) for s in STATUS_ORDER}
     return {
         "text": text,
+        "input_lang": input_lang,
         "items": items,
         "groups": groups,
         "counts": counts,

@@ -2,7 +2,7 @@
 {% load static br %}
 {% block title %}{% t "Review" %} - BriefReady{% endblock %}
 {% block content %}
-<div class="review" id="review" data-brief-id="{{ brief_id }}" data-save-url="{% url 'reviewer:save' %}" data-lang="{{ lang }}">
+<div class="review" id="review" data-brief-id="{{ brief_id }}" data-save-url="{% url 'reviewer:save' %}" data-lang="{{ lang }}" data-source="{{ source|default:'' }}">
   {% csrf_token %}
 
   <header class="result sheet" aria-labelledby="verdict-h">
@@ -16,6 +16,7 @@
     </div>
     <div class="result-actions">
       <span class="save-state" id="save-state" role="status"></span>
+      <a class="btn quiet" id="versions-link" href="{% if brief_id %}{% url 'reviewer:versions' brief_id %}{% endif %}" {% if not brief_id %}hidden{% endif %}><span>{% t "Version history" %} (<span id="version-count">{{ version_count }}</span>)</span></a>
       <button type="button" class="btn quiet" id="print-btn">{% t "Print report" %}</button>
       <button type="button" class="btn primary" id="save-btn">{% t "Save" %}</button>
     </div>
@@ -46,13 +47,18 @@
       {% else %}
       <p>{% t "The reply did not settle any open check." %}</p>
       {% endif %}
-      <p class="hint">{% if progress.open_after == 0 %}{% t "No checks are open now." %}{% elif progress.open_after == 1 %}{% t "1 check still needs an answer." %}{% else %}{% t "{n} checks still need an answer." n=progress.open_after %}{% endif %} {% t "Save to keep this updated review as a new saved brief." %}</p>
+      {% if progress.scope %}{% include "_scope.html" with scope=progress.scope heading_id="guard-h" %}{% endif %}
+      <p class="hint">{% if progress.open_after == 0 %}{% t "No checks are open now." %}{% elif progress.open_after == 1 %}{% t "1 check still needs an answer." %}{% else %}{% t "{n} checks still need an answer." n=progress.open_after %}{% endif %} {% if brief_id %}{% t "Save to keep this as a new version of the saved brief." %}{% else %}{% t "Save to keep this updated review as a new saved brief." %}{% endif %}</p>
     </section>
     {% endif %}
   {% endif %}
 
-  {% if devanagari_note %}
-  <p class="notice info" role="note">{% t "This request is mostly in Hindi or Marathi. The review currently understands English wording, so many points may show as Missing. The text you paste is never changed." %}</p>
+  {% if last_change %}
+  <p class="notice warn" role="status" id="last-change"><span>{% t "Version {n} changed {c} confirmed detail(s) compared with version {p}." n=last_change.number c=last_change.count p=last_change.previous %}</span> <a href="{% url 'reviewer:versions' brief_id %}?a={{ last_change.previous }}&amp;b={{ last_change.number }}">{% t "See what changed" %}</a></p>
+  {% endif %}
+
+  {% if lang_note %}
+  <p class="notice info" role="note" id="lang-note" data-lang="{{ lang_note.lang }}">{{ lang_note.text }}</p>
   {% endif %}
 
   <div class="cols">
@@ -67,12 +73,15 @@
         <form class="reply" method="post" action="{% url 'reviewer:recheck' %}" id="reply-form">
           {% csrf_token %}
           <input type="hidden" name="request_text" value="{{ original.text }}">
+          <input type="hidden" name="brief_id" value="{{ brief_id }}" id="reply-brief-id">
           <h2 id="reply-h">{% t "Did the client reply?" %}</h2>
           <textarea id="reply_text" name="reply_text" rows="4" maxlength="{{ reply_max }}" aria-labelledby="reply-h" placeholder="{% t 'Paste the client\'s answer here' %}" required></textarea>
           <button type="submit" class="btn" id="reply-btn">{% t "Check the reply" %}</button>
           <p class="hint">{% t "The reply is added to the request below a divider, and the review shows what it settled." %}</p>
         </form>
       </section>
+
+      {% include "_share_panel.html" %}
     </div>
 
     <section class="work-col sheet">

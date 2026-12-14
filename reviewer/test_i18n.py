@@ -32,7 +32,7 @@ RICH = (
 
 # Latin-script tokens that are allowed to stay in the Hindi and Marathi pages: the product name, brand
 # and technology names, units, and the example words the English-only engine understands.
-ALLOWED_LATIN = {"BriefReady", "WhatsApp", "AI", "KB", "txt", "Android", "iOS", "modern", "ASAP"}
+ALLOWED_LATIN = {"English", "BriefReady", "WhatsApp", "AI", "KB", "txt", "Android", "iOS", "modern", "ASAP"}
 EXAMPLE_PHRASE = "Build a modern website quickly"
 
 

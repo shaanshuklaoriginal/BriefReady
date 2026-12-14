@@ -1,0 +1,19 @@
+{% load br %}
+{% if scope.guard %}
+<section class="guard" aria-labelledby="{{ heading_id }}">
+  <h3 id="{{ heading_id }}" class="h-sm">{% t "Scope guard" %}</h3>
+  <p class="hint">{% t "These confirmed details changed or grew. Agree them in writing before you carry on." %}</p>
+  <ul class="guard-list">
+    {% for c in scope.guard %}
+    <li class="guard-item sev-{{ c.severity|lower }}">
+      <div class="flag-head"><span class="sev">{{ c.severity_label }}</span><strong>{{ c.title }}</strong></div>
+      {% if c.old %}<div class="qpair"><p class="qlabel">{% t "Before" %}</p>{% for o in c.old %}<blockquote>{{ o.quote }}</blockquote>{% endfor %}</div>{% endif %}
+      {% if c.new %}<div class="qpair"><p class="qlabel">{% t "Now" %}</p>{% for n in c.new %}<blockquote>{{ n.quote }}</blockquote>{% endfor %}</div>{% endif %}
+      <p class="why">{{ c.advice }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% else %}
+<p class="guard-ok" role="status">{% t "No confirmed detail changed." %}</p>
+{% endif %}

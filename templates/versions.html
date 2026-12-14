@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% load br %}
+{% block title %}{% t "Version history" %} - BriefReady{% endblock %}
+{% block content %}
+<section class="narrow versions">
+  <p class="crumb"><a href="{% url 'reviewer:detail' brief.pk %}">&lsaquo; {% t "Back to the brief" %}</a></p>
+  <h1 class="display sm">{% t "Version history" %}</h1>
+  <p class="lede">{{ brief.title }}</p>
+
+  {% if rows|length > 1 %}
+  <form class="sheet compare-form" method="get" action="{% url 'reviewer:versions' brief.pk %}" id="compare-form">
+    <h2 class="h-sm">{% t "Compare two versions" %}</h2>
+    <div class="compare-pick">
+      <label for="cmp-a"><span class="field-label">{% t "Older version" %}</span>
+        <select id="cmp-a" name="a">{% for r in rows %}<option value="{{ r.v.number }}" {% if r.v.number == a %}selected{% endif %}>{% t "Version {n}" n=r.v.number %}</option>{% endfor %}</select></label>
+      <label for="cmp-b"><span class="field-label">{% t "Newer version" %}</span>
+        <select id="cmp-b" name="b">{% for r in rows %}<option value="{{ r.v.number }}" {% if r.v.number == b %}selected{% endif %}>{% t "Version {n}" n=r.v.number %}</option>{% endfor %}</select></label>
+      <button type="submit" class="btn primary">{% t "Compare" %}</button>
+    </div>
+  </form>
+  {% endif %}
+
+  {% if choice_error %}<p class="notice error" role="alert">{{ choice_error }}</p>{% endif %}
+
+  {% if compare %}
+  <section class="sheet compare" id="compare-result" aria-labelledby="cmp-h">
+    <h2 id="cmp-h" class="h-sm">{% t "Version {a} to version {b}" a=compare.old.number b=compare.new.number %}</h2>
+    <p class="progress-score">{% t "Readiness went from {a} to {b}." a=compare.before_score b=compare.after_score %}</p>
+    {% include "_scope.html" with scope=compare.scope heading_id="cmp-guard-h" %}
+
+    {% if compare.scope.changes|length > compare.scope.guard|length %}
+    <h3 class="h-sm sub">{% t "Other confirmed details" %}</h3>
+    <ul class="changes">
+      {% for c in compare.scope.changes %}{% if c.severity != "High" and c.severity != "Medium" %}<li><strong>{{ c.title }}</strong> {% for n in c.new %}<span class="val">{{ n.value }}</span>{% endfor %}{% for o in c.old %}<span class="val gone">{{ o.value }}</span>{% endfor %}</li>{% endif %}{% endfor %}
+    </ul>
+    {% endif %}
+
+    {% if compare.status_changes %}
+    <h3 class="h-sm sub">{% t "Checks that moved" %}</h3>
+    <ul class="changes">
+      {% for c in compare.status_changes %}<li><strong>{{ c.name }}</strong> <span class="badge st-{{ c.from }}">{{ c.from_label }}</span> <span class="to" aria-hidden="true">&rsaquo;</span> <span class="badge st-{{ c.to }}">{{ c.to_label }}</span></li>{% endfor %}
+    </ul>
+    {% endif %}
+
+    <h3 class="h-sm sub">{% t "Request text" %}</h3>
+    {% if compare.text_changes %}
+    <ul class="diff">
+      {% for c in compare.text_changes %}<li class="{{ c.op }}"><span class="mark" aria-hidden="true">{% if c.op == "added" %}+{% else %}&minus;{% endif %}</span><span class="sr-only">{% if c.op == "added" %}{% t "Added" %}{% else %}{% t "Removed" %}{% endif %}: </span>{{ c.text }}</li>{% endfor %}
+    </ul>
+    {% else %}
+    <p class="hint">{% t "The request text is the same in both versions." %}</p>
+    {% endif %}
+
+    {% if compare.brief_changes %}
+    <h3 class="h-sm sub">{% t "Brief" %}</h3>
+    <ul class="diff">
+      {% for c in compare.brief_changes %}<li class="{{ c.op }}"><span class="mark" aria-hidden="true">{% if c.op == "added" %}+{% else %}&minus;{% endif %}</span><span class="sr-only">{% if c.op == "added" %}{% t "Added" %}{% else %}{% t "Removed" %}{% endif %}: </span>{{ c.text }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+  </section>
+  {% endif %}
+
+  <h2 class="h-sm list-h">{% t "All versions" %}</h2>
+  <ol class="vlist" id="version-list">
+    {% for r in rows %}
+    <li class="sheet">
+      <div class="vmain">
+        <strong>{% t "Version {n}" n=r.v.number %}{% if r.is_latest %} <span class="badge st-confirmed">{% t "Current" %}</span>{% endif %}</strong>
+        <span class="meta">{{ r.kind_label }} &middot; {{ r.when }}</span>
+        <span class="mini">
+          <span class="saved-score v-{{ r.verdict }}"><span class="sr-only">{% t "Readiness score" %}: </span>{{ r.score }}</span>
+          <span class="badge st-confirmed">{{ r.counts.confirmed }}</span>
+          <span class="badge st-unclear">{{ r.counts.unclear }}</span>
+          <span class="badge st-missing">{{ r.counts.missing }}</span>
+        </span>
+      </div>
+      {% if not r.is_latest %}
+      <form method="post" action="{% url 'reviewer:restore' brief.pk r.v.number %}" data-confirm="{% t 'Use this version as the current brief? The current content is kept as a version.' %}">{% csrf_token %}<button class="btn sm" type="submit">{% t "Use this version" %}</button></form>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+  {% if rows|length < 2 %}<p class="hint">{% t "A new version is stored each time you press Save after something changed, for example after adding the client's reply." %}</p>{% endif %}
+</section>
+{% endblock %}
+{% block scripts %}{% load static %}<script src="{% static 'js/saved.js' %}"></script>{% endblock %}

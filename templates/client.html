@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% load br static %}
+{% block title %}{% t "Questions about your project" %} - BriefReady{% endblock %}
+{% block content %}
+<section class="narrow client" id="client-page">
+  <h1 class="display sm">{% t "A few questions before the work starts" %}</h1>
+  <p class="lede">{% t "The person who sent you this link needs these answers to give you a clear plan and price. You do not need an account. Answer what you can; you can come back to this page until {date}." date=expires %}</p>
+
+  {% if sent %}<p class="notice ok" role="status" id="client-sent">{% t "Thank you. Your answers were sent. You can change them below until the link expires." %}</p>{% endif %}
+  {% if error %}<p class="notice error" role="alert" id="client-error">{{ error }}</p>{% endif %}
+
+  <form method="post" action="{% url 'reviewer:client' token %}" id="client-form" novalidate>
+    {% csrf_token %}
+    <ol class="cq-list">
+      {% for q in rows %}
+      <li class="sheet cq" data-key="{{ q.key }}">
+        <label for="a_{{ q.key }}" class="cq-label">
+          <span class="cq-name">{{ q.name }}</span>
+          <span class="cq-text">{{ q.text }}</span>
+        </label>
+        <textarea id="a_{{ q.key }}" name="a_{{ q.key }}" rows="3" maxlength="{{ max_chars }}" autocomplete="off" aria-describedby="cq-help">{{ q.answer }}</textarea>
+        {% if q.chips %}
+        <div class="chips" role="group" aria-label="{% t 'Quick answers' %}">
+          {% for c in q.chips %}<button type="button" class="chip" data-fill="a_{{ q.key }}" data-text="{{ c }}">{{ c }}</button>{% endfor %}
+        </div>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+    <p class="hint" id="cq-help">{% t "Not sure? Write what you know, or leave it blank. Nothing here is a contract." %}</p>
+    <button type="submit" class="btn primary lg" id="client-send">{% t "Send my answers" %}</button>
+  </form>
+</section>
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/client.js' %}"></script>{% endblock %}

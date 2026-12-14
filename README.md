@@ -4,6 +4,14 @@ Paste one project request. BriefReady separates **Confirmed** details from **Unc
 
 Built for CodeCrafters India 2026 (team Kanda Poha, solo: Shaan Shukla). Stack: HTML, CSS, vanilla JavaScript, Django. SQLite3 locally, Neon PostgreSQL in production, hosted on Vercel.
 
+**Round 3 (final product) adds three things**, each described below with how to try it and where its tests are:
+
+1. **Hindi, Marathi and Hinglish requests are understood**, not just shown with a notice (`reviewer/multilingual.py`).
+2. **A private answer link for the client**: the client opens it without an account, sees only the open questions, answers them, and the answers flow into the review (`reviewer/sharing.py`).
+3. **Version history and a scope-change guard**: every saved version is kept, two versions can be compared, and a later client message that changes something already confirmed is flagged with both quotes (`reviewer/versions.py`, `reviewer/scope.py`).
+
+Try it in 2 minutes: open the home page, paste a request (or tap an example; the last three examples are in Hindi, Marathi and Hinglish), press **Save**, press **Create client link**, open that link in a private window, answer, then go back and press **Check these answers** and **Version history**.
+
 ## Run locally
 
 Local development needs **no environment variables**: it uses SQLite and `DEBUG` is on.
@@ -51,11 +59,61 @@ All visible text is looked up by its English wording: `{% t "..." %}` in templat
 
 To add a string: write it in English where it is used, add it to both tables, run `python manage.py test`. To add a language: add it to `LANGUAGES` in `reviewer/i18n.py` and create its table.
 
-The analysis itself still reads **English** wording. A request written in Hindi or Marathi is accepted, shown unchanged, and flagged with a notice.
+The interface language and the language of the *request* are independent: the interface can be English while the pasted request is Hindi, and the other way round. See "Hindi, Marathi and Hinglish requests" below.
 
 ### Fonts
 
 Fonts are self-hosted in `static/fonts/` (no external requests): Bricolage Grotesque, Literata, Noto Sans Devanagari and Noto Serif Devanagari, all under the SIL Open Font License 1.1 (`static/fonts/LICENSE-OFL-1.1.txt`).
+
+## Round 3 features
+
+### 1. Hindi, Marathi and Hinglish requests
+
+`reviewer/multilingual.py` detects the language of each block of text (`en`, `hi`, `mr`, or `hinglish` for Hindi written in Roman letters) and adds Devanagari and Roman-script vocabulary to the same rule engine. The output rules do not change: every Confirmed / Unclear / Missing point still quotes the client's own words, in the client's own script.
+
+- English requests go through exactly the same patterns as before. A golden snapshot test (`reviewer/testdata/english_golden.json`, 27 samples) fails if English output changes by a single character.
+- Devanagari digits are read as numbers, so "१५ मार्च २०२७" and "५०,००० रुपये" are a date and an amount. "हज़ार", "लाख", "hazaar" and "lakh" are understood.
+- Mixed threads work per block: a Hindi request followed by an English client reply is analysed block by block.
+- A short note appears above the review when the request is not English, saying which language was recognised and that unusual wording may need a manual check.
+- The eleven risk flags also work in all three languages.
+
+Accuracy is measured, not assumed. `reviewer/labelled_ml.py` holds hand-labelled requests, each with the expected state (Confirmed / Unclear / Missing) of every check:
+
+| Set | Requests | Points | Result |
+|---|---|---|---|
+| DEV (used while building the vocabulary) | 30 (10 Hindi, 10 Marathi, 10 Hinglish) | 330 | 100% after tuning (first run 90.9%) |
+| HELDOUT (written afterwards, not used for tuning) | 15 (5 per language) | 165 | **97.0% on the first run** (hi 98.2%, mr 94.5%, hinglish 98.2%); 100% after fixing the 5 misses |
+
+The 97.0% first-run figure on unseen text is the honest estimate; the 100% figures are on text the rules were fitted to. Two labels in the DEV set were corrected so that Hindi and Marathi follow the same rule as English (for example, a supplied logo counts as content). Both sets run as tests and must stay at 85% or higher per language: `python manage.py test reviewer.test_multilingual`.
+
+### 2. Private answer link for the client
+
+From a saved brief, **Create client link** makes a link such as `/c/<random token>/`.
+
+- The freelancer picks how long it works (1, 3, 7, 14 or 30 days; default 7), the language the client sees, and whether to ask only the High-priority questions. At most 5 links are active per brief.
+- The client needs no account. The page shows only the open questions (with the vague words the client used), one-tap answer chips for common answers, and **Send my answers**. Answers can be changed until the link expires.
+- The freelancer sees how many questions were answered and each answer, and presses **Check these answers**. The answers are added as a client reply to the existing reply check (same engine, same score movement, same scope guard) and the result can be saved as a new version.
+- Privacy: tokens are random and unguessable; an unknown token gives 404, an expired or revoked one 410. The page sends `Cache-Control: no-store`, `X-Robots-Tag: noindex` and `Referrer-Policy: same-origin`, so the token is not sent to other sites or indexed. Links can be revoked at any time.
+- The client page never shows the original request, the brief, the checklist, other links, saved briefs or the navigation. Tests assert this.
+
+### 3. Version history and scope-change guard
+
+- **Version history** (`/b/<id>/versions/`): a Save that changes something creates the next version (kinds: Saved, Client reply added, Link answers added, Edited, Restored). Saving unchanged text does nothing ("No changes since version N"). Up to 50 versions per brief are kept. **Use this version** restores an old version as a *new* one, so nothing is lost.
+- **Compare two versions** shows the readiness score movement, which confirmed details changed, which checks moved (for example Missing to Confirmed) and the line-by-line differences of the request, brief, checklist and questions.
+- **Scope guard** (`reviewer/scope.py`): when a later client message changes something already confirmed, the review shows a warning with **both quotes**, "Before" and "Now". High: changed deadline, budget, revision rounds, page count, deliverable, platform or decision maker. Medium: added features, pages, deliverable, platform or content. Dates, amounts and counts are normalised first, so "15 March 2027" and "15/3/2027" are the same value while "Rs 50,000" and "Rs 80,000" are a change.
+
+### Pages and routes
+
+| Route | Purpose |
+|---|---|
+| `/` , `/review/`, `/recheck/` | Paste a request, see the review, check a client reply |
+| `/save/`, `/saved/`, `/b/<id>/`, `/b/<id>/delete/` | Saved briefs (tied to the browser session) |
+| `/b/<id>/versions/`, `/b/<id>/versions/<n>/restore/` | Version history, compare, restore |
+| `/b/<id>/share/`, `/b/<id>/share/<link>/revoke/`, `/b/<id>/share/<link>/check/` | Create, revoke and check a client link |
+| `/c/<token>/` | The client's answer page (no account) |
+| `/lang/` | Language switch |
+
+Models (`reviewer/models.py`): `Brief`, `BriefVersion`, `ShareLink`, `ClientAnswer`. Migrations `0002_brief_versions` and `0003_client_links` are additive; existing briefs get their current text as version 1.
 
 ## Environment variables
 
@@ -121,9 +179,11 @@ python manage.py showmigrations      # every line should show [X]
 
 Windows PowerShell: `$env:DATABASE_URL = "postgresql://..."`. Do not put `DJANGO_ENV=production` on this command unless you also set `DJANGO_SECRET_KEY`.
 
-`migrate` is safe to repeat: with nothing to do it prints "No migrations to apply". It creates `reviewer_brief`, `django_session` and Django's auth/admin tables, and it never drops data.
+`migrate` is safe to repeat: with nothing to do it prints "No migrations to apply". It creates `reviewer_brief`, `reviewer_briefversion`, `reviewer_sharelink`, `reviewer_clientanswer`, `django_session` and Django's auth/admin tables, and it never drops data.
 
-**If you cannot run Python against Neon** (for example on a phone), open the Neon **SQL Editor**, select the database, paste the whole of `sql/neon_init.sql` and run it once on the **empty** database. It is equivalent to `migrate` on a fresh database, contains no users or secrets, has no `DROP`/`DELETE`, and fails harmlessly (changing nothing) if the tables already exist. A later `migrate` reports "No migrations to apply".
+**Upgrading a database that already has the Round 2 tables** (the live Neon database): run `python manage.py migrate`, or, if you cannot run Python against Neon, paste the whole of `sql/neon_upgrade_round3.sql` into the Neon SQL Editor and run it once. It adds the three new tables, copies every existing saved brief into "version 1", never deletes anything, runs as one all-or-nothing block and does nothing if run a second time. Do this **before or together with** deploying the new code, otherwise Save and the new pages return an error.
+
+**If you cannot run Python against Neon** (for example on a phone), open the Neon **SQL Editor**, select the database, paste the whole of `sql/neon_init.sql` and run it once on a completely **empty** database (for a database that already has the Round 2 tables use `sql/neon_upgrade_round3.sql`, above). It is equivalent to `migrate` on a fresh database, contains no users or secrets, has no `DROP`/`DELETE`, and fails harmlessly (changing nothing) if the tables already exist. A later `migrate` reports "No migrations to apply".
 
 When you change `reviewer/models.py`: run `python manage.py makemigrations`, commit the new file in `reviewer/migrations/`, then run `migrate` against Neon before or together with the deploy.
 
@@ -154,7 +214,18 @@ When you change `reviewer/models.py`: run `python manage.py makemigrations`, com
 
 ## Tests
 
-`python manage.py test` runs 133 tests covering the engine, readiness score, risk flags, message styles, reply check, translations (every string present in Hindi and Marathi, rendered pages free of stray English), language and theme switching, views, saved briefs (save, update, retrieve, delete), per-session isolation and cap, hosts (Vercel production and preview hosts accepted, unknown hosts rejected with 400), CSRF origins and real CSRF-enforced POSTs, missing `DJANGO_SECRET_KEY`, `DEBUG` forced off in production, required `DATABASE_URL`, SQLite locally and Neon-style PostgreSQL settings. The same suite also passes against PostgreSQL (`DATABASE_URL=postgresql://... python manage.py test`; the role needs permission to create a test database).
+`python manage.py test` runs 223 tests (about 3 seconds). They cover:
+
+- the engine, readiness score, risk flags, message styles and the reply check;
+- Hindi, Marathi and Hinglish understanding: the golden English snapshot, the hand-labelled DEV and HELDOUT sets (85% minimum per language), language detection, digits and amounts;
+- translations: every string present in Hindi and Marathi, placeholders identical, no unused entries, no stray English on rendered Hindi/Marathi pages;
+- version history: recording, no-op saves, pruning, restore, comparing, ownership;
+- the scope guard: changed and added deadline, budget, revisions, pages, features, in English, Hindi and Marathi;
+- the client link: creation, expiry, revocation, 404/410, privacy headers, no session needed, CSRF, double submit, escaping, answers flowing into the reply check, one-tap chips confirming their check in all three languages;
+- saved briefs (save, update, retrieve, delete), per-session isolation and the cap of 100;
+- hosts, CSRF origins and real CSRF-enforced POSTs, missing `DJANGO_SECRET_KEY`, `DEBUG` forced off in production, required `DATABASE_URL`, SQLite locally and Neon-style PostgreSQL settings.
+
+The same suite passes on SQLite, on PostgreSQL (`DATABASE_URL=postgresql://... python manage.py test`; the role needs permission to create a test database), with production settings, and on Django 5.2 and 6.1.
 
 ## Safety notes
 
@@ -168,4 +239,11 @@ Libraries: Django, WhiteNoise, dj-database-url, psycopg. AI assistance: code and
 
 ## Known limits
 
-The interface is available in English, Hindi and Marathi, but the engine understands English wording only; a request written in Hindi or Marathi is shown with a notice and most points will read as Missing. Voice input depends on the browser. Rule-based extraction can miss unusual phrasing, so the original text is always shown next to the review and the output is editable.
+- The engine is rule-based. It understands the common ways a client states a deadline, budget, features and so on in English, Hindi, Marathi and Hinglish, but unusual phrasing can be missed. That is why the original text is always shown beside the review, every point quotes the client's words, and everything is editable. The 97.0% figure is from 15 unseen requests; it is not a promise for every request.
+- Mixed-language messages (for example a Marathi sentence inside an English paragraph) are handled block by block, on a best-effort basis.
+- Hindi and Marathi interface text was written by the developer and checked by automated tests, not reviewed by a native-speaker editor.
+- Saved briefs, versions and client links belong to the browser session that created them (there is no login). Clearing cookies or switching browser means the freelancer can no longer open them; a client link keeps working until it expires because the token is the key.
+- Answers typed by the client are composed into one sentence per question. Some answers may still leave a check Unclear; that stays visible to the freelancer, who decides.
+- Voice input depends on the browser and was not tested with a real microphone.
+- The client link is a private link, not a login: anyone who has the link can answer until it expires or is revoked.
+- No email or WhatsApp is sent by the server; the freelancer shares the link themselves.

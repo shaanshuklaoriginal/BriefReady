@@ -7,6 +7,7 @@ The engine itself is not changed by this module.
 
 import re
 
+from . import multilingual as ml
 from .engine import F, Segments, clean
 from .i18n import identity
 
@@ -132,27 +133,44 @@ FLAGS = [(k, s, c, _r(p), t, w, a) for k, s, c, p, t, w, a in FLAG_RULES]
 MAX_PER_RULE = 2
 
 
-def risk_flags(text, tr=identity):
+def risk_flags(text, tr=identity, lang=None):
+    """Find risky wording. English rules always run; for Hindi, Marathi and Hinglish requests the extra
+    rules in multilingual.FLAG_ML run too, on a folded copy of the text that has the same length, so the
+    phrases and positions still point into the text the person pasted."""
+    if lang is None:
+        lang = ml.detect(text)
+    extra = ml.active(lang)
+    folded = ml.fold(text) if extra else text
     segs = Segments(text)
     found = []
     seen = set()
     for key, severity, category, pat, title, why, action in FLAGS:
         n = 0
-        for m in pat.finditer(text):
-            phrase = clean(m.group(0))
-            ident = (key, phrase.lower())
-            if ident in seen:
-                continue
-            seen.add(ident)
-            found.append(
-                {
-                    "key": key, "severity": severity, "severity_label": tr(severity),
-                    "category": category, "category_label": tr(category),
-                    "title": tr(title), "why": tr(why), "action": tr(action),
-                    "phrase": text[m.start(): m.end()], "quote": segs.sentence_at(m.start()), "start": m.start(),
-                }
-            )
-            n += 1
+        pats = [(pat, text)]
+        if extra:
+            pats += [(p, folded) for p in ml.FLAG_ML.get(key, [])]
+        spans = []
+        for rx_, subject in pats:
+            for m in rx_.finditer(subject):
+                if any(m.start() < b and a < m.end() for a, b in spans):
+                    continue
+                phrase = clean(text[m.start(): m.end()])
+                ident = (key, phrase.lower())
+                if ident in seen or not phrase:
+                    continue
+                seen.add(ident)
+                spans.append((m.start(), m.end()))
+                found.append(
+                    {
+                        "key": key, "severity": severity, "severity_label": tr(severity),
+                        "category": category, "category_label": tr(category),
+                        "title": tr(title), "why": tr(why), "action": tr(action),
+                        "phrase": text[m.start(): m.end()], "quote": segs.sentence_at(m.start()), "start": m.start(),
+                    }
+                )
+                n += 1
+                if n >= MAX_PER_RULE:
+                    break
             if n >= MAX_PER_RULE:
                 break
     found.sort(key=lambda f: (SEVERITY_ORDER[f["severity"]], f["start"]))
@@ -242,7 +260,7 @@ def compare(before, after, tr=identity):
     }
 
 
-REPLY_MARKER = "--- Client reply ---"
+REPLY_MARKER = ml.REPLY_MARKER
 
 
 def add_reply(base_text, reply_text):
@@ -253,12 +271,11 @@ def add_reply(base_text, reply_text):
 # Language notice
 # --------------------------------------------------------------------------
 
-_DEVANAGARI = re.compile(r"[ऀ-ॿ]")
-_LETTER = re.compile(r"[^\W\d_]", re.U)
 
 
-def mostly_devanagari(text):
-    letters = _LETTER.findall(text)
-    if len(letters) < 8:
-        return False
-    return len(_DEVANAGARI.findall(text)) / len(letters) >= 0.3
+def language_note(lang, tr=identity):
+    """A short caution when the request is not in English: which language it was read as."""
+    if lang not in ml.LANG_NAMES or lang == "en":
+        return None
+    name = tr(ml.LANG_NAMES[lang])
+    return {"lang": lang, "name": name, "text": tr("This request looks like {lang}. The review reads common {lang} wording, but unusual phrases can show as Missing, so check the quoted phrases. The text you paste is never changed.").replace("{lang}", name)}

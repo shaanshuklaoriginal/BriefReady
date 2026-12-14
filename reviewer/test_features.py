@@ -180,19 +180,23 @@ class ReplyCheckTests(TestCase):
 
 
 @override_settings(SECURE_SSL_REDIRECT=False)
-class DevanagariNoticeTests(TestCase):
-    def test_detects_hindi_and_marathi_requests(self):
-        self.assertTrue(insights.mostly_devanagari("मुझे एक वेबसाइट चाहिए जो आधुनिक दिखे"))
-        self.assertTrue(insights.mostly_devanagari("मला एक वेबसाइट हवी आहे"))
-        self.assertFalse(insights.mostly_devanagari("Build a modern website quickly"))
-        self.assertFalse(insights.mostly_devanagari("ok"))
-        self.assertFalse(insights.mostly_devanagari("Need a modern website for my shop, ready quickly. धन्यवाद"))
+class LanguageNoticeTests(TestCase):
+    def test_note_names_the_language_the_request_was_read_as(self):
+        self.assertIsNone(insights.language_note("en"))
+        self.assertIn("Hindi", insights.language_note("hi")["text"])
+        self.assertIn("Marathi", insights.language_note("mr")["text"])
+        self.assertIn("Hinglish", insights.language_note("hinglish")["text"])
 
-    def test_notice_is_shown_and_the_text_is_not_changed(self):
+    def test_note_is_shown_and_the_text_is_not_changed(self):
         text = "मुझे एक वेबसाइट चाहिए जो आधुनिक दिखे और जल्दी बन जाए"
         html = Client().post(reverse("reviewer:review"), {"request_text": text}).content.decode()
-        self.assertIn("mostly in Hindi or Marathi", html)
+        self.assertIn('id="lang-note"', html)
+        self.assertIn("This request looks like Hindi", html)
         self.assertIn(text, html)
+
+    def test_no_note_for_english(self):
+        html = Client().post(reverse("reviewer:review"), {"request_text": "Build a modern website quickly for my shop"}).content.decode()
+        self.assertNotIn('id="lang-note"', html)
 
 
 @override_settings(SECURE_SSL_REDIRECT=False)

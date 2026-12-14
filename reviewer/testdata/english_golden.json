@@ -1,0 +1,6332 @@
+{
+"Booking site, loose ends|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: website\n\nSCOPE\n- Pages / screens: To be confirmed (client wrote \"Some pages\")\n- Key features: booking; reviews\n- Key features (more detail): To be confirmed (client wrote \"like Airbnb\", \"etc.\")\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed (client wrote \"fast\", \"Next week\")\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed (client wrote \"bug-free\")",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: website\n- [ ] Feature: booking\n- [ ] Feature: reviews\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"website",
+"We want a website like Airbnb for local tour guides.",
+10,
+17,
+"Named as something to deliver."
+],
+[
+"features",
+"confirmed",
+"booking",
+"Some pages, booking and reviews, etc.",
+65,
+72,
+"Named feature."
+],
+[
+"features",
+"confirmed",
+"reviews",
+"Some pages, booking and reviews, etc.",
+77,
+84,
+"Named feature."
+],
+[
+"features",
+"unclear",
+"like Airbnb",
+"We want a website like Airbnb for local tour guides.",
+18,
+29,
+"A reference product. Which parts of it should be copied is not stated."
+],
+[
+"features",
+"unclear",
+"etc.",
+"Some pages, booking and reviews, etc.",
+86,
+90,
+"Open-ended list. What else is included is not stated."
+],
+[
+"pages",
+"unclear",
+"Some pages",
+"Some pages, booking and reviews, etc.",
+53,
+63,
+"Quantity word, not a number or list of pages."
+],
+[
+"deadline",
+"unclear",
+"fast",
+"It must be fast and bug-free.",
+102,
+106,
+"Time word, not a date. A calendar date or number of days is needed."
+],
+[
+"deadline",
+"unclear",
+"Next week",
+"Next week would be great.",
+121,
+130,
+"Relative time, not a calendar date. The exact date is needed."
+],
+[
+"done",
+"unclear",
+"bug-free",
+"It must be fast and bug-free.",
+111,
+119,
+"Quality word that cannot be tested. Concrete acceptance checks are needed."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] You wrote \"like Airbnb\", \"etc.\". Which exact features are included in the first version?\n2. [High] You wrote \"Some pages\". Can you give the exact number and list of pages or screens?\n3. [High] You wrote \"fast\", \"Next week\". What exact date does it need to be delivered by?\n4. [High] You wrote \"bug-free\". What specific checks must pass before you accept the work?\n5. [Medium] Who will provide the text, images and logo - you or me - and by when?\n6. [Medium] What is your budget for this project?\n7. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n8. [Low] Do you have a logo, brand colours or example designs I should follow?\n9. [Low] How many rounds of changes are included, and is support needed after delivery?\n10. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 34
+},
+"Booking site, loose ends|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: website\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी (क्लाइंट ने \"Some pages\" लिखा)\n- मुख्य फ़ीचर: booking; reviews\n- मुख्य फ़ीचर (और जानकारी): पुष्टि बाकी (क्लाइंट ने \"like Airbnb\", \"etc.\" लिखा)\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी (क्लाइंट ने \"fast\", \"Next week\" लिखा)\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी (क्लाइंट ने \"bug-free\" लिखा)",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: website\n- [ ] फ़ीचर: booking\n- [ ] फ़ीचर: reviews\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"website",
+"We want a website like Airbnb for local tour guides.",
+10,
+17,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"confirmed",
+"booking",
+"Some pages, booking and reviews, etc.",
+65,
+72,
+"बताया गया फ़ीचर।"
+],
+[
+"features",
+"confirmed",
+"reviews",
+"Some pages, booking and reviews, etc.",
+77,
+84,
+"बताया गया फ़ीचर।"
+],
+[
+"features",
+"unclear",
+"like Airbnb",
+"We want a website like Airbnb for local tour guides.",
+18,
+29,
+"एक संदर्भ प्रोडक्ट। उसके कौन-से हिस्से कॉपी करने हैं, यह नहीं बताया गया।"
+],
+[
+"features",
+"unclear",
+"etc.",
+"Some pages, booking and reviews, etc.",
+86,
+90,
+"अधूरी सूची। और क्या-क्या शामिल है, यह नहीं बताया गया।"
+],
+[
+"pages",
+"unclear",
+"Some pages",
+"Some pages, booking and reviews, etc.",
+53,
+63,
+"मात्रा का शब्द, पेज की संख्या या सूची नहीं।"
+],
+[
+"deadline",
+"unclear",
+"fast",
+"It must be fast and bug-free.",
+102,
+106,
+"समय का शब्द, तारीख नहीं। कैलेंडर की तारीख या दिनों की संख्या चाहिए।"
+],
+[
+"deadline",
+"unclear",
+"Next week",
+"Next week would be great.",
+121,
+130,
+"सापेक्ष समय, कैलेंडर की तारीख नहीं। सही तारीख चाहिए।"
+],
+[
+"done",
+"unclear",
+"bug-free",
+"It must be fast and bug-free.",
+111,
+119,
+"गुणवत्ता का ऐसा शब्द जिसे जाँचा नहीं जा सकता। ठोस स्वीकृति जाँचें चाहिए।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपने \"like Airbnb\", \"etc.\" लिखा। पहले वर्ज़न में कौन-से फ़ीचर शामिल हैं?\n2. [उच्च] आपने \"Some pages\" लिखा। क्या आप पेज या स्क्रीन की सही संख्या और सूची बता सकते हैं?\n3. [उच्च] आपने \"fast\", \"Next week\" लिखा। इसे ठीक किस तारीख तक डिलीवर करना है?\n4. [उच्च] आपने \"bug-free\" लिखा। काम स्वीकार करने से पहले कौन-सी जाँचें पास होनी चाहिए?\n5. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n6. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n7. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n8. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n9. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n10. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 34
+},
+"Chatbot|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: chatbot\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: whatsapp; that books appointments\n\nRESPONSIBILITIES\n- Content provided by: I have the list\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: within 2 weeks\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: chatbot\n- [ ] Feature: whatsapp\n- [ ] Feature: that books appointments\n- [ ] Due: within 2 weeks\n- [ ] Content: I have the list\n\nPENDING - TO BE CONFIRMED\n- [ ] Pages / screens: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [
+[
+"tech_buzzword",
+"chatbot"
+]
+],
+"items": [
+[
+"deliverable",
+"confirmed",
+"chatbot",
+"Make a WhatsApp chatbot for my clinic that books appointments.",
+16,
+23,
+"Named as something to deliver."
+],
+[
+"features",
+"confirmed",
+"whatsapp",
+"Make a WhatsApp chatbot for my clinic that books appointments.",
+7,
+15,
+"Named feature."
+],
+[
+"features",
+"confirmed",
+"that books appointments",
+"Make a WhatsApp chatbot for my clinic that books appointments.",
+38,
+61,
+"Stated as a requirement."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"confirmed",
+"within 2 weeks",
+"Finish within 2 weeks.",
+110,
+124,
+"Stated explicitly."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"confirmed",
+"I have the list",
+"I have the list of doctors and timings.",
+63,
+78,
+"Stated explicitly."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n2. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n3. [Medium] What is your budget for this project?\n4. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n5. [Low] Do you have a logo, brand colours or example designs I should follow?\n6. [Low] How many rounds of changes are included, and is support needed after delivery?\n7. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 46
+},
+"Chatbot|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: chatbot\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: whatsapp; that books appointments\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: I have the list\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: within 2 weeks\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: chatbot\n- [ ] फ़ीचर: whatsapp\n- [ ] फ़ीचर: that books appointments\n- [ ] समय-सीमा: within 2 weeks\n- [ ] कंटेंट: I have the list\n\nलंबित - पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [
+[
+"tech_buzzword",
+"chatbot"
+]
+],
+"items": [
+[
+"deliverable",
+"confirmed",
+"chatbot",
+"Make a WhatsApp chatbot for my clinic that books appointments.",
+16,
+23,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"confirmed",
+"whatsapp",
+"Make a WhatsApp chatbot for my clinic that books appointments.",
+7,
+15,
+"बताया गया फ़ीचर।"
+],
+[
+"features",
+"confirmed",
+"that books appointments",
+"Make a WhatsApp chatbot for my clinic that books appointments.",
+38,
+61,
+"ज़रूरत के रूप में बताया गया।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"confirmed",
+"within 2 weeks",
+"Finish within 2 weeks.",
+110,
+124,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"confirmed",
+"I have the list",
+"I have the list of doctors and timings.",
+63,
+78,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n2. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n3. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n4. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n5. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n6. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n7. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 46
+},
+"College fest site|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: website\n\nSCOPE\n- Pages / screens: schedule page\n- Key features: registration form\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: 10th Jan\n- Budget: budget 5k\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: website\n- [ ] Feature: registration form\n- [ ] Page: schedule page\n- [ ] Due: 10th Jan\n- [ ] Budget: budget 5k\n\nPENDING - TO BE CONFIRMED\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"website",
+"hey bro can u make me a website for my college fest?",
+24,
+31,
+"Named as something to deliver."
+],
+[
+"features",
+"confirmed",
+"registration form",
+"add registration form and schedule page.",
+82,
+99,
+"Named feature."
+],
+[
+"pages",
+"confirmed",
+"schedule page",
+"add registration form and schedule page.",
+104,
+117,
+"Stated explicitly."
+],
+[
+"deadline",
+"confirmed",
+"10th Jan",
+"need it before 10th Jan.",
+68,
+76,
+"Stated explicitly."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"confirmed",
+"budget 5k",
+"budget 5k",
+119,
+128,
+"Stated explicitly."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n2. [Medium] Who will provide the text, images and logo - you or me - and by when?\n3. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n4. [Low] Do you have a logo, brand colours or example designs I should follow?\n5. [Low] How many rounds of changes are included, and is support needed after delivery?\n6. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 58
+},
+"College fest site|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: website\n\nस्कोप\n- पेज / स्क्रीन: schedule page\n- मुख्य फ़ीचर: registration form\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: 10th Jan\n- बजट: budget 5k\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: website\n- [ ] फ़ीचर: registration form\n- [ ] पेज: schedule page\n- [ ] समय-सीमा: 10th Jan\n- [ ] बजट: budget 5k\n\nलंबित - पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"website",
+"hey bro can u make me a website for my college fest?",
+24,
+31,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"confirmed",
+"registration form",
+"add registration form and schedule page.",
+82,
+99,
+"बताया गया फ़ीचर।"
+],
+[
+"pages",
+"confirmed",
+"schedule page",
+"add registration form and schedule page.",
+104,
+117,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"deadline",
+"confirmed",
+"10th Jan",
+"need it before 10th Jan.",
+68,
+76,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"confirmed",
+"budget 5k",
+"budget 5k",
+119,
+128,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n2. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n3. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n4. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n5. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n6. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 58
+},
+"Customer chatbot|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: chatbot\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: that answers customer questions\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: chatbot\n- [ ] Feature: that answers customer questions\n\nPENDING - TO BE CONFIRMED\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [
+[
+"tech_buzzword",
+"chatbot"
+]
+],
+"items": [
+[
+"deliverable",
+"confirmed",
+"chatbot",
+"Make me a chatbot that answers customer questions",
+10,
+17,
+"Named as something to deliver."
+],
+[
+"features",
+"confirmed",
+"that answers customer questions",
+"Make me a chatbot that answers customer questions",
+18,
+49,
+"Stated as a requirement."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"No date, duration or deadline was found."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n2. [High] What is the final delivery date, and are there milestones before it?\n3. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n4. [Medium] Who will provide the text, images and logo - you or me - and by when?\n5. [Medium] What is your budget for this project?\n6. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n7. [Low] Do you have a logo, brand colours or example designs I should follow?\n8. [Low] How many rounds of changes are included, and is support needed after delivery?\n9. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 25
+},
+"Customer chatbot|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: chatbot\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: that answers customer questions\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: chatbot\n- [ ] फ़ीचर: that answers customer questions\n\nलंबित - पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [
+[
+"tech_buzzword",
+"chatbot"
+]
+],
+"items": [
+[
+"deliverable",
+"confirmed",
+"chatbot",
+"Make me a chatbot that answers customer questions",
+10,
+17,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"confirmed",
+"that answers customer questions",
+"Make me a chatbot that answers customer questions",
+18,
+49,
+"ज़रूरत के रूप में बताया गया।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"कोई तारीख, अवधि या डेडलाइन नहीं मिली।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n2. [उच्च] डिलीवरी की अंतिम तारीख क्या है, और उससे पहले कोई माइलस्टोन हैं?\n3. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n4. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n5. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n6. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n7. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n8. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n9. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 25
+},
+"Dashboard with acceptance|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: dashboard; report\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: Users should be able to filter by month and export a report\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: Our manager will approve the result\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: by Friday\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: Python\n\nACCEPTANCE\n- Definition of done: complete when the totals match our accounting sheet",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: dashboard\n- [ ] Deliver: report\n- [ ] Feature: Users should be able to filter by month and export a report\n- [ ] Due: by Friday\n- [ ] Done when: complete when the totals match our accounting sheet\n- [ ] Platform: Python\n- [ ] Approval: Our manager will approve the result\n\nPENDING - TO BE CONFIRMED\n- [ ] Pages / screens: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"dashboard",
+"Create a sales dashboard in Python.",
+15,
+24,
+"Named as something to deliver."
+],
+[
+"deliverable",
+"confirmed",
+"report",
+"Users should be able to filter by month and export a report.",
+89,
+95,
+"Named as something to deliver."
+],
+[
+"features",
+"confirmed",
+"Users should be able to filter by month and export a report",
+"Users should be able to filter by month and export a report.",
+36,
+95,
+"Stated as a requirement."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"confirmed",
+"by Friday",
+"Due by Friday.",
+197,
+206,
+"Stated explicitly."
+],
+[
+"done",
+"confirmed",
+"complete when the totals match our accounting sheet",
+"It is complete when the totals match our accounting sheet.",
+103,
+154,
+"Stated explicitly."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"confirmed",
+"Python",
+"Create a sales dashboard in Python.",
+28,
+34,
+"Stated explicitly."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"confirmed",
+"Our manager will approve the result",
+"Our manager will approve the result.",
+156,
+191,
+"Stated explicitly."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n2. [Medium] Who will provide the text, images and logo - you or me - and by when?\n3. [Medium] What is your budget for this project?\n4. [Low] Do you have a logo, brand colours or example designs I should follow?\n5. [Low] How many rounds of changes are included, and is support needed after delivery?",
+"score": 62
+},
+"Dashboard with acceptance|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: dashboard; report\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: Users should be able to filter by month and export a report\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: Our manager will approve the result\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: by Friday\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: Python\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: complete when the totals match our accounting sheet",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: dashboard\n- [ ] डिलीवर: report\n- [ ] फ़ीचर: Users should be able to filter by month and export a report\n- [ ] समय-सीमा: by Friday\n- [ ] पूरा तब जब: complete when the totals match our accounting sheet\n- [ ] प्लेटफ़ॉर्म: Python\n- [ ] मंज़ूरी: Our manager will approve the result\n\nलंबित - पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"dashboard",
+"Create a sales dashboard in Python.",
+15,
+24,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"deliverable",
+"confirmed",
+"report",
+"Users should be able to filter by month and export a report.",
+89,
+95,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"confirmed",
+"Users should be able to filter by month and export a report",
+"Users should be able to filter by month and export a report.",
+36,
+95,
+"ज़रूरत के रूप में बताया गया।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"confirmed",
+"by Friday",
+"Due by Friday.",
+197,
+206,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"done",
+"confirmed",
+"complete when the totals match our accounting sheet",
+"It is complete when the totals match our accounting sheet.",
+103,
+154,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"confirmed",
+"Python",
+"Create a sales dashboard in Python.",
+28,
+34,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"confirmed",
+"Our manager will approve the result",
+"Our manager will approve the result.",
+156,
+191,
+"साफ़ शब्दों में बताया गया।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n2. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n3. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n4. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n5. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?",
+"score": 62
+},
+"Dental clinic site|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: website\n\nSCOPE\n- Pages / screens: 3 page\n- Key features: To be confirmed\n\nRESPONSIBILITIES\n- Content provided by: I'll send the photos\n- Final approval by: My wife approves the design\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed (client wrote \"next week\")\n- Budget: Pay 15000\n- Revisions / support: 2 revisions\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: website\n- [ ] Page: 3 page\n- [ ] Content: I'll send the photos\n- [ ] Budget: Pay 15000\n- [ ] Revisions: 2 revisions\n- [ ] Approval: My wife approves the design\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"website",
+"Need a 3 page website for my dental clinic: Home, Services, Contact.",
+14,
+21,
+"Named as something to deliver."
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"No specific feature or requirement was found in the request."
+],
+[
+"pages",
+"confirmed",
+"3 page",
+"Need a 3 page website for my dental clinic: Home, Services, Contact.",
+7,
+13,
+"Stated explicitly."
+],
+[
+"deadline",
+"unclear",
+"next week",
+"I'll send the photos and text next week.",
+99,
+108,
+"Relative time, not a calendar date. The exact date is needed."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"confirmed",
+"I'll send the photos",
+"I'll send the photos and text next week.",
+69,
+89,
+"Stated explicitly."
+],
+[
+"budget",
+"confirmed",
+"Pay 15000",
+"Pay 15000 INR.",
+123,
+133,
+"Stated explicitly."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"confirmed",
+"2 revisions",
+"2 revisions.",
+110,
+121,
+"Stated explicitly."
+],
+[
+"decision",
+"confirmed",
+"My wife approves the design",
+"My wife approves the design.",
+138,
+165,
+"Stated explicitly."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] What should the website let people do? Please list the must-have features (for example login, payments, forms, an admin area).\n2. [High] You wrote \"next week\". What exact date does it need to be delivered by?\n3. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n4. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n5. [Low] Do you have a logo, brand colours or example designs I should follow?",
+"score": 53
+},
+"Dental clinic site|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: website\n\nस्कोप\n- पेज / स्क्रीन: 3 page\n- मुख्य फ़ीचर: पुष्टि बाकी\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: I'll send the photos\n- अंतिम मंज़ूरी देने वाला: My wife approves the design\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी (क्लाइंट ने \"next week\" लिखा)\n- बजट: Pay 15000\n- रिवीज़न / सपोर्ट: 2 revisions\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: website\n- [ ] पेज: 3 page\n- [ ] कंटेंट: I'll send the photos\n- [ ] बजट: Pay 15000\n- [ ] रिवीज़न: 2 revisions\n- [ ] मंज़ूरी: My wife approves the design\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"website",
+"Need a 3 page website for my dental clinic: Home, Services, Contact.",
+14,
+21,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में कोई खास फ़ीचर या ज़रूरत नहीं मिली।"
+],
+[
+"pages",
+"confirmed",
+"3 page",
+"Need a 3 page website for my dental clinic: Home, Services, Contact.",
+7,
+13,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"deadline",
+"unclear",
+"next week",
+"I'll send the photos and text next week.",
+99,
+108,
+"सापेक्ष समय, कैलेंडर की तारीख नहीं। सही तारीख चाहिए।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"confirmed",
+"I'll send the photos",
+"I'll send the photos and text next week.",
+69,
+89,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"budget",
+"confirmed",
+"Pay 15000",
+"Pay 15000 INR.",
+123,
+133,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"confirmed",
+"2 revisions",
+"2 revisions.",
+110,
+121,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"decision",
+"confirmed",
+"My wife approves the design",
+"My wife approves the design.",
+138,
+165,
+"साफ़ शब्दों में बताया गया।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] website से लोग क्या-क्या कर पाएँ? कृपया ज़रूरी फ़ीचर बताएँ (जैसे लॉगिन, पेमेंट, फ़ॉर्म, एडमिन एरिया)।\n2. [उच्च] आपने \"next week\" लिखा। इसे ठीक किस तारीख तक डिलीवर करना है?\n3. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n4. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n5. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?",
+"score": 53
+},
+"Detailed request|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: e-commerce store\n\nSCOPE\n- Pages / screens: 5 pages; pages: home, products, cart, checkout, contact\n- Key features: login; payment gateway; admin panel; cart; checkout\n\nRESPONSIBILITIES\n- Content provided by: We will provide the logo\n- Final approval by: I approve the final version\n\nDESIGN\n- Design / branding: Use blue and white; blue and white colours\n\nTIMELINE AND COMMERCIALS\n- Deadline: 15 January 2027\n- Budget: Budget is Rs 60,000\n- Revisions / support: 2 rounds of revisions\n\nTECHNICAL\n- Platform / hosting: Django; hosted on Vercel\n\nACCEPTANCE\n- Definition of done: done when I approve the final version",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: e-commerce store\n- [ ] Feature: login\n- [ ] Feature: payment gateway\n- [ ] Feature: admin panel\n- [ ] Feature: cart\n- [ ] Feature: checkout\n- [ ] Page: 5 pages\n- [ ] Page: pages: home, products, cart, checkout, contact\n- [ ] Due: 15 January 2027\n- [ ] Done when: done when I approve the final version\n- [ ] Content: We will provide the logo\n- [ ] Budget: Budget is Rs 60,000\n- [ ] Platform: Django\n- [ ] Platform: hosted on Vercel\n- [ ] Design: Use blue and white\n- [ ] Design: blue and white colours\n- [ ] Revisions: 2 rounds of revisions\n- [ ] Approval: I approve the final version\n\nPENDING - TO BE CONFIRMED\n- [x] Nothing pending",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"e-commerce store",
+"We need an e-commerce store with login, payment gateway and an admin panel.",
+11,
+27,
+"Named as something to deliver."
+],
+[
+"features",
+"confirmed",
+"login",
+"We need an e-commerce store with login, payment gateway and an admin panel.",
+33,
+38,
+"Named feature."
+],
+[
+"features",
+"confirmed",
+"payment gateway",
+"We need an e-commerce store with login, payment gateway and an admin panel.",
+40,
+55,
+"Named feature."
+],
+[
+"features",
+"confirmed",
+"admin panel",
+"We need an e-commerce store with login, payment gateway and an admin panel.",
+63,
+74,
+"Named feature."
+],
+[
+"features",
+"confirmed",
+"cart",
+"5 pages: home, products, cart, checkout, contact.",
+101,
+105,
+"Named feature."
+],
+[
+"features",
+"confirmed",
+"checkout",
+"5 pages: home, products, cart, checkout, contact.",
+107,
+115,
+"Named feature."
+],
+[
+"pages",
+"confirmed",
+"5 pages",
+"5 pages: home, products, cart, checkout, contact.",
+76,
+83,
+"Stated explicitly."
+],
+[
+"pages",
+"confirmed",
+"pages: home, products, cart, checkout, contact",
+"5 pages: home, products, cart, checkout, contact.",
+78,
+124,
+"Stated explicitly."
+],
+[
+"deadline",
+"confirmed",
+"15 January 2027",
+"Deadline is 15 January 2027.",
+159,
+174,
+"Stated explicitly."
+],
+[
+"done",
+"confirmed",
+"done when I approve the final version",
+"The site will be done when I approve the final version.",
+302,
+339,
+"Stated explicitly."
+],
+[
+"content",
+"confirmed",
+"We will provide the logo",
+"We will provide the logo and product images.",
+176,
+200,
+"Stated explicitly."
+],
+[
+"budget",
+"confirmed",
+"Budget is Rs 60,000",
+"Budget is Rs 60,000.",
+126,
+145,
+"Stated explicitly."
+],
+[
+"platform",
+"confirmed",
+"Django",
+"Built with Django and hosted on Vercel.",
+352,
+358,
+"Stated explicitly."
+],
+[
+"platform",
+"confirmed",
+"hosted on Vercel",
+"Built with Django and hosted on Vercel.",
+363,
+379,
+"Stated explicitly."
+],
+[
+"design",
+"confirmed",
+"Use blue and white",
+"Use blue and white colours.",
+221,
+239,
+"Stated explicitly."
+],
+[
+"design",
+"confirmed",
+"blue and white colours",
+"Use blue and white colours.",
+225,
+247,
+"Stated explicitly."
+],
+[
+"revisions",
+"confirmed",
+"2 rounds of revisions",
+"2 rounds of revisions are included.",
+249,
+270,
+"Stated explicitly."
+],
+[
+"decision",
+"confirmed",
+"I approve the final version",
+"The site will be done when I approve the final version.",
+312,
+339,
+"Stated explicitly."
+]
+],
+"questions": "No open questions - every key point is confirmed in the request.",
+"score": 100
+},
+"Detailed request|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: e-commerce store\n\nस्कोप\n- पेज / स्क्रीन: 5 pages; pages: home, products, cart, checkout, contact\n- मुख्य फ़ीचर: login; payment gateway; admin panel; cart; checkout\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: We will provide the logo\n- अंतिम मंज़ूरी देने वाला: I approve the final version\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: Use blue and white; blue and white colours\n\nसमय-सीमा और कीमत\n- डेडलाइन: 15 January 2027\n- बजट: Budget is Rs 60,000\n- रिवीज़न / सपोर्ट: 2 rounds of revisions\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: Django; hosted on Vercel\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: done when I approve the final version",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: e-commerce store\n- [ ] फ़ीचर: login\n- [ ] फ़ीचर: payment gateway\n- [ ] फ़ीचर: admin panel\n- [ ] फ़ीचर: cart\n- [ ] फ़ीचर: checkout\n- [ ] पेज: 5 pages\n- [ ] पेज: pages: home, products, cart, checkout, contact\n- [ ] समय-सीमा: 15 January 2027\n- [ ] पूरा तब जब: done when I approve the final version\n- [ ] कंटेंट: We will provide the logo\n- [ ] बजट: Budget is Rs 60,000\n- [ ] प्लेटफ़ॉर्म: Django\n- [ ] प्लेटफ़ॉर्म: hosted on Vercel\n- [ ] डिज़ाइन: Use blue and white\n- [ ] डिज़ाइन: blue and white colours\n- [ ] रिवीज़न: 2 rounds of revisions\n- [ ] मंज़ूरी: I approve the final version\n\nलंबित - पुष्टि बाकी\n- [x] कुछ भी लंबित नहीं",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"e-commerce store",
+"We need an e-commerce store with login, payment gateway and an admin panel.",
+11,
+27,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"confirmed",
+"login",
+"We need an e-commerce store with login, payment gateway and an admin panel.",
+33,
+38,
+"बताया गया फ़ीचर।"
+],
+[
+"features",
+"confirmed",
+"payment gateway",
+"We need an e-commerce store with login, payment gateway and an admin panel.",
+40,
+55,
+"बताया गया फ़ीचर।"
+],
+[
+"features",
+"confirmed",
+"admin panel",
+"We need an e-commerce store with login, payment gateway and an admin panel.",
+63,
+74,
+"बताया गया फ़ीचर।"
+],
+[
+"features",
+"confirmed",
+"cart",
+"5 pages: home, products, cart, checkout, contact.",
+101,
+105,
+"बताया गया फ़ीचर।"
+],
+[
+"features",
+"confirmed",
+"checkout",
+"5 pages: home, products, cart, checkout, contact.",
+107,
+115,
+"बताया गया फ़ीचर।"
+],
+[
+"pages",
+"confirmed",
+"5 pages",
+"5 pages: home, products, cart, checkout, contact.",
+76,
+83,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"pages",
+"confirmed",
+"pages: home, products, cart, checkout, contact",
+"5 pages: home, products, cart, checkout, contact.",
+78,
+124,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"deadline",
+"confirmed",
+"15 January 2027",
+"Deadline is 15 January 2027.",
+159,
+174,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"done",
+"confirmed",
+"done when I approve the final version",
+"The site will be done when I approve the final version.",
+302,
+339,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"content",
+"confirmed",
+"We will provide the logo",
+"We will provide the logo and product images.",
+176,
+200,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"budget",
+"confirmed",
+"Budget is Rs 60,000",
+"Budget is Rs 60,000.",
+126,
+145,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"platform",
+"confirmed",
+"Django",
+"Built with Django and hosted on Vercel.",
+352,
+358,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"platform",
+"confirmed",
+"hosted on Vercel",
+"Built with Django and hosted on Vercel.",
+363,
+379,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"design",
+"confirmed",
+"Use blue and white",
+"Use blue and white colours.",
+221,
+239,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"design",
+"confirmed",
+"blue and white colours",
+"Use blue and white colours.",
+225,
+247,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"revisions",
+"confirmed",
+"2 rounds of revisions",
+"2 rounds of revisions are included.",
+249,
+270,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"decision",
+"confirmed",
+"I approve the final version",
+"The site will be done when I approve the final version.",
+312,
+339,
+"साफ़ शब्दों में बताया गया।"
+]
+],
+"questions": "कोई खुला सवाल नहीं - हर मुख्य बिंदु अनुरोध में पुष्ट है।",
+"score": 100
+},
+"Diwali poster|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: poster\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed\n\nRESPONSIBILITIES\n- Content provided by: Text will be provided\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: Size A3; Use red and gold\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed (client wrote \"tomorrow\")\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: poster\n- [ ] Content: Text will be provided\n- [ ] Design: Size A3\n- [ ] Design: Use red and gold\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [
+[
+"rush",
+"by tomorrow evening"
+]
+],
+"items": [
+[
+"deliverable",
+"confirmed",
+"poster",
+"Please design a poster for our Diwali sale.",
+16,
+22,
+"Named as something to deliver."
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"No specific feature or requirement was found in the request."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"unclear",
+"tomorrow",
+"Need it by tomorrow evening.",
+111,
+119,
+"Relative time, not a calendar date. The exact date is needed."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"confirmed",
+"Text will be provided",
+"Text will be provided by me.",
+71,
+92,
+"Stated explicitly."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"confirmed",
+"Size A3",
+"Size A3.",
+44,
+51,
+"Stated explicitly."
+],
+[
+"design",
+"confirmed",
+"Use red and gold",
+"Use red and gold.",
+53,
+69,
+"Stated explicitly."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] What should the poster let people do? Please list the must-have features (for example login, payments, forms, an admin area).\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] You wrote \"tomorrow\". What exact date does it need to be delivered by?\n4. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n5. [Medium] What is your budget for this project?\n6. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n7. [Low] How many rounds of changes are included, and is support needed after delivery?\n8. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 28
+},
+"Diwali poster|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: poster\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: Text will be provided\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: Size A3; Use red and gold\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी (क्लाइंट ने \"tomorrow\" लिखा)\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: poster\n- [ ] कंटेंट: Text will be provided\n- [ ] डिज़ाइन: Size A3\n- [ ] डिज़ाइन: Use red and gold\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [
+[
+"rush",
+"by tomorrow evening"
+]
+],
+"items": [
+[
+"deliverable",
+"confirmed",
+"poster",
+"Please design a poster for our Diwali sale.",
+16,
+22,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में कोई खास फ़ीचर या ज़रूरत नहीं मिली।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"unclear",
+"tomorrow",
+"Need it by tomorrow evening.",
+111,
+119,
+"सापेक्ष समय, कैलेंडर की तारीख नहीं। सही तारीख चाहिए।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"confirmed",
+"Text will be provided",
+"Text will be provided by me.",
+71,
+92,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"confirmed",
+"Size A3",
+"Size A3.",
+44,
+51,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"design",
+"confirmed",
+"Use red and gold",
+"Use red and gold.",
+53,
+69,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] poster से लोग क्या-क्या कर पाएँ? कृपया ज़रूरी फ़ीचर बताएँ (जैसे लॉगिन, पेमेंट, फ़ॉर्म, एडमिन एरिया)।\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] आपने \"tomorrow\" लिखा। इसे ठीक किस तारीख तक डिलीवर करना है?\n4. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n5. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n6. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n7. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n8. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 28
+},
+"ERP with everything|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: ERP system\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed (client wrote \"all modules\")\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed (client wrote \"ASAP\")\n- Budget: To be confirmed (client wrote \"low budget\")\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed (client wrote \"perfect\")",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: ERP system\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"ERP system",
+"We need a complete ERP system with all modules, ASAP, within a very low budget, and it should be perfect.",
+19,
+29,
+"Named as something to deliver."
+],
+[
+"features",
+"unclear",
+"all modules",
+"We need a complete ERP system with all modules, ASAP, within a very low budget, and it should be perfect.",
+35,
+46,
+"Scope word. Which features are included is not stated."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"unclear",
+"ASAP",
+"We need a complete ERP system with all modules, ASAP, within a very low budget, and it should be perfect.",
+48,
+52,
+"Time word, not a date. A calendar date or number of days is needed."
+],
+[
+"done",
+"unclear",
+"perfect",
+"We need a complete ERP system with all modules, ASAP, within a very low budget, and it should be perfect.",
+97,
+104,
+"Quality word that cannot be tested. Concrete acceptance checks are needed."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"unclear",
+"low budget",
+"We need a complete ERP system with all modules, ASAP, within a very low budget, and it should be perfect.",
+68,
+78,
+"Price word, not a figure. An amount or range is needed."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] You wrote \"all modules\". Which exact features are included in the first version?\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] You wrote \"ASAP\". What exact date does it need to be delivered by?\n4. [High] You wrote \"perfect\". What specific checks must pass before you accept the work?\n5. [Medium] Who will provide the text, images and logo - you or me - and by when?\n6. [Medium] You wrote \"low budget\". What is the budget figure or range?\n7. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n8. [Low] Do you have a logo, brand colours or example designs I should follow?\n9. [Low] How many rounds of changes are included, and is support needed after delivery?\n10. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 24
+},
+"ERP with everything|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: ERP system\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी (क्लाइंट ने \"all modules\" लिखा)\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी (क्लाइंट ने \"ASAP\" लिखा)\n- बजट: पुष्टि बाकी (क्लाइंट ने \"low budget\" लिखा)\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी (क्लाइंट ने \"perfect\" लिखा)",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: ERP system\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"ERP system",
+"We need a complete ERP system with all modules, ASAP, within a very low budget, and it should be perfect.",
+19,
+29,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"unclear",
+"all modules",
+"We need a complete ERP system with all modules, ASAP, within a very low budget, and it should be perfect.",
+35,
+46,
+"स्कोप का शब्द। कौन-से फ़ीचर शामिल हैं, यह नहीं बताया गया।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"unclear",
+"ASAP",
+"We need a complete ERP system with all modules, ASAP, within a very low budget, and it should be perfect.",
+48,
+52,
+"समय का शब्द, तारीख नहीं। कैलेंडर की तारीख या दिनों की संख्या चाहिए।"
+],
+[
+"done",
+"unclear",
+"perfect",
+"We need a complete ERP system with all modules, ASAP, within a very low budget, and it should be perfect.",
+97,
+104,
+"गुणवत्ता का ऐसा शब्द जिसे जाँचा नहीं जा सकता। ठोस स्वीकृति जाँचें चाहिए।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"unclear",
+"low budget",
+"We need a complete ERP system with all modules, ASAP, within a very low budget, and it should be perfect.",
+68,
+78,
+"कीमत का शब्द, कोई राशि नहीं। राशि या दायरा चाहिए।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपने \"all modules\" लिखा। पहले वर्ज़न में कौन-से फ़ीचर शामिल हैं?\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] आपने \"ASAP\" लिखा। इसे ठीक किस तारीख तक डिलीवर करना है?\n4. [उच्च] आपने \"perfect\" लिखा। काम स्वीकार करने से पहले कौन-सी जाँचें पास होनी चाहिए?\n5. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n6. [मध्यम] आपने \"low budget\" लिखा। बजट की राशि या दायरा क्या है?\n7. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n8. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n9. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n10. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 24
+},
+"Fix WordPress|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: To be confirmed\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: WordPress\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Platform: WordPress\n\nPENDING - TO BE CONFIRMED\n- [ ] Deliverable type: To be confirmed\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"missing",
+"",
+"",
+null,
+null,
+"No deliverable such as website, app or logo was found."
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"No specific feature or requirement was found in the request."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"No date, duration or deadline was found."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"confirmed",
+"WordPress",
+"Can you fix my WordPress site?",
+15,
+24,
+"Stated explicitly."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] What exactly should I deliver (website, mobile app, logo, something else)?\n2. [High] What should the project let people do? Please list the must-have features (for example login, payments, forms, an admin area).\n3. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n4. [High] What is the final delivery date, and are there milestones before it?\n5. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n6. [Medium] Who will provide the text, images and logo - you or me - and by when?\n7. [Medium] What is your budget for this project?\n8. [Low] Do you have a logo, brand colours or example designs I should follow?\n9. [Low] How many rounds of changes are included, and is support needed after delivery?\n10. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 8
+},
+"Fix WordPress|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: पुष्टि बाकी\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: WordPress\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] प्लेटफ़ॉर्म: WordPress\n\nलंबित - पुष्टि बाकी\n- [ ] डिलीवरी का प्रकार: पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"missing",
+"",
+"",
+null,
+null,
+"वेबसाइट, ऐप या लोगो जैसी कोई डिलीवरी नहीं मिली।"
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में कोई खास फ़ीचर या ज़रूरत नहीं मिली।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"कोई तारीख, अवधि या डेडलाइन नहीं मिली।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"confirmed",
+"WordPress",
+"Can you fix my WordPress site?",
+15,
+24,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] मुझे ठीक-ठीक क्या डिलीवर करना है (वेबसाइट, मोबाइल ऐप, लोगो, या कुछ और)?\n2. [उच्च] प्रोजेक्ट से लोग क्या-क्या कर पाएँ? कृपया ज़रूरी फ़ीचर बताएँ (जैसे लॉगिन, पेमेंट, फ़ॉर्म, एडमिन एरिया)।\n3. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n4. [उच्च] डिलीवरी की अंतिम तारीख क्या है, और उससे पहले कोई माइलस्टोन हैं?\n5. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n6. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n7. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n8. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n9. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n10. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 8
+},
+"Food delivery app|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: app\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: order tracking; online payments\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: in 6 weeks\n- Budget: Budget: $8,000\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: React Native; iOS; Android\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: app\n- [ ] Feature: order tracking\n- [ ] Feature: online payments\n- [ ] Due: in 6 weeks\n- [ ] Budget: Budget: $8,000\n- [ ] Platform: React Native\n- [ ] Platform: iOS\n- [ ] Platform: Android\n\nPENDING - TO BE CONFIRMED\n- [ ] Pages / screens: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"app",
+"We are a startup looking for a React Native app for food delivery, both iOS and Android.",
+44,
+47,
+"Named as something to deliver."
+],
+[
+"features",
+"confirmed",
+"order tracking",
+"Should support live order tracking and online payments.",
+109,
+123,
+"Named feature."
+],
+[
+"features",
+"confirmed",
+"online payments",
+"Should support live order tracking and online payments.",
+128,
+143,
+"Named feature."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"confirmed",
+"in 6 weeks",
+"MVP in 6 weeks.",
+149,
+159,
+"Stated explicitly."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"confirmed",
+"Budget: $8,000",
+"Budget: $8,000.",
+161,
+175,
+"Stated explicitly."
+],
+[
+"platform",
+"confirmed",
+"React Native",
+"We are a startup looking for a React Native app for food delivery, both iOS and Android.",
+31,
+43,
+"Stated explicitly."
+],
+[
+"platform",
+"confirmed",
+"iOS",
+"We are a startup looking for a React Native app for food delivery, both iOS and Android.",
+72,
+75,
+"Stated explicitly."
+],
+[
+"platform",
+"confirmed",
+"Android",
+"We are a startup looking for a React Native app for food delivery, both iOS and Android.",
+80,
+87,
+"Stated explicitly."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n2. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n3. [Medium] Who will provide the text, images and logo - you or me - and by when?\n4. [Low] Do you have a logo, brand colours or example designs I should follow?\n5. [Low] How many rounds of changes are included, and is support needed after delivery?\n6. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 54
+},
+"Food delivery app|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: app\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: order tracking; online payments\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: in 6 weeks\n- बजट: Budget: $8,000\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: React Native; iOS; Android\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: app\n- [ ] फ़ीचर: order tracking\n- [ ] फ़ीचर: online payments\n- [ ] समय-सीमा: in 6 weeks\n- [ ] बजट: Budget: $8,000\n- [ ] प्लेटफ़ॉर्म: React Native\n- [ ] प्लेटफ़ॉर्म: iOS\n- [ ] प्लेटफ़ॉर्म: Android\n\nलंबित - पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"app",
+"We are a startup looking for a React Native app for food delivery, both iOS and Android.",
+44,
+47,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"confirmed",
+"order tracking",
+"Should support live order tracking and online payments.",
+109,
+123,
+"बताया गया फ़ीचर।"
+],
+[
+"features",
+"confirmed",
+"online payments",
+"Should support live order tracking and online payments.",
+128,
+143,
+"बताया गया फ़ीचर।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"confirmed",
+"in 6 weeks",
+"MVP in 6 weeks.",
+149,
+159,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"confirmed",
+"Budget: $8,000",
+"Budget: $8,000.",
+161,
+175,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"platform",
+"confirmed",
+"React Native",
+"We are a startup looking for a React Native app for food delivery, both iOS and Android.",
+31,
+43,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"platform",
+"confirmed",
+"iOS",
+"We are a startup looking for a React Native app for food delivery, both iOS and Android.",
+72,
+75,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"platform",
+"confirmed",
+"Android",
+"We are a startup looking for a React Native app for food delivery, both iOS and Android.",
+80,
+87,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n2. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n3. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n4. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n5. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n6. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 54
+},
+"Gym app|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: app\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: booking; payment\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed (client wrote \"premium\")\n\nTIMELINE AND COMMERCIALS\n- Deadline: in a month\n- Budget: pay 1.2 lakh\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: Flutter\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: app\n- [ ] Feature: booking\n- [ ] Feature: payment\n- [ ] Due: in a month\n- [ ] Budget: pay 1.2 lakh\n- [ ] Platform: Flutter\n\nPENDING - TO BE CONFIRMED\n- [ ] Pages / screens: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"app",
+"Need a Flutter app for my gym with class booking and payment.",
+15,
+18,
+"Named as something to deliver."
+],
+[
+"features",
+"confirmed",
+"booking",
+"Need a Flutter app for my gym with class booking and payment.",
+41,
+48,
+"Named feature."
+],
+[
+"features",
+"confirmed",
+"payment",
+"Need a Flutter app for my gym with class booking and payment.",
+53,
+60,
+"Named feature."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"confirmed",
+"in a month",
+"Must be done in a month.",
+96,
+106,
+"Stated explicitly."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"confirmed",
+"pay 1.2 lakh",
+"Will pay 1.2 lakh.",
+113,
+125,
+"Stated explicitly."
+],
+[
+"platform",
+"confirmed",
+"Flutter",
+"Need a Flutter app for my gym with class booking and payment.",
+7,
+14,
+"Stated explicitly."
+],
+[
+"design",
+"unclear",
+"premium",
+"Should look premium.",
+74,
+81,
+"Style word with no fixed meaning. Examples, colours or a reference are needed."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n2. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n3. [Medium] Who will provide the text, images and logo - you or me - and by when?\n4. [Low] You wrote \"premium\". Can you share 2-3 examples you like, or describe the colours and style?\n5. [Low] How many rounds of changes are included, and is support needed after delivery?\n6. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 55
+},
+"Gym app|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: app\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: booking; payment\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी (क्लाइंट ने \"premium\" लिखा)\n\nसमय-सीमा और कीमत\n- डेडलाइन: in a month\n- बजट: pay 1.2 lakh\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: Flutter\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: app\n- [ ] फ़ीचर: booking\n- [ ] फ़ीचर: payment\n- [ ] समय-सीमा: in a month\n- [ ] बजट: pay 1.2 lakh\n- [ ] प्लेटफ़ॉर्म: Flutter\n\nलंबित - पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"app",
+"Need a Flutter app for my gym with class booking and payment.",
+15,
+18,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"confirmed",
+"booking",
+"Need a Flutter app for my gym with class booking and payment.",
+41,
+48,
+"बताया गया फ़ीचर।"
+],
+[
+"features",
+"confirmed",
+"payment",
+"Need a Flutter app for my gym with class booking and payment.",
+53,
+60,
+"बताया गया फ़ीचर।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"confirmed",
+"in a month",
+"Must be done in a month.",
+96,
+106,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"confirmed",
+"pay 1.2 lakh",
+"Will pay 1.2 lakh.",
+113,
+125,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"platform",
+"confirmed",
+"Flutter",
+"Need a Flutter app for my gym with class booking and payment.",
+7,
+14,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"design",
+"unclear",
+"premium",
+"Should look premium.",
+74,
+81,
+"शैली का ऐसा शब्द जिसका कोई तय मतलब नहीं। उदाहरण, रंग या संदर्भ चाहिए।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n2. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n3. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n4. [कम] आपने \"premium\" लिखा। क्या आप अपनी पसंद के 2-3 उदाहरण दे सकते हैं, या रंग और शैली बता सकते हैं?\n5. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n6. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 55
+},
+"Instagram-like app|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: app\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed (client wrote \"Instagram-like\")\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed (client wrote \"fast\")\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed (client wrote \"Best quality\")",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: app\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"app",
+"Create an Instagram-like social app with chat, stories and reels.",
+32,
+35,
+"Named as something to deliver."
+],
+[
+"features",
+"unclear",
+"Instagram-like",
+"Create an Instagram-like social app with chat, stories and reels.",
+10,
+24,
+"A reference product. Which parts of it should be copied is not stated."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"unclear",
+"fast",
+"Very fast.",
+106,
+110,
+"Time word, not a date. A calendar date or number of days is needed."
+],
+[
+"done",
+"unclear",
+"Best quality",
+"Best quality.",
+112,
+124,
+"Quality word that cannot be tested. Concrete acceptance checks are needed."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] You wrote \"Instagram-like\". Which exact features are included in the first version?\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] You wrote \"fast\". What exact date does it need to be delivered by?\n4. [High] You wrote \"Best quality\". What specific checks must pass before you accept the work?\n5. [Medium] Who will provide the text, images and logo - you or me - and by when?\n6. [Medium] What is your budget for this project?\n7. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n8. [Low] Do you have a logo, brand colours or example designs I should follow?\n9. [Low] How many rounds of changes are included, and is support needed after delivery?\n10. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 22
+},
+"Instagram-like app|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: app\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी (क्लाइंट ने \"Instagram-like\" लिखा)\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी (क्लाइंट ने \"fast\" लिखा)\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी (क्लाइंट ने \"Best quality\" लिखा)",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: app\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"app",
+"Create an Instagram-like social app with chat, stories and reels.",
+32,
+35,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"unclear",
+"Instagram-like",
+"Create an Instagram-like social app with chat, stories and reels.",
+10,
+24,
+"एक संदर्भ प्रोडक्ट। उसके कौन-से हिस्से कॉपी करने हैं, यह नहीं बताया गया।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"unclear",
+"fast",
+"Very fast.",
+106,
+110,
+"समय का शब्द, तारीख नहीं। कैलेंडर की तारीख या दिनों की संख्या चाहिए।"
+],
+[
+"done",
+"unclear",
+"Best quality",
+"Best quality.",
+112,
+124,
+"गुणवत्ता का ऐसा शब्द जिसे जाँचा नहीं जा सकता। ठोस स्वीकृति जाँचें चाहिए।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपने \"Instagram-like\" लिखा। पहले वर्ज़न में कौन-से फ़ीचर शामिल हैं?\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] आपने \"fast\" लिखा। इसे ठीक किस तारीख तक डिलीवर करना है?\n4. [उच्च] आपने \"Best quality\" लिखा। काम स्वीकार करने से पहले कौन-सी जाँचें पास होनी चाहिए?\n5. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n6. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n7. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n8. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n9. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n10. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 22
+},
+"Logo job|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: logo\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: Colours: green and brown\n\nTIMELINE AND COMMERCIALS\n- Deadline: within 5 days\n- Budget: Budget around $150\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: logo\n- [ ] Due: within 5 days\n- [ ] Budget: Budget around $150\n- [ ] Design: Colours: green and brown\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"logo",
+"Need a logo for my coffee brand.",
+7,
+11,
+"Named as something to deliver."
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"No specific feature or requirement was found in the request."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"confirmed",
+"within 5 days",
+"I need it within 5 days.",
+69,
+82,
+"Stated explicitly."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"confirmed",
+"Budget around $150",
+"Budget around $150.",
+84,
+102,
+"Stated explicitly."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"confirmed",
+"Colours: green and brown",
+"Colours: green and brown.",
+33,
+57,
+"Stated explicitly."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] What should the logo let people do? Please list the must-have features (for example login, payments, forms, an admin area).\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n4. [Medium] Who will provide the text, images and logo - you or me - and by when?\n5. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n6. [Low] How many rounds of changes are included, and is support needed after delivery?\n7. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 38
+},
+"Logo job|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: logo\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: Colours: green and brown\n\nसमय-सीमा और कीमत\n- डेडलाइन: within 5 days\n- बजट: Budget around $150\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: logo\n- [ ] समय-सीमा: within 5 days\n- [ ] बजट: Budget around $150\n- [ ] डिज़ाइन: Colours: green and brown\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"logo",
+"Need a logo for my coffee brand.",
+7,
+11,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में कोई खास फ़ीचर या ज़रूरत नहीं मिली।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"confirmed",
+"within 5 days",
+"I need it within 5 days.",
+69,
+82,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"confirmed",
+"Budget around $150",
+"Budget around $150.",
+84,
+102,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"confirmed",
+"Colours: green and brown",
+"Colours: green and brown.",
+33,
+57,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] logo से लोग क्या-क्या कर पाएँ? कृपया ज़रूरी फ़ीचर बताएँ (जैसे लॉगिन, पेमेंट, फ़ॉर्म, एडमिन एरिया)।\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n4. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n5. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n6. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n7. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 38
+},
+"Logo like Apple|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: Logo\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed (client wrote \"Modern\", \"minimal\", \"I like Apple's style\")\n\nTIMELINE AND COMMERCIALS\n- Deadline: Within 3 days\n- Budget: 50 dollars\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: Logo\n- [ ] Due: Within 3 days\n- [ ] Budget: 50 dollars\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"Logo",
+"Logo for my startup.",
+0,
+4,
+"Named as something to deliver."
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"No specific feature or requirement was found in the request."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"confirmed",
+"Within 3 days",
+"Within 3 days.",
+63,
+76,
+"Stated explicitly."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"confirmed",
+"50 dollars",
+"I'll pay 50 dollars.",
+87,
+97,
+"Stated explicitly."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"unclear",
+"Modern",
+"Modern and minimal.",
+21,
+27,
+"Style word with no fixed meaning. Examples, colours or a reference are needed."
+],
+[
+"design",
+"unclear",
+"minimal",
+"Modern and minimal.",
+32,
+39,
+"Style word with no fixed meaning. Examples, colours or a reference are needed."
+],
+[
+"design",
+"unclear",
+"I like Apple's style",
+"I like Apple's style.",
+41,
+61,
+"A reference, not a specification. Which parts to copy are not stated."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] What should the logo let people do? Please list the must-have features (for example login, payments, forms, an admin area).\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n4. [Medium] Who will provide the text, images and logo - you or me - and by when?\n5. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n6. [Low] You wrote \"Modern\", \"minimal\", \"I like Apple's style\". Can you share 2-3 examples you like, or describe the colours and style?\n7. [Low] How many rounds of changes are included, and is support needed after delivery?\n8. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 34
+},
+"Logo like Apple|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: Logo\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी (क्लाइंट ने \"Modern\", \"minimal\", \"I like Apple's style\" लिखा)\n\nसमय-सीमा और कीमत\n- डेडलाइन: Within 3 days\n- बजट: 50 dollars\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: Logo\n- [ ] समय-सीमा: Within 3 days\n- [ ] बजट: 50 dollars\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"Logo",
+"Logo for my startup.",
+0,
+4,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में कोई खास फ़ीचर या ज़रूरत नहीं मिली।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"confirmed",
+"Within 3 days",
+"Within 3 days.",
+63,
+76,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"confirmed",
+"50 dollars",
+"I'll pay 50 dollars.",
+87,
+97,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"unclear",
+"Modern",
+"Modern and minimal.",
+21,
+27,
+"शैली का ऐसा शब्द जिसका कोई तय मतलब नहीं। उदाहरण, रंग या संदर्भ चाहिए।"
+],
+[
+"design",
+"unclear",
+"minimal",
+"Modern and minimal.",
+32,
+39,
+"शैली का ऐसा शब्द जिसका कोई तय मतलब नहीं। उदाहरण, रंग या संदर्भ चाहिए।"
+],
+[
+"design",
+"unclear",
+"I like Apple's style",
+"I like Apple's style.",
+41,
+61,
+"यह एक संदर्भ है, विनिर्देश नहीं। कौन-से हिस्से कॉपी करने हैं, यह नहीं बताया गया।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] logo से लोग क्या-क्या कर पाएँ? कृपया ज़रूरी फ़ीचर बताएँ (जैसे लॉगिन, पेमेंट, फ़ॉर्म, एडमिन एरिया)।\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n4. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n5. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n6. [कम] आपने \"Modern\", \"minimal\", \"I like Apple's style\" लिखा। क्या आप अपनी पसंद के 2-3 उदाहरण दे सकते हैं, या रंग और शैली बता सकते हैं?\n7. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n8. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 34
+},
+"Mixed: some details, some gaps|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: website\n\nSCOPE\n- Pages / screens: contact page\n- Key features: It should have a menu, an online ordering form and a contact page\n- Key features (more detail): To be confirmed (client wrote \"simple\")\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed (client wrote \"clean\", \"professional\")\n\nTIMELINE AND COMMERCIALS\n- Deadline: 20 December 2026\n- Budget: To be confirmed (client wrote \"Budget\")\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: website\n- [ ] Feature: It should have a menu, an online ordering form and a contact page\n- [ ] Page: contact page\n- [ ] Due: 20 December 2026\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"website",
+"Hi, I run a small bakery and need a simple website.",
+43,
+50,
+"Named as something to deliver."
+],
+[
+"features",
+"confirmed",
+"It should have a menu, an online ordering form and a contact page",
+"It should have a menu, an online ordering form and a contact page.",
+52,
+117,
+"Stated as a requirement."
+],
+[
+"features",
+"unclear",
+"simple",
+"Hi, I run a small bakery and need a simple website.",
+36,
+42,
+"Can mean few features or only a plain look. Which one is not stated."
+],
+[
+"pages",
+"confirmed",
+"contact page",
+"It should have a menu, an online ordering form and a contact page.",
+105,
+117,
+"Stated explicitly."
+],
+[
+"deadline",
+"confirmed",
+"20 December 2026",
+"Please deliver by 20 December 2026.",
+179,
+195,
+"Stated explicitly."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"unclear",
+"Budget",
+"Budget is flexible.",
+197,
+203,
+"Cost is mentioned but no amount or range is given."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"unclear",
+"clean",
+"I want it to look clean and professional.",
+137,
+142,
+"Style word with no fixed meaning. Examples, colours or a reference are needed."
+],
+[
+"design",
+"unclear",
+"professional",
+"I want it to look clean and professional.",
+147,
+159,
+"Style word with no fixed meaning. Examples, colours or a reference are needed."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] You wrote \"simple\". Which exact features are included in the first version?\n2. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n3. [Medium] Who will provide the text, images and logo - you or me - and by when?\n4. [Medium] You wrote \"Budget\". What is the budget figure or range?\n5. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n6. [Low] You wrote \"clean\", \"professional\". Can you share 2-3 examples you like, or describe the colours and style?\n7. [Low] How many rounds of changes are included, and is support needed after delivery?\n8. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 53
+},
+"Mixed: some details, some gaps|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: website\n\nस्कोप\n- पेज / स्क्रीन: contact page\n- मुख्य फ़ीचर: It should have a menu, an online ordering form and a contact page\n- मुख्य फ़ीचर (और जानकारी): पुष्टि बाकी (क्लाइंट ने \"simple\" लिखा)\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी (क्लाइंट ने \"clean\", \"professional\" लिखा)\n\nसमय-सीमा और कीमत\n- डेडलाइन: 20 December 2026\n- बजट: पुष्टि बाकी (क्लाइंट ने \"Budget\" लिखा)\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: website\n- [ ] फ़ीचर: It should have a menu, an online ordering form and a contact page\n- [ ] पेज: contact page\n- [ ] समय-सीमा: 20 December 2026\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"website",
+"Hi, I run a small bakery and need a simple website.",
+43,
+50,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"confirmed",
+"It should have a menu, an online ordering form and a contact page",
+"It should have a menu, an online ordering form and a contact page.",
+52,
+117,
+"ज़रूरत के रूप में बताया गया।"
+],
+[
+"features",
+"unclear",
+"simple",
+"Hi, I run a small bakery and need a simple website.",
+36,
+42,
+"इसका मतलब कम फ़ीचर भी हो सकता है और सादा लुक भी। कौन-सा, यह नहीं बताया गया।"
+],
+[
+"pages",
+"confirmed",
+"contact page",
+"It should have a menu, an online ordering form and a contact page.",
+105,
+117,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"deadline",
+"confirmed",
+"20 December 2026",
+"Please deliver by 20 December 2026.",
+179,
+195,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"unclear",
+"Budget",
+"Budget is flexible.",
+197,
+203,
+"लागत का ज़िक्र है पर कोई राशि या दायरा नहीं दिया गया।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"unclear",
+"clean",
+"I want it to look clean and professional.",
+137,
+142,
+"शैली का ऐसा शब्द जिसका कोई तय मतलब नहीं। उदाहरण, रंग या संदर्भ चाहिए।"
+],
+[
+"design",
+"unclear",
+"professional",
+"I want it to look clean and professional.",
+147,
+159,
+"शैली का ऐसा शब्द जिसका कोई तय मतलब नहीं। उदाहरण, रंग या संदर्भ चाहिए।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपने \"simple\" लिखा। पहले वर्ज़न में कौन-से फ़ीचर शामिल हैं?\n2. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n3. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n4. [मध्यम] आपने \"Budget\" लिखा। बजट की राशि या दायरा क्या है?\n5. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n6. [कम] आपने \"clean\", \"professional\" लिखा। क्या आप अपनी पसंद के 2-3 उदाहरण दे सकते हैं, या रंग और शैली बता सकते हैं?\n7. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n8. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 53
+},
+"Mobile app, no details|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: mobile app\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed (client wrote \"all the usual features\")\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed (client wrote \"user-friendly\")\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed (client wrote \"ASAP\")\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed (client wrote \"mobile\")\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: mobile app\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"mobile app",
+"I want a mobile app for my gym, ASAP.",
+9,
+19,
+"Named as something to deliver."
+],
+[
+"features",
+"unclear",
+"all the usual features",
+"Make it user-friendly with all the usual features.",
+65,
+87,
+"Scope word. Which features are included is not stated."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"unclear",
+"ASAP",
+"I want a mobile app for my gym, ASAP.",
+32,
+36,
+"Time word, not a date. A calendar date or number of days is needed."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"unclear",
+"mobile",
+"I want a mobile app for my gym, ASAP.",
+9,
+15,
+"A platform or hosting topic is mentioned but no exact choice is given."
+],
+[
+"design",
+"unclear",
+"user-friendly",
+"Make it user-friendly with all the usual features.",
+46,
+59,
+"Usability word with no fixed meaning. Who the users are and what they must find easy is not stated."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] You wrote \"all the usual features\". Which exact features are included in the first version?\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] You wrote \"ASAP\". What exact date does it need to be delivered by?\n4. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n5. [Medium] Who will provide the text, images and logo - you or me - and by when?\n6. [Medium] What is your budget for this project?\n7. [Medium] You mentioned \"mobile\". Which exact platforms, devices or technology are required?\n8. [Low] You wrote \"user-friendly\". Can you share 2-3 examples you like, or describe the colours and style?\n9. [Low] How many rounds of changes are included, and is support needed after delivery?\n10. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 22
+},
+"Mobile app, no details|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: mobile app\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी (क्लाइंट ने \"all the usual features\" लिखा)\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी (क्लाइंट ने \"user-friendly\" लिखा)\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी (क्लाइंट ने \"ASAP\" लिखा)\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी (क्लाइंट ने \"mobile\" लिखा)\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: mobile app\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"mobile app",
+"I want a mobile app for my gym, ASAP.",
+9,
+19,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"unclear",
+"all the usual features",
+"Make it user-friendly with all the usual features.",
+65,
+87,
+"स्कोप का शब्द। कौन-से फ़ीचर शामिल हैं, यह नहीं बताया गया।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"unclear",
+"ASAP",
+"I want a mobile app for my gym, ASAP.",
+32,
+36,
+"समय का शब्द, तारीख नहीं। कैलेंडर की तारीख या दिनों की संख्या चाहिए।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"unclear",
+"mobile",
+"I want a mobile app for my gym, ASAP.",
+9,
+15,
+"प्लेटफ़ॉर्म या होस्टिंग का ज़िक्र है पर कोई ठोस चुनाव नहीं बताया गया।"
+],
+[
+"design",
+"unclear",
+"user-friendly",
+"Make it user-friendly with all the usual features.",
+46,
+59,
+"उपयोग में आसानी का ऐसा शब्द जिसका कोई तय मतलब नहीं। यूज़र कौन हैं और उन्हें क्या आसान लगना चाहिए, यह नहीं बताया गया।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपने \"all the usual features\" लिखा। पहले वर्ज़न में कौन-से फ़ीचर शामिल हैं?\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] आपने \"ASAP\" लिखा। इसे ठीक किस तारीख तक डिलीवर करना है?\n4. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n5. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n6. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n7. [मध्यम] आपने \"mobile\" का ज़िक्र किया। ठीक कौन-से प्लेटफ़ॉर्म, डिवाइस या तकनीक चाहिए?\n8. [कम] आपने \"user-friendly\" लिखा। क्या आप अपनी पसंद के 2-3 उदाहरण दे सकते हैं, या रंग और शैली बता सकते हैं?\n9. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n10. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 22
+},
+"Photographer portfolio|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: portfolio\n\nSCOPE\n- Pages / screens: 6 pages\n- Key features: gallery; booking\n\nRESPONSIBILITIES\n- Content provided by: I'll give you the photos\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed (client wrote \"clean\")\n\nTIMELINE AND COMMERCIALS\n- Deadline: 1st Feb\n- Budget: Budget 30k\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: Hosted on Netlify\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: portfolio\n- [ ] Feature: gallery\n- [ ] Feature: booking\n- [ ] Page: 6 pages\n- [ ] Due: 1st Feb\n- [ ] Content: I'll give you the photos\n- [ ] Budget: Budget 30k\n- [ ] Platform: Hosted on Netlify\n\nPENDING - TO BE CONFIRMED\n- [ ] Definition of done: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"portfolio",
+"I want a clean portfolio site with a gallery and a booking form.",
+39,
+48,
+"Named as something to deliver."
+],
+[
+"features",
+"confirmed",
+"gallery",
+"I want a clean portfolio site with a gallery and a booking form.",
+61,
+68,
+"Named feature."
+],
+[
+"features",
+"confirmed",
+"booking",
+"I want a clean portfolio site with a gallery and a booking form.",
+75,
+82,
+"Named feature."
+],
+[
+"pages",
+"confirmed",
+"6 pages",
+"Around 6 pages.",
+115,
+122,
+"Stated explicitly."
+],
+[
+"deadline",
+"confirmed",
+"1st Feb",
+"Launch by 1st Feb.",
+156,
+163,
+"Stated explicitly."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"confirmed",
+"I'll give you the photos",
+"I'll give you the photos.",
+165,
+189,
+"Stated explicitly."
+],
+[
+"budget",
+"confirmed",
+"Budget 30k",
+"Budget 30k INR.",
+191,
+201,
+"Stated explicitly."
+],
+[
+"platform",
+"confirmed",
+"Hosted on Netlify",
+"Hosted on Netlify.",
+89,
+106,
+"Stated explicitly."
+],
+[
+"design",
+"unclear",
+"clean",
+"I want a clean portfolio site with a gallery and a booking form.",
+33,
+38,
+"Style word with no fixed meaning. Examples, colours or a reference are needed."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n2. [Low] You wrote \"clean\". Can you share 2-3 examples you like, or describe the colours and style?\n3. [Low] How many rounds of changes are included, and is support needed after delivery?\n4. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 76
+},
+"Photographer portfolio|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: portfolio\n\nस्कोप\n- पेज / स्क्रीन: 6 pages\n- मुख्य फ़ीचर: gallery; booking\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: I'll give you the photos\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी (क्लाइंट ने \"clean\" लिखा)\n\nसमय-सीमा और कीमत\n- डेडलाइन: 1st Feb\n- बजट: Budget 30k\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: Hosted on Netlify\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: portfolio\n- [ ] फ़ीचर: gallery\n- [ ] फ़ीचर: booking\n- [ ] पेज: 6 pages\n- [ ] समय-सीमा: 1st Feb\n- [ ] कंटेंट: I'll give you the photos\n- [ ] बजट: Budget 30k\n- [ ] प्लेटफ़ॉर्म: Hosted on Netlify\n\nलंबित - पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"portfolio",
+"I want a clean portfolio site with a gallery and a booking form.",
+39,
+48,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"confirmed",
+"gallery",
+"I want a clean portfolio site with a gallery and a booking form.",
+61,
+68,
+"बताया गया फ़ीचर।"
+],
+[
+"features",
+"confirmed",
+"booking",
+"I want a clean portfolio site with a gallery and a booking form.",
+75,
+82,
+"बताया गया फ़ीचर।"
+],
+[
+"pages",
+"confirmed",
+"6 pages",
+"Around 6 pages.",
+115,
+122,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"deadline",
+"confirmed",
+"1st Feb",
+"Launch by 1st Feb.",
+156,
+163,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"confirmed",
+"I'll give you the photos",
+"I'll give you the photos.",
+165,
+189,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"budget",
+"confirmed",
+"Budget 30k",
+"Budget 30k INR.",
+191,
+201,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"platform",
+"confirmed",
+"Hosted on Netlify",
+"Hosted on Netlify.",
+89,
+106,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"design",
+"unclear",
+"clean",
+"I want a clean portfolio site with a gallery and a booking form.",
+33,
+38,
+"शैली का ऐसा शब्द जिसका कोई तय मतलब नहीं। उदाहरण, रंग या संदर्भ चाहिए।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n2. [कम] आपने \"clean\" लिखा। क्या आप अपनी पसंद के 2-3 उदाहरण दे सकते हैं, या रंग और शैली बता सकते हैं?\n3. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n4. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 76
+},
+"Portfolio, content unclear|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: portfolio; website; videos\n\nSCOPE\n- Pages / screens: To be confirmed (client wrote \"a few pages\")\n- Key features: To be confirmed\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed (client wrote \"photos\")\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed (client wrote \"beautiful\")\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed (client wrote \"all devices\")\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: portfolio\n- [ ] Deliver: website\n- [ ] Deliver: videos\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"portfolio",
+"I need a portfolio website with about a few pages.",
+9,
+18,
+"Named as something to deliver."
+],
+[
+"deliverable",
+"confirmed",
+"website",
+"I need a portfolio website with about a few pages.",
+19,
+26,
+"Named as something to deliver."
+],
+[
+"deliverable",
+"confirmed",
+"videos",
+"There will be photos and videos of my work.",
+76,
+82,
+"Named as something to deliver."
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"No specific feature or requirement was found in the request."
+],
+[
+"pages",
+"unclear",
+"a few pages",
+"I need a portfolio website with about a few pages.",
+38,
+49,
+"Quantity word, not a number or list of pages."
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"No date, duration or deadline was found."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"unclear",
+"photos",
+"There will be photos and videos of my work.",
+65,
+71,
+"Content is mentioned but who supplies it is not stated."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"unclear",
+"all devices",
+"Needs to work on all devices.",
+141,
+152,
+"Coverage word. The exact devices, browsers or platforms are not named."
+],
+[
+"design",
+"unclear",
+"beautiful",
+"I want it to look beautiful.",
+113,
+122,
+"Style word with no fixed meaning. Examples, colours or a reference are needed."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] What should the portfolio let people do? Please list the must-have features (for example login, payments, forms, an admin area).\n2. [High] You wrote \"a few pages\". Can you give the exact number and list of pages or screens?\n3. [High] What is the final delivery date, and are there milestones before it?\n4. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n5. [Medium] Content is mentioned (\"photos\") but not who supplies it. Who provides it, and by when?\n6. [Medium] What is your budget for this project?\n7. [Medium] You mentioned \"all devices\". Which exact platforms, devices or technology are required?\n8. [Low] You wrote \"beautiful\". Can you share 2-3 examples you like, or describe the colours and style?\n9. [Low] How many rounds of changes are included, and is support needed after delivery?\n10. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 21
+},
+"Portfolio, content unclear|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: portfolio; website; videos\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी (क्लाइंट ने \"a few pages\" लिखा)\n- मुख्य फ़ीचर: पुष्टि बाकी\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी (क्लाइंट ने \"photos\" लिखा)\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी (क्लाइंट ने \"beautiful\" लिखा)\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी (क्लाइंट ने \"all devices\" लिखा)\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: portfolio\n- [ ] डिलीवर: website\n- [ ] डिलीवर: videos\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"portfolio",
+"I need a portfolio website with about a few pages.",
+9,
+18,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"deliverable",
+"confirmed",
+"website",
+"I need a portfolio website with about a few pages.",
+19,
+26,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"deliverable",
+"confirmed",
+"videos",
+"There will be photos and videos of my work.",
+76,
+82,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में कोई खास फ़ीचर या ज़रूरत नहीं मिली।"
+],
+[
+"pages",
+"unclear",
+"a few pages",
+"I need a portfolio website with about a few pages.",
+38,
+49,
+"मात्रा का शब्द, पेज की संख्या या सूची नहीं।"
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"कोई तारीख, अवधि या डेडलाइन नहीं मिली।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"unclear",
+"photos",
+"There will be photos and videos of my work.",
+65,
+71,
+"कंटेंट का ज़िक्र है पर यह नहीं बताया गया कि कौन देगा।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"unclear",
+"all devices",
+"Needs to work on all devices.",
+141,
+152,
+"कवरेज का शब्द। ठीक कौन-से डिवाइस, ब्राउज़र या प्लेटफ़ॉर्म चाहिए, यह नहीं बताया गया।"
+],
+[
+"design",
+"unclear",
+"beautiful",
+"I want it to look beautiful.",
+113,
+122,
+"शैली का ऐसा शब्द जिसका कोई तय मतलब नहीं। उदाहरण, रंग या संदर्भ चाहिए।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] portfolio से लोग क्या-क्या कर पाएँ? कृपया ज़रूरी फ़ीचर बताएँ (जैसे लॉगिन, पेमेंट, फ़ॉर्म, एडमिन एरिया)।\n2. [उच्च] आपने \"a few pages\" लिखा। क्या आप पेज या स्क्रीन की सही संख्या और सूची बता सकते हैं?\n3. [उच्च] डिलीवरी की अंतिम तारीख क्या है, और उससे पहले कोई माइलस्टोन हैं?\n4. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n5. [मध्यम] कंटेंट का ज़िक्र है (\"photos\") पर यह नहीं कि कौन देगा। इसे कौन देगा, और कब तक?\n6. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n7. [मध्यम] आपने \"all devices\" का ज़िक्र किया। ठीक कौन-से प्लेटफ़ॉर्म, डिवाइस या तकनीक चाहिए?\n8. [कम] आपने \"beautiful\" लिखा। क्या आप अपनी पसंद के 2-3 उदाहरण दे सकते हैं, या रंग और शैली बता सकते हैं?\n9. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n10. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 21
+},
+"Power BI dashboard|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: dashboard\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed\n\nRESPONSIBILITIES\n- Content provided by: I will share it\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: 25/12/2026\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: Power BI; Excel\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: dashboard\n- [ ] Due: 25/12/2026\n- [ ] Content: I will share it\n- [ ] Platform: Power BI\n- [ ] Platform: Excel\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"dashboard",
+"I need a data dashboard in Power BI showing monthly sales by region.",
+14,
+23,
+"Named as something to deliver."
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"No specific feature or requirement was found in the request."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"confirmed",
+"25/12/2026",
+"Deadline 25/12/2026.",
+135,
+145,
+"Stated explicitly."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"confirmed",
+"I will share it",
+"Data is in Excel, I will share it.",
+87,
+102,
+"Stated explicitly."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"confirmed",
+"Power BI",
+"I need a data dashboard in Power BI showing monthly sales by region.",
+27,
+35,
+"Stated explicitly."
+],
+[
+"platform",
+"confirmed",
+"Excel",
+"Data is in Excel, I will share it.",
+80,
+85,
+"Stated explicitly."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] What should the dashboard let people do? Please list the must-have features (for example login, payments, forms, an admin area).\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n4. [Medium] What is your budget for this project?\n5. [Low] Do you have a logo, brand colours or example designs I should follow?\n6. [Low] How many rounds of changes are included, and is support needed after delivery?\n7. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 42
+},
+"Power BI dashboard|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: dashboard\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: I will share it\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: 25/12/2026\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: Power BI; Excel\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: dashboard\n- [ ] समय-सीमा: 25/12/2026\n- [ ] कंटेंट: I will share it\n- [ ] प्लेटफ़ॉर्म: Power BI\n- [ ] प्लेटफ़ॉर्म: Excel\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"dashboard",
+"I need a data dashboard in Power BI showing monthly sales by region.",
+14,
+23,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में कोई खास फ़ीचर या ज़रूरत नहीं मिली।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"confirmed",
+"25/12/2026",
+"Deadline 25/12/2026.",
+135,
+145,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"confirmed",
+"I will share it",
+"Data is in Excel, I will share it.",
+87,
+102,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"confirmed",
+"Power BI",
+"I need a data dashboard in Power BI showing monthly sales by region.",
+27,
+35,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"platform",
+"confirmed",
+"Excel",
+"Data is in Excel, I will share it.",
+80,
+85,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] dashboard से लोग क्या-क्या कर पाएँ? कृपया ज़रूरी फ़ीचर बताएँ (जैसे लॉगिन, पेमेंट, फ़ॉर्म, एडमिन एरिया)।\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n4. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n5. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n6. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n7. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 42
+},
+"School attendance system|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: attendance system\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: Teachers mark attendance, parents get SMS\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: by March 2027\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: Python\n\nACCEPTANCE\n- Definition of done: Accepted when 3 teachers test it successfully",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: attendance system\n- [ ] Feature: Teachers mark attendance, parents get SMS\n- [ ] Due: by March 2027\n- [ ] Done when: Accepted when 3 teachers test it successfully\n- [ ] Platform: Python\n\nPENDING - TO BE CONFIRMED\n- [ ] Pages / screens: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"attendance system",
+"Looking for someone to build an attendance system for my school.",
+32,
+49,
+"Named as something to deliver."
+],
+[
+"features",
+"confirmed",
+"Teachers mark attendance, parents get SMS",
+"Teachers mark attendance, parents get SMS.",
+65,
+106,
+"Stated as a requirement."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"confirmed",
+"by March 2027",
+"Needs to be ready by March 2027.",
+144,
+157,
+"Stated explicitly."
+],
+[
+"done",
+"confirmed",
+"Accepted when 3 teachers test it successfully",
+"Accepted when 3 teachers test it successfully.",
+159,
+204,
+"Stated explicitly."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"confirmed",
+"Python",
+"Python preferred.",
+108,
+114,
+"Stated explicitly."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n2. [Medium] Who will provide the text, images and logo - you or me - and by when?\n3. [Medium] What is your budget for this project?\n4. [Low] Do you have a logo, brand colours or example designs I should follow?\n5. [Low] How many rounds of changes are included, and is support needed after delivery?\n6. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 58
+},
+"School attendance system|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: attendance system\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: Teachers mark attendance, parents get SMS\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: by March 2027\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: Python\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: Accepted when 3 teachers test it successfully",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: attendance system\n- [ ] फ़ीचर: Teachers mark attendance, parents get SMS\n- [ ] समय-सीमा: by March 2027\n- [ ] पूरा तब जब: Accepted when 3 teachers test it successfully\n- [ ] प्लेटफ़ॉर्म: Python\n\nलंबित - पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"attendance system",
+"Looking for someone to build an attendance system for my school.",
+32,
+49,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"confirmed",
+"Teachers mark attendance, parents get SMS",
+"Teachers mark attendance, parents get SMS.",
+65,
+106,
+"ज़रूरत के रूप में बताया गया।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"confirmed",
+"by March 2027",
+"Needs to be ready by March 2027.",
+144,
+157,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"done",
+"confirmed",
+"Accepted when 3 teachers test it successfully",
+"Accepted when 3 teachers test it successfully.",
+159,
+204,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"confirmed",
+"Python",
+"Python preferred.",
+108,
+114,
+"साफ़ शब्दों में बताया गया।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n2. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n3. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n4. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n5. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n6. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 58
+},
+"Simple todo|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: app\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed (client wrote \"simple\")\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: app\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"app",
+"can someone make a simple todo app",
+31,
+34,
+"Named as something to deliver."
+],
+[
+"features",
+"unclear",
+"simple",
+"can someone make a simple todo app",
+19,
+25,
+"Can mean few features or only a plain look. Which one is not stated."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"No date, duration or deadline was found."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] You wrote \"simple\". Which exact features are included in the first version?\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] What is the final delivery date, and are there milestones before it?\n4. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n5. [Medium] Who will provide the text, images and logo - you or me - and by when?\n6. [Medium] What is your budget for this project?\n7. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n8. [Low] Do you have a logo, brand colours or example designs I should follow?\n9. [Low] How many rounds of changes are included, and is support needed after delivery?\n10. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 16
+},
+"Simple todo|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: app\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी (क्लाइंट ने \"simple\" लिखा)\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: app\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"app",
+"can someone make a simple todo app",
+31,
+34,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"unclear",
+"simple",
+"can someone make a simple todo app",
+19,
+25,
+"इसका मतलब कम फ़ीचर भी हो सकता है और सादा लुक भी। कौन-सा, यह नहीं बताया गया।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"कोई तारीख, अवधि या डेडलाइन नहीं मिली।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपने \"simple\" लिखा। पहले वर्ज़न में कौन-से फ़ीचर शामिल हैं?\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] डिलीवरी की अंतिम तारीख क्या है, और उससे पहले कोई माइलस्टोन हैं?\n4. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n5. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n6. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n7. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n8. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n9. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n10. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 16
+},
+"Store like Flipkart|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: online store\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed (client wrote \"like Flipkart\")\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed\n- Budget: To be confirmed (client wrote \"Not too expensive\")\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed (client wrote \"mobile friendly\")\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: online store\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"online store",
+"I want an online store like Flipkart but smaller.",
+10,
+22,
+"Named as something to deliver."
+],
+[
+"features",
+"unclear",
+"like Flipkart",
+"I want an online store like Flipkart but smaller.",
+23,
+36,
+"A reference product. Which parts of it should be copied is not stated."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"No date, duration or deadline was found."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"unclear",
+"Not too expensive",
+"Not too expensive.",
+86,
+103,
+"Price word, not a figure. An amount or range is needed."
+],
+[
+"platform",
+"unclear",
+"mobile friendly",
+"Must be mobile friendly and secure.",
+58,
+73,
+"Coverage word. The exact devices, browsers or platforms are not named."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] You wrote \"like Flipkart\". Which exact features are included in the first version?\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] What is the final delivery date, and are there milestones before it?\n4. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n5. [Medium] Who will provide the text, images and logo - you or me - and by when?\n6. [Medium] You wrote \"Not too expensive\". What is the budget figure or range?\n7. [Medium] You mentioned \"mobile friendly\". Which exact platforms, devices or technology are required?\n8. [Low] Do you have a logo, brand colours or example designs I should follow?\n9. [Low] How many rounds of changes are included, and is support needed after delivery?\n10. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 20
+},
+"Store like Flipkart|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: online store\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी (क्लाइंट ने \"like Flipkart\" लिखा)\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी\n- बजट: पुष्टि बाकी (क्लाइंट ने \"Not too expensive\" लिखा)\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी (क्लाइंट ने \"mobile friendly\" लिखा)\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: online store\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"online store",
+"I want an online store like Flipkart but smaller.",
+10,
+22,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"unclear",
+"like Flipkart",
+"I want an online store like Flipkart but smaller.",
+23,
+36,
+"एक संदर्भ प्रोडक्ट। उसके कौन-से हिस्से कॉपी करने हैं, यह नहीं बताया गया।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"कोई तारीख, अवधि या डेडलाइन नहीं मिली।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"unclear",
+"Not too expensive",
+"Not too expensive.",
+86,
+103,
+"कीमत का शब्द, कोई राशि नहीं। राशि या दायरा चाहिए।"
+],
+[
+"platform",
+"unclear",
+"mobile friendly",
+"Must be mobile friendly and secure.",
+58,
+73,
+"कवरेज का शब्द। ठीक कौन-से डिवाइस, ब्राउज़र या प्लेटफ़ॉर्म चाहिए, यह नहीं बताया गया।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपने \"like Flipkart\" लिखा। पहले वर्ज़न में कौन-से फ़ीचर शामिल हैं?\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] डिलीवरी की अंतिम तारीख क्या है, और उससे पहले कोई माइलस्टोन हैं?\n4. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n5. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n6. [मध्यम] आपने \"Not too expensive\" लिखा। बजट की राशि या दायरा क्या है?\n7. [मध्यम] आपने \"mobile friendly\" का ज़िक्र किया। ठीक कौन-से प्लेटफ़ॉर्म, डिवाइस या तकनीक चाहिए?\n8. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n9. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n10. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 20
+},
+"Two-word request|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: app\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: app\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"app",
+"build app",
+6,
+9,
+"Named as something to deliver."
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"No specific feature or requirement was found in the request."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"No date, duration or deadline was found."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] What should the app let people do? Please list the must-have features (for example login, payments, forms, an admin area).\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] What is the final delivery date, and are there milestones before it?\n4. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n5. [Medium] Who will provide the text, images and logo - you or me - and by when?\n6. [Medium] What is your budget for this project?\n7. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n8. [Low] Do you have a logo, brand colours or example designs I should follow?\n9. [Low] How many rounds of changes are included, and is support needed after delivery?\n10. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 12
+},
+"Two-word request|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: app\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: app\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"app",
+"build app",
+6,
+9,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में कोई खास फ़ीचर या ज़रूरत नहीं मिली।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"कोई तारीख, अवधि या डेडलाइन नहीं मिली।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] app से लोग क्या-क्या कर पाएँ? कृपया ज़रूरी फ़ीचर बताएँ (जैसे लॉगिन, पेमेंट, फ़ॉर्म, एडमिन एरिया)।\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] डिलीवरी की अंतिम तारीख क्या है, और उससे पहले कोई माइलस्टोन हैं?\n4. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n5. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n6. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n7. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n8. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n9. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n10. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 12
+},
+"Vague website request|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: website\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed (client wrote \"modern\")\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed (client wrote \"quickly\")\n- Budget: To be confirmed\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: website\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"website",
+"Build a modern website quickly",
+15,
+22,
+"Named as something to deliver."
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"No specific feature or requirement was found in the request."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"unclear",
+"quickly",
+"Build a modern website quickly",
+23,
+30,
+"Time word, not a date. A calendar date or number of days is needed."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"No amount or range was found."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"unclear",
+"modern",
+"Build a modern website quickly",
+8,
+14,
+"Style word with no fixed meaning. Examples, colours or a reference are needed."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] What should the website let people do? Please list the must-have features (for example login, payments, forms, an admin area).\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] You wrote \"quickly\". What exact date does it need to be delivered by?\n4. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n5. [Medium] Who will provide the text, images and logo - you or me - and by when?\n6. [Medium] What is your budget for this project?\n7. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n8. [Low] You wrote \"modern\". Can you share 2-3 examples you like, or describe the colours and style?\n9. [Low] How many rounds of changes are included, and is support needed after delivery?\n10. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 17
+},
+"Vague website request|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: website\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी (क्लाइंट ने \"modern\" लिखा)\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी (क्लाइंट ने \"quickly\" लिखा)\n- बजट: पुष्टि बाकी\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: website\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"website",
+"Build a modern website quickly",
+15,
+22,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में कोई खास फ़ीचर या ज़रूरत नहीं मिली।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"unclear",
+"quickly",
+"Build a modern website quickly",
+23,
+30,
+"समय का शब्द, तारीख नहीं। कैलेंडर की तारीख या दिनों की संख्या चाहिए।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"missing",
+"",
+"",
+null,
+null,
+"कोई राशि या दायरा नहीं मिला।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"unclear",
+"modern",
+"Build a modern website quickly",
+8,
+14,
+"शैली का ऐसा शब्द जिसका कोई तय मतलब नहीं। उदाहरण, रंग या संदर्भ चाहिए।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] website से लोग क्या-क्या कर पाएँ? कृपया ज़रूरी फ़ीचर बताएँ (जैसे लॉगिन, पेमेंट, फ़ॉर्म, एडमिन एरिया)।\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] आपने \"quickly\" लिखा। इसे ठीक किस तारीख तक डिलीवर करना है?\n4. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n5. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n6. [मध्यम] इस प्रोजेक्ट के लिए आपका बजट क्या है?\n7. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n8. [कम] आपने \"modern\" लिखा। क्या आप अपनी पसंद के 2-3 उदाहरण दे सकते हैं, या रंग और शैली बता सकते हैं?\n9. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n10. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 17
+},
+"Very short|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: app\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed (client wrote \"simple\")\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed\n- Final approval by: To be confirmed\n\nDESIGN\n- Design / branding: To be confirmed\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed\n- Budget: To be confirmed (client wrote \"Cheap\")\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: app\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed\n- [ ] Decision maker: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"app",
+"Need an app.",
+8,
+11,
+"Named as something to deliver."
+],
+[
+"features",
+"unclear",
+"simple",
+"Cheap and simple.",
+23,
+29,
+"Can mean few features or only a plain look. Which one is not stated."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"No date, duration or deadline was found."
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"No acceptance condition or completion test was found."
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who supplies the content."
+],
+[
+"budget",
+"unclear",
+"Cheap",
+"Cheap and simple.",
+13,
+18,
+"Price word, not a figure. An amount or range is needed."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"No colours, logo, mockup or design reference was found."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"The request does not say who gives final approval or is the contact person."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] You wrote \"simple\". Which exact features are included in the first version?\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] What is the final delivery date, and are there milestones before it?\n4. [High] How will we both agree the work is finished (for example a list of features that must work, or your written approval)?\n5. [Medium] Who will provide the text, images and logo - you or me - and by when?\n6. [Medium] You wrote \"Cheap\". What is the budget figure or range?\n7. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n8. [Low] Do you have a logo, brand colours or example designs I should follow?\n9. [Low] How many rounds of changes are included, and is support needed after delivery?\n10. [Low] Who is the single person who gives final approval and answers my questions?",
+"score": 18
+},
+"Very short|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: app\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी (क्लाइंट ने \"simple\" लिखा)\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी\n- अंतिम मंज़ूरी देने वाला: पुष्टि बाकी\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी\n- बजट: पुष्टि बाकी (क्लाइंट ने \"Cheap\" लिखा)\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: app\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी\n- [ ] फ़ैसला लेने वाला: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"app",
+"Need an app.",
+8,
+11,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"unclear",
+"simple",
+"Cheap and simple.",
+23,
+29,
+"इसका मतलब कम फ़ीचर भी हो सकता है और सादा लुक भी। कौन-सा, यह नहीं बताया गया।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"missing",
+"",
+"",
+null,
+null,
+"कोई तारीख, अवधि या डेडलाइन नहीं मिली।"
+],
+[
+"done",
+"missing",
+"",
+"",
+null,
+null,
+"स्वीकृति की कोई शर्त या पूर्णता की जाँच नहीं मिली।"
+],
+[
+"content",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि कंटेंट कौन देगा।"
+],
+[
+"budget",
+"unclear",
+"Cheap",
+"Cheap and simple.",
+13,
+18,
+"कीमत का शब्द, कोई राशि नहीं। राशि या दायरा चाहिए।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रंग, लोगो, मॉकअप या डिज़ाइन संदर्भ नहीं मिला।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में नहीं लिखा कि अंतिम मंज़ूरी कौन देगा या संपर्क व्यक्ति कौन है।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] आपने \"simple\" लिखा। पहले वर्ज़न में कौन-से फ़ीचर शामिल हैं?\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] डिलीवरी की अंतिम तारीख क्या है, और उससे पहले कोई माइलस्टोन हैं?\n4. [उच्च] हम दोनों कैसे मानेंगे कि काम पूरा हो गया (जैसे चलने वाले फ़ीचर की सूची, या आपकी लिखित मंज़ूरी)?\n5. [मध्यम] टेक्स्ट, इमेज और लोगो कौन देगा - आप या मैं - और कब तक?\n6. [मध्यम] आपने \"Cheap\" लिखा। बजट की राशि या दायरा क्या है?\n7. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n8. [कम] क्या आपके पास लोगो, ब्रांड के रंग या उदाहरण डिज़ाइन हैं जिन्हें मैं फ़ॉलो करूँ?\n9. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?\n10. [कम] वह एक व्यक्ति कौन है जो अंतिम मंज़ूरी देगा और मेरे सवालों के जवाब देगा?",
+"score": 18
+},
+"Website redesign|en": {
+"brief": "PROJECT BRIEF - DRAFT, verify with client\nBuilt only from details stated in the original request. Anything not stated is marked To be confirmed.\n\nDELIVERABLE\n- Type: website\n\nSCOPE\n- Pages / screens: To be confirmed\n- Key features: To be confirmed\n\nRESPONSIBILITIES\n- Content provided by: To be confirmed (client wrote \"content\")\n- Final approval by: Our marketing head will sign off\n\nDESIGN\n- Design / branding: To be confirmed (client wrote \"modern\")\n\nTIMELINE AND COMMERCIALS\n- Deadline: To be confirmed (client wrote \"end of the month\")\n- Budget: To be confirmed (client wrote \"Budget\")\n- Revisions / support: To be confirmed\n\nTECHNICAL\n- Platform / hosting: To be confirmed\n\nACCEPTANCE\n- Definition of done: To be confirmed (client wrote \"sign off\")",
+"checklist": "DELIVERABLES CHECKLIST - from confirmed details only\n\n- [ ] Deliver: website\n- [ ] Approval: Our marketing head will sign off\n\nPENDING - TO BE CONFIRMED\n- [ ] Key features: To be confirmed\n- [ ] Pages / screens: To be confirmed\n- [ ] Deadline: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Content owner: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Platform / hosting: To be confirmed\n- [ ] Design / branding: To be confirmed\n- [ ] Revisions / support: To be confirmed",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"website",
+"We want to redesign our company website.",
+32,
+39,
+"Named as something to deliver."
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"No specific feature or requirement was found in the request."
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"The request gives no page count and names no pages."
+],
+[
+"deadline",
+"unclear",
+"end of the month",
+"Deadline end of the month.",
+115,
+131,
+"Relative time, not a calendar date. The exact date is needed."
+],
+[
+"done",
+"unclear",
+"sign off",
+"Our marketing head will sign off.",
+96,
+104,
+"Approval or testing is mentioned but no concrete condition is given."
+],
+[
+"content",
+"unclear",
+"content",
+"Same content, new modern look.",
+46,
+53,
+"Content is mentioned but who supplies it is not stated."
+],
+[
+"budget",
+"unclear",
+"Budget",
+"Budget is open to discussion.",
+133,
+139,
+"Cost is mentioned but no amount or range is given."
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"No technology, device target or hosting detail was found."
+],
+[
+"design",
+"unclear",
+"modern",
+"Same content, new modern look.",
+59,
+65,
+"Style word with no fixed meaning. Examples, colours or a reference are needed."
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"No revision rounds or support period were found."
+],
+[
+"decision",
+"confirmed",
+"Our marketing head will sign off",
+"Our marketing head will sign off.",
+72,
+104,
+"Stated explicitly."
+]
+],
+"questions": "Hi! Before I start, could you confirm these points so I don't have to guess?\n\n1. [High] What should the website let people do? Please list the must-have features (for example login, payments, forms, an admin area).\n2. [High] How many pages or screens do you need, and which ones (for example Home, About, Contact)?\n3. [High] You wrote \"end of the month\". What exact date does it need to be delivered by?\n4. [High] You wrote \"sign off\". What specific checks must pass before you accept the work?\n5. [Medium] Content is mentioned (\"content\") but not who supplies it. Who provides it, and by when?\n6. [Medium] You wrote \"Budget\". What is the budget figure or range?\n7. [Medium] Where should it run and be hosted (web, Android, iOS)? Do you already have a domain, hosting, or a required technology?\n8. [Low] You wrote \"modern\". Can you share 2-3 examples you like, or describe the colours and style?\n9. [Low] How many rounds of changes are included, and is support needed after delivery?",
+"score": 28
+},
+"Website redesign|hi": {
+"brief": "प्रोजेक्ट ब्रीफ़ - ड्राफ़्ट, क्लाइंट से पुष्टि करें\nकेवल मूल अनुरोध में बताई गई जानकारी से बना है। जो नहीं बताया गया उस पर \"पुष्टि बाकी\" लिखा है।\n\nडिलीवरी\n- प्रकार: website\n\nस्कोप\n- पेज / स्क्रीन: पुष्टि बाकी\n- मुख्य फ़ीचर: पुष्टि बाकी\n\nज़िम्मेदारियाँ\n- कंटेंट देने वाला: पुष्टि बाकी (क्लाइंट ने \"content\" लिखा)\n- अंतिम मंज़ूरी देने वाला: Our marketing head will sign off\n\nडिज़ाइन\n- डिज़ाइन / ब्रांडिंग: पुष्टि बाकी (क्लाइंट ने \"modern\" लिखा)\n\nसमय-सीमा और कीमत\n- डेडलाइन: पुष्टि बाकी (क्लाइंट ने \"end of the month\" लिखा)\n- बजट: पुष्टि बाकी (क्लाइंट ने \"Budget\" लिखा)\n- रिवीज़न / सपोर्ट: पुष्टि बाकी\n\nतकनीकी\n- प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n\nस्वीकृति\n- काम पूरा होने की परिभाषा: पुष्टि बाकी (क्लाइंट ने \"sign off\" लिखा)",
+"checklist": "डिलीवरी चेकलिस्ट - केवल पुष्ट जानकारी से\n\n- [ ] डिलीवर: website\n- [ ] मंज़ूरी: Our marketing head will sign off\n\nलंबित - पुष्टि बाकी\n- [ ] मुख्य फ़ीचर: पुष्टि बाकी\n- [ ] पेज / स्क्रीन: पुष्टि बाकी\n- [ ] डेडलाइन: पुष्टि बाकी\n- [ ] काम पूरा होने की परिभाषा: पुष्टि बाकी\n- [ ] कंटेंट कौन देगा: पुष्टि बाकी\n- [ ] बजट: पुष्टि बाकी\n- [ ] प्लेटफ़ॉर्म / होस्टिंग: पुष्टि बाकी\n- [ ] डिज़ाइन / ब्रांडिंग: पुष्टि बाकी\n- [ ] रिवीज़न / सपोर्ट: पुष्टि बाकी",
+"flags": [],
+"items": [
+[
+"deliverable",
+"confirmed",
+"website",
+"We want to redesign our company website.",
+32,
+39,
+"डिलीवर करने वाली चीज़ के रूप में बताया गया।"
+],
+[
+"features",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में कोई खास फ़ीचर या ज़रूरत नहीं मिली।"
+],
+[
+"pages",
+"missing",
+"",
+"",
+null,
+null,
+"अनुरोध में पेज की गिनती नहीं है और किसी पेज का नाम नहीं है।"
+],
+[
+"deadline",
+"unclear",
+"end of the month",
+"Deadline end of the month.",
+115,
+131,
+"सापेक्ष समय, कैलेंडर की तारीख नहीं। सही तारीख चाहिए।"
+],
+[
+"done",
+"unclear",
+"sign off",
+"Our marketing head will sign off.",
+96,
+104,
+"मंज़ूरी या टेस्टिंग का ज़िक्र है पर कोई ठोस शर्त नहीं दी गई।"
+],
+[
+"content",
+"unclear",
+"content",
+"Same content, new modern look.",
+46,
+53,
+"कंटेंट का ज़िक्र है पर यह नहीं बताया गया कि कौन देगा।"
+],
+[
+"budget",
+"unclear",
+"Budget",
+"Budget is open to discussion.",
+133,
+139,
+"लागत का ज़िक्र है पर कोई राशि या दायरा नहीं दिया गया।"
+],
+[
+"platform",
+"missing",
+"",
+"",
+null,
+null,
+"तकनीक, डिवाइस या होस्टिंग की कोई जानकारी नहीं मिली।"
+],
+[
+"design",
+"unclear",
+"modern",
+"Same content, new modern look.",
+59,
+65,
+"शैली का ऐसा शब्द जिसका कोई तय मतलब नहीं। उदाहरण, रंग या संदर्भ चाहिए।"
+],
+[
+"revisions",
+"missing",
+"",
+"",
+null,
+null,
+"कोई रिवीज़न राउंड या सपोर्ट अवधि नहीं मिली।"
+],
+[
+"decision",
+"confirmed",
+"Our marketing head will sign off",
+"Our marketing head will sign off.",
+72,
+104,
+"साफ़ शब्दों में बताया गया।"
+]
+],
+"questions": "नमस्ते! शुरू करने से पहले, क्या आप इन बिंदुओं की पुष्टि कर सकते हैं ताकि मुझे अंदाज़ा न लगाना पड़े?\n\n1. [उच्च] website से लोग क्या-क्या कर पाएँ? कृपया ज़रूरी फ़ीचर बताएँ (जैसे लॉगिन, पेमेंट, फ़ॉर्म, एडमिन एरिया)।\n2. [उच्च] आपको कितने पेज या स्क्रीन चाहिए, और कौन-कौन से (जैसे होम, अबाउट, कॉन्टैक्ट)?\n3. [उच्च] आपने \"end of the month\" लिखा। इसे ठीक किस तारीख तक डिलीवर करना है?\n4. [उच्च] आपने \"sign off\" लिखा। काम स्वीकार करने से पहले कौन-सी जाँचें पास होनी चाहिए?\n5. [मध्यम] कंटेंट का ज़िक्र है (\"content\") पर यह नहीं कि कौन देगा। इसे कौन देगा, और कब तक?\n6. [मध्यम] आपने \"Budget\" लिखा। बजट की राशि या दायरा क्या है?\n7. [मध्यम] यह कहाँ चले और कहाँ होस्ट हो (वेब, Android, iOS)? क्या आपके पास पहले से डोमेन, होस्टिंग या कोई ज़रूरी तकनीक है?\n8. [कम] आपने \"modern\" लिखा। क्या आप अपनी पसंद के 2-3 उदाहरण दे सकते हैं, या रंग और शैली बता सकते हैं?\n9. [कम] बदलाव के कितने राउंड शामिल हैं, और क्या डिलीवरी के बाद सपोर्ट चाहिए?",
+"score": 28
+}
+}

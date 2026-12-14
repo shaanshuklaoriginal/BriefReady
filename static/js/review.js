@@ -197,15 +197,21 @@
 
   // ---- Save to the database ----
   var token = root.querySelector("input[name=csrfmiddlewaretoken]").value;
-  document.getElementById("save-btn").addEventListener("click", function () {
+  var saveBtn = document.getElementById("save-btn");
+  var saving = null;
+  // Saves the review; resolves true when it is stored (also used before a client link is made).
+  function saveBrief() {
+    if (saving) return saving;
+    saveBtn.disabled = true;
     saveState.textContent = T("Saving...");
-    fetch(root.dataset.saveUrl, {
+    saving = fetch(root.dataset.saveUrl, {
       method: "POST",
       headers: { "Content-Type": "application/json", "X-CSRFToken": token },
-      body: JSON.stringify({ id: briefId, text: original, brief: fields.brief.value, checklist: fields.checklist.value, questions: fields.questions.value })
+      body: JSON.stringify({ id: briefId, text: original, brief: fields.brief.value, checklist: fields.checklist.value, questions: fields.questions.value, source: root.dataset.source || "" })
     }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (res) {
-        if (!res.ok) { saveState.textContent = res.j.error || T("Could not save."); toast(saveState.textContent, 3200); return; }
+        saving = null; saveBtn.disabled = false;
+        if (!res.ok) { saveState.textContent = res.j.error || T("Could not save."); toast(saveState.textContent, 3200); return false; }
         briefId = String(res.j.id); dirty = false;
         try { localStorage.removeItem(key); } catch (e) {}
         history.replaceState(null, "", res.j.url);
@@ -214,11 +220,43 @@
           var rt = langForm.querySelector('input[name="request_text"]'); if (rt) rt.remove();
           var nx = langForm.querySelector('input[name="next"]'); if (nx) nx.value = res.j.url;
         }
-        saveState.textContent = T("Saved");
-        toast(T("Saved to this browser's list"));
+        // The reply form now belongs to this saved brief, so the next reply becomes a new version of it.
+        var rb = document.getElementById("reply-brief-id"); if (rb) rb.value = briefId;
+        var vl = document.getElementById("versions-link"), vc = document.getElementById("version-count");
+        if (vl) { vl.href = res.j.versions_url; vl.hidden = false; }
+        if (vc) vc.textContent = res.j.version;
+        saveState.textContent = res.j.created ? T("Saved as version {n}", { n: res.j.version }) : T("No changes since version {n}", { n: res.j.version });
+        toast(saveState.textContent);
+        return true;
       })
-      .catch(function () { saveState.textContent = T("Could not save. Check your connection."); toast(saveState.textContent, 3200); });
-  });
+      .catch(function () {
+        saving = null; saveBtn.disabled = false;
+        saveState.textContent = T("Could not save. Check your connection."); toast(saveState.textContent, 3200); return false;
+      });
+    return saving;
+  }
+  saveBtn.addEventListener("click", saveBrief);
+
+  // ---- Client link: the review is saved first, then the link is made for the saved brief ----
+  var shareForm = document.getElementById("share-form");
+  if (shareForm) {
+    var shareBtn = document.getElementById("share-btn");
+    shareForm.addEventListener("submit", function (e) {
+      if (shareForm.dataset.sending) { e.preventDefault(); return; }
+      if (briefId) {
+        shareForm.action = shareForm.dataset.urlTemplate.replace("/0/", "/" + briefId + "/");
+        shareForm.dataset.sending = "1"; shareBtn.disabled = true; return;
+      }
+      e.preventDefault();
+      shareForm.dataset.sending = "1"; shareBtn.disabled = true;
+      saveBrief().then(function (ok) {
+        if (!ok) { delete shareForm.dataset.sending; shareBtn.disabled = false; return; }
+        shareForm.action = shareForm.dataset.urlTemplate.replace("/0/", "/" + briefId + "/");
+        shareForm.submit();
+      });
+    });
+    window.addEventListener("pageshow", function () { delete shareForm.dataset.sending; shareBtn.disabled = false; });
+  }
 
   // ---- Print: show the (possibly edited) text of every editor as plain text ----
   function preparePrint() {

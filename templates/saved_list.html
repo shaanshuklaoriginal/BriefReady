@@ -17,7 +17,7 @@
         <span class="saved-score v-{{ r.verdict }}" title="{{ r.verdict_label }}"><span class="sr-only">{% t "Readiness score" %}: </span>{{ r.score }}</span>
         <span class="saved-body">
           <strong>{{ r.brief.title }}</strong>
-          <span class="meta">{% t "Updated {when}" when=r.when %}</span>
+          <span class="meta">{% t "Updated {when}" when=r.when %}{% if r.versions > 1 %} &middot; {% t "{n} versions" n=r.versions %}{% endif %}</span>
           <span class="mini">
             <span class="badge st-confirmed">{{ r.counts.confirmed }}</span>
             <span class="badge st-unclear">{{ r.counts.unclear }}</span>
@@ -25,6 +25,7 @@
           </span>
         </span>
       </a>
+      {% if r.versions > 1 %}<a class="btn ghost sm" href="{% url 'reviewer:versions' r.brief.pk %}">{% t "Versions" %}</a>{% endif %}
       <form method="post" action="{% url 'reviewer:delete' r.brief.pk %}" data-confirm="{% t 'Delete this saved brief?' %}">{% csrf_token %}<button class="btn ghost sm" type="submit">{% t "Delete" %}</button></form>
     </li>
     {% endfor %}

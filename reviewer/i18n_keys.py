@@ -9,9 +9,11 @@ import ast
 import re
 from pathlib import Path
 
-from . import engine, insights
+from . import engine, insights, multilingual, scope, sharing
+from .models import BriefVersion
 from .jsstrings import JS_STRINGS
 from .samples import SAMPLES
+from .samples_ml import SAMPLES_ML
 
 APP_DIR = Path(__file__).resolve().parent
 ROOT = APP_DIR.parent
@@ -73,11 +75,20 @@ def collect():
     for tier in insights.TIER_WEIGHT:
         add(tier, "insights tier")
 
+    for text in [sharing.ERR_NO_QUESTIONS, sharing.ERR_TOO_MANY] + sharing.STATE_LABELS:
+        add(text, "sharing")
+    for text in list(scope.TITLES.values()) + list(scope.ADVICE.values()) + scope.SEVERITY_LABELS:
+        add(text, "scope")
+    for _kind, label in BriefVersion.KINDS:
+        add(label, "version kind")
+    for code, name in multilingual.LANG_NAMES.items():
+        if code != "en":
+            add(name, "multilingual language name")
     for text in JS_STRINGS:
         add(text, "javascript")
     for _node, text in _calls(APP_DIR / "views.py", {"tr"}):
         add(text, "views")
-    for sample in SAMPLES:
+    for sample in SAMPLES + SAMPLES_ML:
         add(sample["title"], "sample title")
     return {k: sorted(v) for k, v in found.items()}
 

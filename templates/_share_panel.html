@@ -1,0 +1,57 @@
+{% load br %}
+<section class="sheet share" id="client-link" aria-labelledby="share-h">
+  <h2 id="share-h">{% t "Ask the client with a link" %}</h2>
+  <p class="hint">{% t "Make a private link. The client opens it without an account, sees only the open questions and types answers. You see the answers here." %}</p>
+  {% if share_error %}<p class="notice error" role="alert" id="share-error">{{ share_error }}</p>{% endif %}
+  {% if share_notice %}<p class="notice info" role="status" id="share-notice">{{ share_notice }}</p>{% endif %}
+
+  {% if share_open_questions %}
+  <form method="post" id="share-form" action="{% if brief_id %}{% url 'reviewer:share_create' brief_id %}{% else %}{% url 'reviewer:share_create' 0 %}{% endif %}" data-url-template="{% url 'reviewer:share_create' 0 %}">
+    {% csrf_token %}
+    <div class="share-opts">
+      <label for="share-days"><span class="field-label">{% t "Link works for" %}</span>
+        <select id="share-days" name="days">{% for d in share_days %}<option value="{{ d }}" {% if d == share_default_days %}selected{% endif %}>{% if d == 1 %}{% t "1 day" %}{% else %}{% t "{n} days" n=d %}{% endif %}</option>{% endfor %}</select></label>
+      <label for="share-lang"><span class="field-label">{% t "Client page language" %}</span>
+        <select id="share-lang" name="lang">{% for code, name in share_langs %}{% if code != "hinglish" %}<option value="{{ code }}" {% if code == lang %}selected{% endif %}>{{ name }}</option>{% endif %}{% endfor %}</select></label>
+    </div>
+    {% if share_high_questions and share_high_questions != share_open_questions %}
+    <label class="check"><input type="checkbox" name="only_high"> {% t "Only the High priority questions" %} ({{ share_high_questions }})</label>
+    {% endif %}
+    <button type="submit" class="btn primary" id="share-btn">{% t "Create client link" %}</button>
+    {% if not brief_id %}<p class="hint">{% t "Your review is saved when you create the link." %}</p>{% endif %}
+  </form>
+  {% else %}
+  <p class="hint">{% t "There are no open questions to send. Every key point is already confirmed." %}</p>
+  {% endif %}
+
+  {% if shares %}
+  <ul class="share-list" id="share-list">
+    {% for s in shares %}
+    <li class="share-item state-{{ s.state }}" id="share-{{ s.link.pk }}">
+      <div class="share-head">
+        <span class="badge st-{% if s.state == 'active' %}confirmed{% elif s.state == 'expired' %}unclear{% else %}missing{% endif %}">{{ s.state_label }}</span>
+        <span class="meta">{% t "Expires {when}" when=s.expires %} &middot; {{ s.lang_name }}</span>
+      </div>
+      <p class="share-count">{% if s.answered %}{% t "{a} of {n} questions answered" a=s.answered n=s.total %}{% elif s.opened %}{% t "Opened, not answered yet" %}{% else %}{% t "Not opened yet" %}{% endif %}</p>
+      {% if s.state == "active" %}
+      <div class="share-url">
+        <input type="text" readonly id="share-url-{{ s.link.pk }}" value="{{ s.url }}" aria-label="{% t 'Client link' %}">
+        <button type="button" class="btn sm" data-copy="share-url-{{ s.link.pk }}">{% t "Copy" %}</button>
+        <a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/?text={{ s.wa_message|urlencode }}">WhatsApp</a>
+      </div>
+      {% endif %}
+      {% if s.answers %}
+      <details class="share-answers">
+        <summary>{% t "Show answers" %}</summary>
+        <dl>{% for a in s.answers %}<dt>{{ a.name }}</dt><dd>{{ a.answer }}</dd>{% endfor %}</dl>
+      </details>
+      <form method="post" action="{% url 'reviewer:share_check' brief_id s.link.pk %}">{% csrf_token %}<button type="submit" class="btn sm primary">{% t "Check these answers" %}</button></form>
+      {% endif %}
+      {% if s.state == "active" %}
+      <form method="post" action="{% url 'reviewer:share_revoke' brief_id s.link.pk %}" data-confirm="{% t 'Stop this link working? The client will not be able to open it again.' %}">{% csrf_token %}<button type="submit" class="btn ghost sm">{% t "Stop this link" %}</button></form>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</section>

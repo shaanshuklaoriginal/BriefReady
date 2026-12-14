@@ -6,6 +6,8 @@
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#eef1f7" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0a0f1e" media="(prefers-color-scheme: dark)">
+  {% if client_mode %}<meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="same-origin">{% endif %}
   <title>{% block title %}BriefReady{% endblock %}</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232447e8'/%3E%3Cpath d='M9 10h14' stroke='%237be0a4' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M9 16h10' stroke='%23ffd65a' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M9 22h6' stroke='%23ff8fa6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
   <script>
@@ -24,14 +26,14 @@
   <a class="skip" href="#main">{% t "Skip to content" %}</a>
   <header class="top">
     <div class="top-in">
-      <a class="brand" href="{% url 'reviewer:index' %}">
+      <{% if client_mode %}span{% else %}a href="{% url 'reviewer:index' %}"{% endif %} class="brand">
         <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M9 10h14" stroke="#7be0a4" stroke-width="3" stroke-linecap="round"/><path d="M9 16h10" stroke="#ffd65a" stroke-width="3" stroke-linecap="round"/><path d="M9 22h6" stroke="#ff8fa6" stroke-width="3" stroke-linecap="round"/></svg>
         <span>BriefReady</span>
-      </a>
-      <nav class="main-nav" aria-label="{% t 'Main' %}">
+      </{% if client_mode %}span{% else %}a{% endif %}>
+      {% if not client_mode %}<nav class="main-nav" aria-label="{% t 'Main' %}">
         <a href="{% url 'reviewer:index' %}" {% if request.resolver_match.url_name == 'index' %}aria-current="page"{% endif %}>{% t "New review" %}</a>
         <a href="{% url 'reviewer:saved' %}" {% if request.resolver_match.url_name == 'saved' %}aria-current="page"{% endif %}>{% t "Saved briefs" %}</a>
-      </nav>
+      </nav>{% else %}<span class="main-nav"></span>{% endif %}
       <div class="tools">
         <details class="menu" id="lang-menu">
           <summary class="icon-btn lang-btn" aria-label="{% t 'Language' %}: {{ current_language }}">
@@ -59,7 +61,7 @@
   </header>
   <main id="main">{% block content %}{% endblock %}</main>
   <footer class="foot">
-    <p>{% t "BriefReady suggests, you decide. Nothing here is final until you edit it and send it to your client." %}</p>
+    {% if client_mode %}<p>{% t "This page only shows the questions someone sent you. Your answers are visible only to them." %}</p>{% else %}<p>{% t "BriefReady suggests, you decide. Nothing here is final until you edit it and send it to your client." %}</p>{% endif %}
   </footer>
   <p class="toast" id="toast" role="status" aria-live="polite" hidden></p>
   {{ js_i18n|json_script:"i18n-data" }}
